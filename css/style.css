@@ -352,3 +352,5 @@ details.place[hidden] { display: none; }
 /* 쇼핑 품목 아이콘·사진 링크 */
 .sic { display: inline-block; width: 1.5em; }
 a.photo { display: inline-block; font-size: 12px; padding: 1px 8px; margin-left: 4px; border-radius: 999px; background: var(--warm-soft, #fdeedd); color: #8a4b12; text-decoration: none; white-space: nowrap; vertical-align: 1px; }
+.shopimg { width: 56px; height: 56px; object-fit: cover; border-radius: 10px; float: right; margin-left: 8px; border: 1px solid var(--line); }
+button.photo.add { border: 0; font: inherit; font-size: 12px; cursor: pointer; background: #eef3e9; color: var(--ink-2); }

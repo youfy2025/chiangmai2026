@@ -407,6 +407,31 @@
       .map(([id, v]) => ({ id, text: v.text, custom: true }));
     return base.concat(extra);
   }
+  function shopPhotoHtml(it) {
+    const src = S.get("shop/img/" + it.id);
+    return src ? `<img class="shopimg" src="${esc(src)}" alt="" data-bigimg="${esc(it.id)}">` : "";
+  }
+  // 사진을 작게 줄여서(가로 240px JPEG) 공유 저장소에 저장
+  function saveShopImage(id, file) {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const img = new Image();
+      img.onload = () => {
+        const max = 240;
+        const k = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement("canvas");
+        c.width = Math.round(img.width * k);
+        c.height = Math.round(img.height * k);
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        S.set("shop/img/" + id, c.toDataURL("image/jpeg", 0.7));
+        toast("사진을 넣었어요");
+        render();
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
   function viewShopping() {
     const groups = TRIP.shopping.groups;
     let all = 0, done = 0;
@@ -425,9 +450,9 @@
               checkRow({
                 key: "shop/done/" + it.id,
                 checked: !!S.get("shop/done/" + it.id),
-                label: `${it.ic ? `<span class="sic">${it.ic}</span>` : ""}${esc(it.text)}${
+                label: `${shopPhotoHtml(it)}${it.ic ? `<span class="sic">${it.ic}</span>` : ""}${esc(it.text)}${
                   it.img ? ` <a class="photo" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(it.img)}" target="_blank" rel="noopener">📷 사진</a>` : ""
-                }`,
+                } <button type="button" class="photo add" data-pickimg="${esc(it.id)}">${S.get("shop/img/" + it.id) ? "사진 바꾸기" : "＋ 사진 넣기"}</button>`,
                 del: it.custom ? it.id : ""
               })
             )
@@ -894,6 +919,26 @@
 
   // ---------- 이벤트 ----------
   document.addEventListener("click", (e) => {
+    const pick = e.target.closest("[data-pickimg]");
+    if (pick) {
+      e.preventDefault();
+      const inp = document.createElement("input");
+      inp.type = "file";
+      inp.accept = "image/*";
+      inp.onchange = () => inp.files && inp.files[0] && saveShopImage(pick.dataset.pickimg, inp.files[0]);
+      inp.click();
+      return;
+    }
+    const big = e.target.closest("[data-bigimg]");
+    if (big) {
+      e.preventDefault();
+      const el = document.createElement("div");
+      el.className = "fullscreen";
+      el.innerHTML = `<button class="btn close" aria-label="닫기">닫기 ✕</button><img src="${big.getAttribute("src")}" alt="" style="width:100%;border-radius:12px;margin-top:40px">`;
+      el.addEventListener("click", () => el.remove());
+      document.body.appendChild(el);
+      return;
+    }
     const t = e.target.closest("[data-visit],[data-day],[data-plan],[data-choose],[data-fcat],[data-fday],#fhide,[data-del],[data-big],#wrefresh,#reload,[data-gocat]");
     if (!t) return;
     if (t.dataset.visit) {
