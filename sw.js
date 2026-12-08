@@ -1,6 +1,6 @@
 // 오프라인용 서비스 워커: 앱 파일과 여행 데이터를 캐시해 두고,
 // 온라인이면 새 버전을 받아 캐시를 갱신한다(stale-while-revalidate).
-const CACHE = "cm2026-v4";
+const CACHE = "cm2026-v5";
 const ASSETS = [
   "./",
   "index.html",

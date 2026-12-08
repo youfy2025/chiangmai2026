@@ -339,6 +339,8 @@
             ${closedToday ? `<span class="badge red">${esc(shortLabel(checkDay))} 휴무</span>` : ""}
           </div>
           ${p.desc ? `<div class="desc">${esc(p.desc)}</div>` : ""}
+          ${"menu" in p ? `<div class="menu-line"><b>추천 메뉴</b> ${p.menu ? esc(p.menu) : '<span class="muted">확인 필요</span>'}</div>` : ""}
+          ${p.tip ? `<div class="tiny muted" style="margin-top:4px">💡 ${esc(p.tip)}</div>` : ""}
           <div class="tiny" style="margin-top:6px">🕒 ${p.hours ? esc(p.hours) : '<span class="muted">영업시간 확인 필요</span>'}</div>
           <div class="foot">
             ${maps.map((m) => mapLink(m.q, m.label)).join("")}

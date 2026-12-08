@@ -15,7 +15,6 @@
       "탄타라 3박은 투어 없음. 야시장은 일요일 선데이 워킹스트리트 하나만"
     ]
   },
-
   "flights": [
     {
       "id": "out",
@@ -45,7 +44,6 @@
     "수하물: 출국 15+15kg, 귀국 15+20kg (수하물PLUS +48,000원)",
     "출국일 차는 공항에 주차, 두꺼운 패딩은 차에 두고 감"
   ],
-
   "stays": [
     {
       "id": "airbnb",
@@ -122,23 +120,36 @@
     "첫날 숙소 도착은 12/10 새벽 0시~0시 30분 (셀프 체크인 필요)",
     "마지막 날: 탄타라 오전 체크아웃 → 마지막 숙소에 짐 맡기기 → 님만해민 → 오후 체크인, 휴식, 샤워 → 22시 체크아웃 → 그랩으로 공항"
   ],
-
   "days": [
     {
       "date": "2026-12-09",
       "label": "12/9(수)",
       "title": "출국",
       "stay": "airbnb",
-      "notes": ["출국일 차는 공항에 주차, 두꺼운 패딩은 차에 두고 감"],
+      "notes": [
+        "출국일 차는 공항에 주차, 두꺼운 패딩은 차에 두고 감"
+      ],
       "plans": [
         {
           "id": "main",
           "name": "",
           "items": [
-            { "time": "19:15", "text": "인천 출발 (제주항공 직항)" },
-            { "time": "23:35", "text": "치앙마이 도착", "q": "Chiang Mai International Airport" },
-            { "text": "공항 ATM 또는 환전 현금" },
-            { "text": "그랩으로 아스트라 스카이 리버 이동 (12/10 새벽 0시~0시 30분 도착) → 우편함에서 키 꺼내서 키태그", "q": "Astra Sky River Chiang Mai" }
+            {
+              "time": "19:15",
+              "text": "인천 출발 (제주항공 직항)"
+            },
+            {
+              "time": "23:35",
+              "text": "치앙마이 도착",
+              "q": "Chiang Mai International Airport"
+            },
+            {
+              "text": "공항 ATM 또는 환전 현금"
+            },
+            {
+              "text": "그랩으로 아스트라 스카이 리버 이동 (12/10 새벽 0시~0시 30분 도착) → 우편함에서 키 꺼내서 키태그",
+              "q": "Astra Sky River Chiang Mai"
+            }
           ],
           "route": []
         }
@@ -155,41 +166,149 @@
           "id": "A",
           "name": "A안: 코끼리 + 카페·쇼핑",
           "items": [
-            { "time": "10:00", "text": "늦잠 후 브런치 카페" },
-            { "time": "점심~17:30", "text": "Elephant Nature Park 오후 반나절 (먹이 주기·관찰만, 전날 태국 시간 14시 예약 마감)", "q": "Elephant Nature Park" },
-            { "time": "19:00", "text": "님만해민 저녁" },
-            { "time": "20:00", "text": "원님만·마야몰 쇼핑, 야간 카페", "q": "One Nimman Chiang Mai" }
+            {
+              "time": "10:00",
+              "text": "늦잠 후 브런치 카페"
+            },
+            {
+              "time": "점심~17:30",
+              "text": "Elephant Nature Park 오후 반나절 (먹이 주기·관찰만, 전날 태국 시간 14시 예약 마감)",
+              "q": "Elephant Nature Park"
+            },
+            {
+              "time": "19:00",
+              "text": "님만해민 저녁"
+            },
+            {
+              "time": "20:00",
+              "text": "원님만·마야몰 쇼핑, 야간 카페",
+              "q": "One Nimman Chiang Mai"
+            }
           ],
           "route": [
-            { "text": "클레이 카페 브런치", "places": ["claycafe"] },
-            { "text": "코끼리 (Elephant Nature Park)", "q": "Elephant Nature Park" },
-            { "text": "저녁 통템토", "places": ["tongtemtoh"] },
-            { "text": "원님만 (판퓨리)", "places": ["panpuri-onenimman"] },
-            { "text": "(선택) 재즈바", "places": ["northgate-jazz"] }
+            {
+              "text": "클레이 카페 브런치",
+              "places": [
+                "claycafe"
+              ]
+            },
+            {
+              "text": "코끼리 (Elephant Nature Park)",
+              "q": "Elephant Nature Park"
+            },
+            {
+              "text": "저녁 통템토",
+              "places": [
+                "tongtemtoh"
+              ]
+            },
+            {
+              "text": "원님만 (판퓨리)",
+              "places": [
+                "panpuri-onenimman"
+              ]
+            },
+            {
+              "text": "(선택) 재즈바",
+              "places": [
+                "northgate-jazz"
+              ]
+            }
           ]
         },
         {
           "id": "B",
           "name": "B안: 카페·맛집·쇼핑 투어",
           "items": [
-            { "time": "10:00", "text": "브런치 카페" },
-            { "time": "12:30", "text": "점심 카오소이" },
-            { "time": "14:00", "text": "올드시티 사원 산책 (왓 체디 루앙, 왓 프라싱)", "q": "Wat Chedi Luang Chiang Mai" },
-            { "time": "15:30", "text": "카페 2번째" },
-            { "time": "16:30", "text": "마사지" },
-            { "time": "18:30", "text": "님만해민 저녁" },
-            { "time": "20:00", "text": "원님만·마야몰 쇼핑", "q": "One Nimman Chiang Mai" }
+            {
+              "time": "10:00",
+              "text": "브런치 카페"
+            },
+            {
+              "time": "12:30",
+              "text": "점심 카오소이"
+            },
+            {
+              "time": "14:00",
+              "text": "올드시티 사원 산책 (왓 체디 루앙, 왓 프라싱)",
+              "q": "Wat Chedi Luang Chiang Mai"
+            },
+            {
+              "time": "15:30",
+              "text": "카페 2번째"
+            },
+            {
+              "time": "16:30",
+              "text": "마사지"
+            },
+            {
+              "time": "18:30",
+              "text": "님만해민 저녁"
+            },
+            {
+              "time": "20:00",
+              "text": "원님만·마야몰 쇼핑",
+              "q": "One Nimman Chiang Mai"
+            }
           ],
           "route": [
-            { "text": "쿤캐쥬스바 (아침, 금요일 휴무라 이날)", "places": ["khunkae"] },
-            { "text": "왓 프라싱, 아카 아마 프라싱점", "q": "Wat Phra Singh Chiang Mai", "places": ["akhaama"] },
-            { "text": "왓 체디 루앙, 맞은편 THANN", "q": "Wat Chedi Luang Chiang Mai", "places": ["thann"] },
-            { "text": "점심 SP 치킨 또는 흐언펜", "places": ["spchicken", "huenphen"] },
-            { "text": "노스게이트 스피릿 (카페)", "places": ["northgate-spirit"] },
-            { "text": "Lila 마사지", "places": ["lila"] },
-            { "text": "저녁 통템토", "places": ["tongtemtoh"] },
-            { "text": "원님만 (판퓨리)", "places": ["panpuri-onenimman"] },
-            { "text": "(선택) 노스게이트 재즈 코업", "places": ["northgate-jazz"] }
+            {
+              "text": "쿤캐쥬스바 (아침, 금요일 휴무라 이날)",
+              "places": [
+                "khunkae"
+              ]
+            },
+            {
+              "text": "왓 프라싱, 아카 아마 프라싱점",
+              "q": "Wat Phra Singh Chiang Mai",
+              "places": [
+                "akhaama"
+              ]
+            },
+            {
+              "text": "왓 체디 루앙, 맞은편 THANN",
+              "q": "Wat Chedi Luang Chiang Mai",
+              "places": [
+                "thann"
+              ]
+            },
+            {
+              "text": "점심 SP 치킨 또는 흐언펜",
+              "places": [
+                "spchicken",
+                "huenphen"
+              ]
+            },
+            {
+              "text": "노스게이트 스피릿 (카페)",
+              "places": [
+                "northgate-spirit"
+              ]
+            },
+            {
+              "text": "Lila 마사지",
+              "places": [
+                "lila"
+              ]
+            },
+            {
+              "text": "저녁 통템토",
+              "places": [
+                "tongtemtoh"
+              ]
+            },
+            {
+              "text": "원님만 (판퓨리)",
+              "places": [
+                "panpuri-onenimman"
+              ]
+            },
+            {
+              "text": "(선택) 노스게이트 재즈 코업",
+              "places": [
+                "northgate-jazz"
+              ]
+            }
           ]
         }
       ]
@@ -205,19 +324,62 @@
           "id": "main",
           "name": "",
           "items": [
-            { "time": "오전", "text": "아스트라 스카이 리버 체크아웃" },
-            { "time": "점심", "text": "시내 식당 → 카페" },
-            { "time": "14:00쯤", "text": "탄타라 체크인", "q": "Thantara Resort Chiang Mai" },
-            { "time": "늦은 오후", "text": "풀빌라 수영" },
-            { "time": "저녁", "text": "외식 (나이트바자·강변 쪽, 탄타라에서 차로 약 10분)" }
+            {
+              "time": "오전",
+              "text": "아스트라 스카이 리버 체크아웃"
+            },
+            {
+              "time": "점심",
+              "text": "시내 식당 → 카페"
+            },
+            {
+              "time": "14:00쯤",
+              "text": "탄타라 체크인",
+              "q": "Thantara Resort Chiang Mai"
+            },
+            {
+              "time": "늦은 오후",
+              "text": "풀빌라 수영"
+            },
+            {
+              "time": "저녁",
+              "text": "외식 (나이트바자·강변 쪽, 탄타라에서 차로 약 10분)"
+            }
           ],
           "route": [
-            { "text": "블루누들 (10~11시)", "places": ["bluenoodle"] },
-            { "text": "창모이 빈티지 골목, 와로롯 시장", "places": ["changmoi", "warorot"] },
-            { "text": "딥디바인더, 바트커피", "places": ["dibdee", "bart"] },
-            { "text": "14시 탄타라", "q": "Thantara Resort Chiang Mai" },
-            { "text": "수영" },
-            { "text": "저녁 The Riverside Bar & Restaurant", "places": ["riverside"] }
+            {
+              "text": "블루누들 (10~11시)",
+              "places": [
+                "bluenoodle"
+              ]
+            },
+            {
+              "text": "창모이 빈티지 골목, 와로롯 시장",
+              "places": [
+                "changmoi",
+                "warorot"
+              ]
+            },
+            {
+              "text": "딥디바인더, 바트커피",
+              "places": [
+                "dibdee",
+                "bart"
+              ]
+            },
+            {
+              "text": "14시 탄타라",
+              "q": "Thantara Resort Chiang Mai"
+            },
+            {
+              "text": "수영"
+            },
+            {
+              "text": "저녁 The Riverside Bar & Restaurant",
+              "places": [
+                "riverside"
+              ]
+            }
           ]
         }
       ]
@@ -233,18 +395,56 @@
           "id": "main",
           "name": "",
           "items": [
-            { "time": "9~10시", "text": "아침 조식 → 징자이 마켓 (수공예품, 옷, 커피, 간식)", "q": "Jing Jai Market Chiang Mai" },
-            { "time": "점심", "text": "근처 식당" },
-            { "time": "오후", "text": "카페 → 센트럴 페스티벌 쇼핑", "q": "Central Festival Chiang Mai" },
-            { "time": "늦은 오후", "text": "탄타라 복귀, 풀빌라 수영" },
-            { "time": "저녁", "text": "강변 레스토랑 (리버사이드·왓껫)" }
+            {
+              "time": "9~10시",
+              "text": "아침 조식 → 징자이 마켓 (수공예품, 옷, 커피, 간식)",
+              "q": "Jing Jai Market Chiang Mai"
+            },
+            {
+              "time": "점심",
+              "text": "근처 식당"
+            },
+            {
+              "time": "오후",
+              "text": "카페 → 센트럴 페스티벌 쇼핑",
+              "q": "Central Festival Chiang Mai"
+            },
+            {
+              "time": "늦은 오후",
+              "text": "탄타라 복귀, 풀빌라 수영"
+            },
+            {
+              "time": "저녁",
+              "text": "강변 레스토랑 (리버사이드·왓껫)"
+            }
           ],
           "route": [
-            { "text": "징자이 마켓", "places": ["jingjai"] },
-            { "text": "점심 (징자이 빌리지)", "q": "Jing Jai Village Chiang Mai" },
-            { "text": "반캉왓, 그래프 반캉왓점 (16시쯤)", "places": ["baankangwat", "graph-bkw"] },
-            { "text": "탄타라 수영" },
-            { "text": "저녁 Bodhi Terrace (로맨틱 강변)", "places": ["bodhi"] }
+            {
+              "text": "징자이 마켓",
+              "places": [
+                "jingjai"
+              ]
+            },
+            {
+              "text": "점심 (징자이 빌리지)",
+              "q": "Jing Jai Village Chiang Mai"
+            },
+            {
+              "text": "반캉왓, 그래프 반캉왓점 (16시쯤)",
+              "places": [
+                "baankangwat",
+                "graph-bkw"
+              ]
+            },
+            {
+              "text": "탄타라 수영"
+            },
+            {
+              "text": "저녁 Bodhi Terrace (로맨틱 강변)",
+              "places": [
+                "bodhi"
+              ]
+            }
           ]
         }
       ]
@@ -260,18 +460,56 @@
           "id": "main",
           "name": "",
           "items": [
-            { "time": "오전", "text": "느긋한 조식, 풀빌라 수영" },
-            { "time": "선택", "text": "코코넛 마켓 (토·일 08~16시, 사진과 간식)", "q": "Coconut Market Chiang Mai" },
-            { "time": "점심", "text": "점심 → 보상 우산 마을·산깜팽 공예 거리 쇼핑 (탄타라와 같은 지역)", "q": "Bo Sang Umbrella Village" },
-            { "time": "오후", "text": "카페 → 마사지" },
-            { "time": "저녁", "text": "선데이 워킹스트리트 (올드시티), 길거리 음식으로 저녁, 기념품 쇼핑", "q": "Sunday Walking Street Chiang Mai" }
+            {
+              "time": "오전",
+              "text": "느긋한 조식, 풀빌라 수영"
+            },
+            {
+              "time": "선택",
+              "text": "코코넛 마켓 (토·일 08~16시, 사진과 간식)",
+              "q": "Coconut Market Chiang Mai"
+            },
+            {
+              "time": "점심",
+              "text": "점심 → 보상 우산 마을·산깜팽 공예 거리 쇼핑 (탄타라와 같은 지역)",
+              "q": "Bo Sang Umbrella Village"
+            },
+            {
+              "time": "오후",
+              "text": "카페 → 마사지"
+            },
+            {
+              "time": "저녁",
+              "text": "선데이 워킹스트리트 (올드시티), 길거리 음식으로 저녁, 기념품 쇼핑",
+              "q": "Sunday Walking Street Chiang Mai"
+            }
           ],
           "route": [
-            { "text": "수영" },
-            { "text": "125 Garden Cafe 점심", "places": ["125garden"] },
-            { "text": "보상 우산 마을·산깜팽 공예 거리 (부모님 선물)", "places": ["bosang"] },
-            { "text": "Fah Lanna Spa", "places": ["fahlanna"] },
-            { "text": "선데이 워킹스트리트 저녁", "q": "Sunday Walking Street Chiang Mai" }
+            {
+              "text": "수영"
+            },
+            {
+              "text": "125 Garden Cafe 점심",
+              "places": [
+                "125garden"
+              ]
+            },
+            {
+              "text": "보상 우산 마을·산깜팽 공예 거리 (부모님 선물)",
+              "places": [
+                "bosang"
+              ]
+            },
+            {
+              "text": "Fah Lanna Spa",
+              "places": [
+                "fahlanna"
+              ]
+            },
+            {
+              "text": "선데이 워킹스트리트 저녁",
+              "q": "Sunday Walking Street Chiang Mai"
+            }
           ]
         }
       ]
@@ -281,29 +519,85 @@
       "label": "12/14(월)",
       "title": "마지막 날 (님만해민)",
       "stay": "last",
-      "notes": ["밤 22:00 체크아웃 → 그랩으로 공항 (10~15분), 12/15 00:35 출발"],
+      "notes": [
+        "밤 22:00 체크아웃 → 그랩으로 공항 (10~15분), 12/15 00:35 출발"
+      ],
       "plans": [
         {
           "id": "main",
           "name": "",
           "items": [
-            { "time": "아침", "text": "조식 + 마지막 풀빌라 수영 → 탄타라 체크아웃" },
-            { "text": "마지막 숙소(님만해민)에 짐 맡기기" },
-            { "time": "점심", "text": "점심 → 카페 → 원님만·마야몰 쇼핑 → 마사지", "q": "One Nimman Chiang Mai" },
-            { "time": "오후", "text": "체크인, 쉬고 씻고 짐 정리" },
-            { "time": "저녁", "text": "님만해민 저녁 식사" },
-            { "time": "22:00", "text": "체크아웃 → 그랩으로 공항 (10~15분)", "q": "Chiang Mai International Airport" }
+            {
+              "time": "아침",
+              "text": "조식 + 마지막 풀빌라 수영 → 탄타라 체크아웃"
+            },
+            {
+              "text": "마지막 숙소(님만해민)에 짐 맡기기"
+            },
+            {
+              "time": "점심",
+              "text": "점심 → 카페 → 원님만·마야몰 쇼핑 → 마사지",
+              "q": "One Nimman Chiang Mai"
+            },
+            {
+              "time": "오후",
+              "text": "체크인, 쉬고 씻고 짐 정리"
+            },
+            {
+              "time": "저녁",
+              "text": "님만해민 저녁 식사"
+            },
+            {
+              "time": "22:00",
+              "text": "체크아웃 → 그랩으로 공항 (10~15분)",
+              "q": "Chiang Mai International Airport"
+            }
           ],
           "route": [
-            { "text": "수영 → 체크아웃" },
-            { "text": "이비스 님만에 짐 맡기기", "q": "ibis Chiang Mai Nimman Journeyhub" },
-            { "text": "카오소이 님만", "places": ["kaosoi-nimman"] },
-            { "text": "로스트리 랩", "places": ["roast8ry"] },
-            { "text": "원님만 (판퓨리, 림핑 슈퍼마켓에서 회사 선물)", "places": ["panpuri-onenimman"], "q": "Rimping Supermarket One Nimman" },
-            { "text": "Health Land 마사지", "places": ["healthland"] },
-            { "text": "체크인, 샤워" },
-            { "text": "님만 저녁" },
-            { "text": "22시 공항 (공항 킹파워 판퓨리)", "places": ["panpuri-kingpower"] }
+            {
+              "text": "수영 → 체크아웃"
+            },
+            {
+              "text": "이비스 님만에 짐 맡기기",
+              "q": "ibis Chiang Mai Nimman Journeyhub"
+            },
+            {
+              "text": "카오소이 님만",
+              "places": [
+                "kaosoi-nimman"
+              ]
+            },
+            {
+              "text": "로스트리 랩",
+              "places": [
+                "roast8ry"
+              ]
+            },
+            {
+              "text": "원님만 (판퓨리, 림핑 슈퍼마켓에서 회사 선물)",
+              "places": [
+                "panpuri-onenimman"
+              ],
+              "q": "Rimping Supermarket One Nimman"
+            },
+            {
+              "text": "Health Land 마사지",
+              "places": [
+                "healthland"
+              ]
+            },
+            {
+              "text": "체크인, 샤워"
+            },
+            {
+              "text": "님만 저녁"
+            },
+            {
+              "text": "22시 공항 (공항 킹파워 판퓨리)",
+              "places": [
+                "panpuri-kingpower"
+              ]
+            }
           ]
         }
       ]
@@ -319,101 +613,1019 @@
           "id": "main",
           "name": "",
           "items": [
-            { "time": "00:35", "text": "치앙마이 출발" },
-            { "time": "07:25", "text": "인천 도착 → 차에 둔 패딩 입기" }
+            {
+              "time": "00:35",
+              "text": "치앙마이 출발"
+            },
+            {
+              "time": "07:25",
+              "text": "인천 도착 → 차에 둔 패딩 입기"
+            }
           ],
           "route": []
         }
       ]
     }
   ],
-
   "categories": [
-    { "id": "cafe", "name": "카페" },
-    { "id": "newcafe", "name": "신상 카페" },
-    { "id": "food", "name": "맛집" },
-    { "id": "juice", "name": "주스·과일" },
-    { "id": "massage", "name": "마사지" },
-    { "id": "jazz", "name": "재즈바" },
-    { "id": "shop", "name": "소품샵·쇼핑" },
-    { "id": "scent", "name": "향기 쇼핑" }
+    {
+      "id": "cafe",
+      "name": "카페"
+    },
+    {
+      "id": "newcafe",
+      "name": "신상 카페"
+    },
+    {
+      "id": "food",
+      "name": "맛집"
+    },
+    {
+      "id": "juice",
+      "name": "주스·과일"
+    },
+    {
+      "id": "massage",
+      "name": "마사지"
+    },
+    {
+      "id": "jazz",
+      "name": "재즈바"
+    },
+    {
+      "id": "shop",
+      "name": "소품샵·쇼핑"
+    },
+    {
+      "id": "scent",
+      "name": "향기 쇼핑"
+    },
+    {
+      "id": "clothes",
+      "name": "옷 쇼핑"
+    }
   ],
   "categoryNotes": {
     "massage": "1시간 타이 마사지 보통 200~300바트",
-    "newcafe": "2025~2026 오픈"
+    "newcafe": "2025~2026 오픈",
+    "clothes": "우리, 지인 선물"
   },
-  "areaOrder": ["님만해민", "올드시티", "강변", "탄타라 주변", "반캉왓·치앙마이대", "시내", "공항", "위치 확인 필요"],
-
-  "places": [
-    { "id": "roast8ry", "cat": "cafe", "name": "Roast8ry Lab (로스트리 랩)", "area": "님만해민", "areas": ["님만해민"], "desc": "라떼 아트 챔피언 운영, 시그니처 '사탄 라떼'", "hours": "", "dayText": "목 또는 월", "days": ["2026-12-10", "2026-12-14"], "q": "Roast8ry Lab Chiang Mai" },
-    { "id": "claycafe", "cat": "cafe", "name": "Clay Cafe (클레이 카페)", "area": "님만해민 소이 5", "areas": ["님만해민"], "desc": "아기자기한 포토존", "hours": "08:30~20:00", "dayText": "목 브런치", "days": ["2026-12-10"], "q": "Clay Cafe Nimman Chiang Mai" },
-    { "id": "graph", "cat": "cafe", "name": "Graph Cafe (그래프)", "area": "원님만, 올드타운", "areas": ["님만해민", "올드시티"], "desc": "실험적인 시그니처 커피, 인더스트리얼 감성", "hours": "", "dayText": "목 또는 월", "days": ["2026-12-10", "2026-12-14"], "q": "Graph Cafe Chiang Mai" },
-    { "id": "akhaama", "cat": "cafe", "name": "Akha Ama Coffee (아카 아마) 프라싱점", "area": "올드시티", "areas": ["올드시티"], "desc": "아카족 마을 원두, 사원 옆", "hours": "", "dayText": "목 (사원 산책 때)", "days": ["2026-12-10"], "q": "Akha Ama Coffee Phra Singh" },
-    { "id": "slow3", "cat": "cafe", "name": "Slow3 Coffee", "area": "타패 게이트 옆", "areas": ["올드시티"], "desc": "", "hours": "", "dayText": "금", "days": ["2026-12-11"], "q": "Slow3 Coffee Chiang Mai" },
-    { "id": "bart", "cat": "cafe", "name": "Bart Coffee (바트커피)", "area": "올드타운", "areas": ["올드시티"], "desc": "딥디바인더 소품샵 바로 앞", "hours": "", "dayText": "금", "days": ["2026-12-11"], "q": "Bart Coffee Chiang Mai" },
-    { "id": "baankangwat-cafes", "cat": "cafe", "name": "반캉왓 (Baan Kang Wat) 카페들", "area": "반캉왓 예술가 마을", "areas": ["반캉왓·치앙마이대"], "desc": "", "hours": "화~일 10:00~18:00", "closed": [1], "dayText": "토 또는 일", "days": ["2026-12-12", "2026-12-13"], "q": "Baan Kang Wat Chiang Mai" },
-
-    { "id": "graph-bkw", "cat": "newcafe", "name": "GRAPH Cafe 반캉왓점", "area": "반캉왓", "areas": ["반캉왓·치앙마이대"], "desc": "새로 오픈, 오후 4시쯤 방문 추천", "hours": "매일 09:00~17:00", "dayText": "토 또는 일", "days": ["2026-12-12", "2026-12-13"], "q": "GRAPH Baan Kang Wat Chiang Mai" },
-    { "id": "125garden", "cat": "newcafe", "name": "125 Garden Cafe & Bistro", "area": "산깜팽 (탄타라 근처)", "areas": ["탄타라 주변"], "desc": "새로 오픈한 정원 카페 겸 식당", "hours": "", "dayText": "일", "days": ["2026-12-13"], "q": "125 Garden Cafe Bistro San Kamphaeng" },
-    { "id": "northgate-spirit", "cat": "newcafe", "name": "North Gate Spirit", "area": "올드시티 북문", "areas": ["올드시티"], "desc": "노스게이트 재즈 코업 색소포니스트의 새 프로젝트, 쇼추 하이볼·아포가토", "hours": "09:00~18:00", "dayText": "목", "days": ["2026-12-10"], "q": "North Gate Spirit Chiang Mai" },
-    { "id": "bark-boulder", "cat": "newcafe", "name": "Bark & Boulder", "area": "치앙마이 대학교 안", "areas": ["반캉왓·치앙마이대"], "desc": "미니멀·로프트 감성 신상 카페", "hours": "", "dayText": "월", "days": ["2026-12-14"], "q": "Bark & Boulder Chiang Mai University" },
-    { "id": "mooh", "cat": "newcafe", "name": "MOOH Cafe", "area": "님만해민", "areas": ["님만해민"], "desc": "도넛 맛집", "hours": "", "dayText": "목 또는 월", "days": ["2026-12-10", "2026-12-14"], "q": "MOOH Cafe Nimman Chiang Mai" },
-    { "id": "joogarood", "cat": "newcafe", "name": "Joogarood Cafe (여우·페럿 카페)", "area": "치앙마이 대학교 뒤", "areas": ["반캉왓·치앙마이대"], "desc": "2026년 오픈, 1존 169바트·2존 269바트", "hours": "12:00~19:00, 화요일 휴무", "closed": [2], "dayText": "선택", "days": [], "q": "Joogarood Cafe Chiang Mai" },
-
-    { "id": "kaosoi-nimman", "cat": "food", "name": "Kao Soi Nimman (카오소이 님만)", "area": "님만해민", "areas": ["님만해민"], "desc": "미쉐린 선정, 에어컨 실내석", "hours": "", "dayText": "목 또는 월 점심", "days": ["2026-12-10", "2026-12-14"], "q": "Khao Soi Nimman Chiang Mai" },
-    { "id": "maesai", "cat": "food", "name": "Khao Soi Mae Sai (카오소이 매싸이)", "area": "님만 북쪽", "areas": ["님만해민"], "desc": "줄 길지만 회전 빠름, 에어컨 없음", "hours": "", "dayText": "대안", "days": [], "q": "Khao Soi Mae Sai Chiang Mai" },
-    { "id": "tongtemtoh", "cat": "food", "name": "Tong Tem Toh (통템토)", "area": "님만해민 골목", "areas": ["님만해민"], "desc": "북부 태국 음식, 야외", "hours": "", "dayText": "목 또는 월 저녁", "days": ["2026-12-10", "2026-12-14"], "q": "Tong Tem Toh Chiang Mai" },
-    { "id": "bluenoodle", "cat": "food", "name": "Blue Noodle (블루누들)", "area": "올드시티", "areas": ["올드시티"], "desc": "소고기 국수 80~100바트, 오전 10~11시 추천", "hours": "09:00~18:00", "dayText": "금 점심", "days": ["2026-12-11"], "q": "Blue Noodle Chiang Mai" },
-    { "id": "spchicken", "cat": "food", "name": "SP Chicken (SP 치킨)", "area": "왓 프라싱 근처", "areas": ["올드시티"], "desc": "숯불 통닭", "hours": "", "dayText": "목 B안 또는 토", "days": ["2026-12-10", "2026-12-12"], "q": "SP Chicken Chiang Mai" },
-    { "id": "lertros", "cat": "food", "name": "Lert Ros (럿로스)", "area": "타패 게이트 근처", "areas": ["올드시티"], "desc": "생선구이, 쏨땀", "hours": "12:00~21:00", "dayText": "대안", "days": [], "q": "Lert Ros Chiang Mai" },
-    { "id": "huenphen", "cat": "food", "name": "Huen Phen (흐언펜)", "area": "올드시티", "areas": ["올드시티"], "desc": "북부 태국 음식, 저녁은 분위기 있는 실내", "hours": "", "dayText": "대안", "days": ["2026-12-10"], "q": "Huen Phen Chiang Mai" },
-    { "id": "riverside", "cat": "food", "name": "The Riverside Bar & Restaurant", "area": "강변", "areas": ["강변"], "desc": "강변 태국 음식", "hours": "", "dayText": "금 저녁", "days": ["2026-12-11"], "q": "The Riverside Bar & Restaurant Chiang Mai" },
-    { "id": "goodview", "cat": "food", "name": "Good View Bar & Restaurant", "area": "강변", "areas": ["강변"], "desc": "강변 레스토랑 겸 바", "hours": "", "dayText": "금 저녁 대안", "days": ["2026-12-11"], "q": "Good View Bar Restaurant Chiang Mai" },
-    { "id": "bodhi", "cat": "food", "name": "Bodhi Terrace (아난타라 내)", "area": "강변", "areas": ["강변"], "desc": "강변 뷰 고급 태국 음식, 로맨틱", "hours": "", "dayText": "토 저녁", "days": ["2026-12-12"], "q": "Bodhi Terrace Anantara Chiang Mai" },
-    { "id": "oxygen", "cat": "food", "name": "Oxygen Dining Room (크로스 리버사이드 내)", "area": "강변", "areas": ["강변"], "desc": "파인다이닝", "hours": "", "dayText": "토 저녁 대안", "days": ["2026-12-12"], "q": "Oxygen Dining Room Chiang Mai" },
-
-    { "id": "khunkae", "cat": "juice", "name": "Khun Kae's Juice Bar (쿤캐쥬스바)", "area": "올드타운 문무앙 소이 7", "areas": ["올드시티"], "desc": "설탕 없는 생과일 스무디볼 95바트, 콜드프레스 주스 50바트~", "hours": "09:00~19:30, 금요일 휴무", "closed": [5], "dayText": "목 오전", "days": ["2026-12-10"], "q": "Khun Kae's Juice Bar Chiang Mai" },
-    { "id": "bowlspot", "cat": "juice", "name": "The Bowl Spot", "area": "님만해민", "areas": ["님만해민"], "desc": "스무디볼, 포케 등 건강 브런치 (쿤캐보다 과일 많고 1.5배 가격)", "hours": "", "dayText": "월", "days": ["2026-12-14"], "q": "The Bowl Spot Chiang Mai" },
-    { "id": "mango", "cat": "juice", "name": "망고 스티키 라이스, 생과일", "area": "시장 (징자이, 워킹스트리트)", "areas": ["올드시티"], "desc": "", "hours": "", "dayText": "토, 일", "days": ["2026-12-12", "2026-12-13"], "q": "" },
-
-    { "id": "lila", "cat": "massage", "name": "Lila Thai Massage", "area": "올드시티", "areas": ["올드시티"], "desc": "180시간 교육 받은 인증 마사지사", "hours": "", "dayText": "목 B안", "days": ["2026-12-10"], "q": "Lila Thai Massage Chiang Mai" },
-    { "id": "reliever", "cat": "massage", "name": "Reliever Health Thai Massage", "area": "올드시티 프라포클라오 로드", "areas": ["올드시티"], "desc": "치료 목적의 실력 위주 마사지", "hours": "", "dayText": "목 대안", "days": ["2026-12-10"], "q": "Reliever Health Thai Massage Chiang Mai" },
-    { "id": "fahlanna", "cat": "massage", "name": "Fah Lanna Spa", "area": "시내", "areas": ["시내"], "desc": "타임아웃 추천, 분위기 있는 스파 (커플용)", "hours": "", "dayText": "일", "days": ["2026-12-13"], "q": "Fah Lanna Spa Chiang Mai" },
-    { "id": "healthland", "cat": "massage", "name": "Health Land", "area": "시내", "areas": ["시내"], "desc": "태국 전역 체인, 믿을 수 있는 품질", "hours": "", "dayText": "월", "days": ["2026-12-14"], "q": "Health Land Chiang Mai" },
-
-    { "id": "northgate-jazz", "cat": "jazz", "name": "North Gate Jazz Co-Op", "area": "올드시티 북문", "areas": ["올드시티"], "desc": "2008년부터 운영, 사람이 많아 서서 보는 경우 많음", "hours": "매일 밤 21:00~24:00 라이브", "dayText": "목 밤", "days": ["2026-12-10"], "q": "North Gate Jazz Co-Op Chiang Mai" },
-    { "id": "jazz-alt", "cat": "jazz", "name": "Moment's Notice / The Mellowship / Mahoree City of Music", "area": "시내", "areas": ["시내"], "desc": "치앙마이 국제 재즈의 날 공식 공연장, 더 조용히 앉아서 듣기 좋은 대안 (영업일 확인)", "hours": "", "dayText": "목 밤 대안", "days": ["2026-12-10"], "maps": [
-      { "label": "Moment's Notice", "q": "Moment's Notice Jazz Club Chiang Mai" },
-      { "label": "Mellowship", "q": "The Mellowship Jazz Club Chiang Mai" },
-      { "label": "Mahoree", "q": "Mahoree City of Music Chiang Mai" }
-    ] },
-
-    { "id": "jingjai", "cat": "shop", "name": "징자이 마켓", "area": "올드시티 북쪽", "areas": ["올드시티"], "desc": "토·일 오전 마켓, 수공예품·옷·커피", "hours": "토·일 오전", "dayText": "토 오전", "days": ["2026-12-12"], "q": "Jing Jai Market Chiang Mai" },
-    { "id": "dibdee", "cat": "shop", "name": "딥디바인더 (DIBDEE BINDER)", "area": "올드타운", "areas": ["올드시티"], "desc": "수제 노트, 문구, 엽서, 액세서리", "hours": "10:00~18:00", "dayText": "금", "days": ["2026-12-11"], "q": "DIBDEE BINDER Chiang Mai" },
-    { "id": "changmoi", "cat": "shop", "name": "창모이 빈티지 골목", "area": "올드시티 근처", "areas": ["올드시티"], "desc": "빈티지 옷, 가방, 소품", "hours": "", "dayText": "금", "days": ["2026-12-11"], "q": "Chang Moi Chiang Mai" },
-    { "id": "warorot", "cat": "shop", "name": "와로롯 시장 (깟루앙)", "area": "창모이 근처", "areas": ["올드시티"], "desc": "치앙마이 가장 오래된 시장, 기념품", "hours": "", "dayText": "금", "days": ["2026-12-11"], "q": "Warorot Market Chiang Mai" },
-    { "id": "playworks", "cat": "shop", "name": "플레이웍스 (Playworks)", "area": "", "areas": ["위치 확인 필요"], "desc": "치앙마이 로컬 디자인 브랜드", "hours": "", "dayText": "확인 후", "days": [], "q": "Playworks Chiang Mai" },
-    { "id": "baankangwat", "cat": "shop", "name": "반캉왓", "area": "예술가 마을", "areas": ["반캉왓·치앙마이대"], "desc": "공방, 소품, 카페", "hours": "", "dayText": "토 또는 일", "days": ["2026-12-12", "2026-12-13"], "q": "Baan Kang Wat Chiang Mai" },
-    { "id": "bosang", "cat": "shop", "name": "보상 우산 마을·산깜팽 공예 거리", "area": "탄타라 근처", "areas": ["탄타라 주변"], "desc": "우산, 도자기, 실크", "hours": "", "dayText": "일", "days": ["2026-12-13"], "q": "Bo Sang Umbrella Village" },
-    { "id": "onenimman-maya", "cat": "shop", "name": "원님만, 마야몰", "area": "님만해민", "areas": ["님만해민"], "desc": "쇼핑몰", "hours": "", "dayText": "목, 월", "days": ["2026-12-10", "2026-12-14"], "maps": [
-      { "label": "원님만", "q": "One Nimman Chiang Mai" },
-      { "label": "마야몰", "q": "MAYA Lifestyle Shopping Center Chiang Mai" }
-    ] },
-    { "id": "centralfestival", "cat": "shop", "name": "센트럴 페스티벌", "area": "탄타라 쪽", "areas": ["탄타라 주변"], "desc": "쇼핑몰", "hours": "", "dayText": "토", "days": ["2026-12-12"], "q": "Central Festival Chiang Mai" },
-
-    { "id": "panpuri-onenimman", "cat": "scent", "name": "PAÑPURI 센소리얼 부티크", "area": "원님만 Zone B 1층", "areas": ["님만해민"], "desc": "방콕에서 산 판퓨리. 오일, 향 제품", "hours": "월~금 11:00~21:00, 토·일 11:00~22:00", "dayText": "목, 월 (원님만)", "days": ["2026-12-10", "2026-12-14"], "q": "PANPURI One Nimman Chiang Mai" },
-    { "id": "panpuri-maya", "cat": "scent", "name": "PAÑPURI 마야", "area": "마야몰 G층", "areas": ["님만해민"], "desc": "", "hours": "매일 10:00~22:00", "dayText": "", "days": [], "q": "PANPURI MAYA Chiang Mai" },
-    { "id": "panpuri-wellness", "cat": "scent", "name": "PAÑPURI 웰니스 스위트", "area": "원님만", "areas": ["님만해민"], "desc": "웰니스 체험 공간", "hours": "매일 10:00~22:00", "dayText": "", "days": [], "q": "PANPURI Wellness One Nimman" },
-    { "id": "panpuri-kingpower", "cat": "scent", "name": "PAÑPURI 킹파워", "area": "치앙마이 공항 국제선 출국장", "areas": ["공항"], "desc": "출국 전 마지막 구매", "hours": "10:00~22:00", "dayText": "월 밤 (공항)", "days": ["2026-12-14"], "q": "King Power Chiang Mai International Airport" },
-    { "id": "thann", "cat": "scent", "name": "THANN 플래그십", "area": "왓 체디 루앙 맞은편 (프라포클라오 로드)", "areas": ["올드시티"], "desc": "태국 대표 뷰티 브랜드", "hours": "매일 10:00~22:00", "dayText": "목 B안", "days": ["2026-12-10"], "q": "THANN Wat Chedi Luang Chiang Mai" },
-    { "id": "botanique", "cat": "scent", "name": "Botanique (보타니크)", "area": "센트럴 에어포트 3층, 센트럴 페스티벌 G층", "areas": ["시내", "탄타라 주변"], "desc": "현지 식물로 만든 포푸리, 향 믹스 가능", "hours": "", "dayText": "", "days": [], "maps": [
-      { "label": "센트럴 에어포트", "q": "Central Chiangmai Airport" },
-      { "label": "센트럴 페스티벌", "q": "Central Festival Chiang Mai" }
-    ] },
-    { "id": "copenn", "cat": "scent", "name": "copenn.", "area": "치앙마이 매장 (위치 확인)", "areas": ["위치 확인 필요"], "desc": "디자인 중심 태국 향 브랜드, 캔들·룸스프레이·핸드크림", "hours": "", "dayText": "", "days": [], "q": "copenn Chiang Mai" },
-    { "id": "local-soap", "cat": "scent", "name": "로컬 수제 비누, 캔들", "area": "징자이 마켓, 워킹스트리트", "areas": ["올드시티"], "desc": "", "hours": "", "dayText": "토, 일", "days": ["2026-12-12", "2026-12-13"], "q": "" }
+  "areaOrder": [
+    "님만해민",
+    "올드시티",
+    "강변",
+    "탄타라 주변",
+    "반캉왓·치앙마이대",
+    "시내",
+    "공항",
+    "위치 확인 필요"
   ],
-
+  "places": [
+    {
+      "id": "roast8ry",
+      "cat": "cafe",
+      "name": "Roast8ry Lab (로스트리 랩)",
+      "area": "님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "라떼 아트 챔피언 운영, 시그니처 '사탄 라떼'",
+      "hours": "",
+      "dayText": "목 또는 월",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "Roast8ry Lab Chiang Mai",
+      "menu": "사탄 라떼 (라떼 아트 시그니처)",
+      "tip": ""
+    },
+    {
+      "id": "claycafe",
+      "cat": "cafe",
+      "name": "Clay Cafe (클레이 카페)",
+      "area": "님만해민 소이 5",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "아기자기한 포토존",
+      "hours": "08:30~20:00",
+      "dayText": "목 브런치",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Clay Cafe Nimman Chiang Mai",
+      "menu": "",
+      "tip": "음식·음료 평이 좋음"
+    },
+    {
+      "id": "graph",
+      "cat": "cafe",
+      "name": "Graph Cafe (그래프)",
+      "area": "원님만, 올드타운",
+      "areas": [
+        "님만해민",
+        "올드시티"
+      ],
+      "desc": "실험적인 시그니처 커피, 인더스트리얼 감성",
+      "hours": "",
+      "dayText": "목 또는 월",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "Graph Cafe Chiang Mai",
+      "menu": "모노크롬 (숯 블랙 라떼)",
+      "tip": ""
+    },
+    {
+      "id": "akhaama",
+      "cat": "cafe",
+      "name": "Akha Ama Coffee (아카 아마) 프라싱점",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "아카족 마을 원두, 사원 옆",
+      "hours": "",
+      "dayText": "목 (사원 산책 때)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Akha Ama Coffee Phra Singh",
+      "menu": "마니마나 (꿀·시트러스 아이스 에스프레소), 더티 라떼, 핫 카페라떼",
+      "tip": "원두 골라서 주문 가능"
+    },
+    {
+      "id": "slow3",
+      "cat": "cafe",
+      "name": "Slow3 Coffee",
+      "area": "타패 게이트 옆",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "",
+      "hours": "",
+      "dayText": "금",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "Slow3 Coffee Chiang Mai"
+    },
+    {
+      "id": "bart",
+      "cat": "cafe",
+      "name": "Bart Coffee (바트커피)",
+      "area": "올드타운",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "딥디바인더 소품샵 바로 앞",
+      "hours": "",
+      "dayText": "금",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "Bart Coffee Chiang Mai"
+    },
+    {
+      "id": "baankangwat-cafes",
+      "cat": "cafe",
+      "name": "반캉왓 (Baan Kang Wat) 카페들",
+      "area": "반캉왓 예술가 마을",
+      "areas": [
+        "반캉왓·치앙마이대"
+      ],
+      "desc": "",
+      "hours": "화~일 10:00~18:00",
+      "closed": [
+        1
+      ],
+      "dayText": "토 또는 일",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "q": "Baan Kang Wat Chiang Mai"
+    },
+    {
+      "id": "graph-bkw",
+      "cat": "newcafe",
+      "name": "GRAPH Cafe 반캉왓점",
+      "area": "반캉왓",
+      "areas": [
+        "반캉왓·치앙마이대"
+      ],
+      "desc": "새로 오픈, 오후 4시쯤 방문 추천",
+      "hours": "매일 09:00~17:00",
+      "dayText": "토 또는 일",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "q": "GRAPH Baan Kang Wat Chiang Mai"
+    },
+    {
+      "id": "125garden",
+      "cat": "newcafe",
+      "name": "125 Garden Cafe & Bistro",
+      "area": "산깜팽 (탄타라 근처)",
+      "areas": [
+        "탄타라 주변"
+      ],
+      "desc": "새로 오픈한 정원 카페 겸 식당",
+      "hours": "",
+      "dayText": "일",
+      "days": [
+        "2026-12-13"
+      ],
+      "q": "125 Garden Cafe Bistro San Kamphaeng"
+    },
+    {
+      "id": "northgate-spirit",
+      "cat": "newcafe",
+      "name": "North Gate Spirit",
+      "area": "올드시티 북문",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "노스게이트 재즈 코업 색소포니스트의 새 프로젝트, 쇼추 하이볼·아포가토",
+      "hours": "09:00~18:00",
+      "dayText": "목",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "North Gate Spirit Chiang Mai",
+      "menu": "쇼추 하이볼 (150바트~), 쇼추 아포가토",
+      "tip": ""
+    },
+    {
+      "id": "bark-boulder",
+      "cat": "newcafe",
+      "name": "Bark & Boulder",
+      "area": "치앙마이 대학교 안",
+      "areas": [
+        "반캉왓·치앙마이대"
+      ],
+      "desc": "미니멀·로프트 감성 신상 카페",
+      "hours": "",
+      "dayText": "월",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "Bark & Boulder Chiang Mai University"
+    },
+    {
+      "id": "mooh",
+      "cat": "newcafe",
+      "name": "MOOH Cafe",
+      "area": "님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "도넛 맛집",
+      "hours": "",
+      "dayText": "목 또는 월",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "MOOH Cafe Nimman Chiang Mai",
+      "menu": "도넛",
+      "tip": ""
+    },
+    {
+      "id": "joogarood",
+      "cat": "newcafe",
+      "name": "Joogarood Cafe (여우·페럿 카페)",
+      "area": "치앙마이 대학교 뒤",
+      "areas": [
+        "반캉왓·치앙마이대"
+      ],
+      "desc": "2026년 오픈, 1존 169바트·2존 269바트",
+      "hours": "12:00~19:00, 화요일 휴무",
+      "closed": [
+        2
+      ],
+      "dayText": "선택",
+      "days": [],
+      "q": "Joogarood Cafe Chiang Mai"
+    },
+    {
+      "id": "kaosoi-nimman",
+      "cat": "food",
+      "name": "Kao Soi Nimman (카오소이 님만)",
+      "area": "님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "미쉐린 선정, 에어컨 실내석",
+      "hours": "",
+      "dayText": "목 또는 월 점심",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "Khao Soi Nimman Chiang Mai",
+      "menu": "카오소이 무텃 (튀긴 돼지고기), 카오소이 푸님 (게), 빅볼 (토핑 많음, 약 2배 가격)",
+      "tip": "번호표 대기, 에어컨 실내석"
+    },
+    {
+      "id": "maesai",
+      "cat": "food",
+      "name": "Khao Soi Mae Sai (카오소이 매싸이)",
+      "area": "님만 북쪽",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "줄 길지만 회전 빠름, 에어컨 없음",
+      "hours": "",
+      "dayText": "대안",
+      "days": [],
+      "q": "Khao Soi Mae Sai Chiang Mai",
+      "menu": "카오소이 (닭·소·돼지 선택)",
+      "tip": "에어컨 없음, 맵다"
+    },
+    {
+      "id": "tongtemtoh",
+      "cat": "food",
+      "name": "Tong Tem Toh (통템토)",
+      "area": "님만해민 골목",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "북부 태국 음식, 야외",
+      "hours": "",
+      "dayText": "목 또는 월 저녁",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "Tong Tem Toh Chiang Mai",
+      "menu": "남프릭눔 (풋고추 딥), 로스트 치킨, 북부 소시지 사이우아",
+      "tip": "대기 길어서 QueQ 앱으로 줄 서기"
+    },
+    {
+      "id": "bluenoodle",
+      "cat": "food",
+      "name": "Blue Noodle (블루누들)",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "소고기 국수 80~100바트, 오전 10~11시 추천",
+      "hours": "09:00~18:00",
+      "dayText": "금 점심",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "Blue Noodle Chiang Mai",
+      "menu": "8번 소고기 국수 (M 80바트, L 100바트)",
+      "tip": "얇은 면(센렉) 추천, 오전 10~11시 방문"
+    },
+    {
+      "id": "spchicken",
+      "cat": "food",
+      "name": "SP Chicken (SP 치킨)",
+      "area": "왓 프라싱 근처",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "숯불 통닭",
+      "hours": "10:00~17:00",
+      "dayText": "목 B안 또는 토",
+      "days": [
+        "2026-12-10",
+        "2026-12-12"
+      ],
+      "q": "SP Chicken Chiang Mai",
+      "menu": "마늘 로스트 치킨 (반 마리·한 마리), 쏨땀, 찹쌀밥, 돼지 립, 공심채",
+      "tip": "재료 소진 시 마감, 체크 주문지"
+    },
+    {
+      "id": "lertros",
+      "cat": "food",
+      "name": "Lert Ros (럿로스)",
+      "area": "타패 게이트 근처",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "생선구이, 쏨땀",
+      "hours": "12:00~21:00",
+      "dayText": "대안",
+      "days": [],
+      "q": "Lert Ros Chiang Mai",
+      "menu": "틸라피아 생선구이 150바트, 옥수수 쏨땀 50바트",
+      "tip": "생선은 15~20분 걸림"
+    },
+    {
+      "id": "huenphen",
+      "cat": "food",
+      "name": "Huen Phen (흐언펜)",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "북부 태국 음식, 저녁은 분위기 있는 실내",
+      "hours": "",
+      "dayText": "대안",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Huen Phen Chiang Mai",
+      "menu": "갱항레 (북부식 돼지고기 카레), 남프릭 딥 플레이트",
+      "tip": "저녁은 분위기 있는 실내"
+    },
+    {
+      "id": "riverside",
+      "cat": "food",
+      "name": "The Riverside Bar & Restaurant",
+      "area": "강변",
+      "areas": [
+        "강변"
+      ],
+      "desc": "강변 태국 음식",
+      "hours": "",
+      "dayText": "금 저녁",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "The Riverside Bar & Restaurant Chiang Mai",
+      "menu": "",
+      "tip": ""
+    },
+    {
+      "id": "goodview",
+      "cat": "food",
+      "name": "Good View Bar & Restaurant",
+      "area": "강변",
+      "areas": [
+        "강변"
+      ],
+      "desc": "강변 레스토랑 겸 바",
+      "hours": "",
+      "dayText": "금 저녁 대안",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "Good View Bar Restaurant Chiang Mai"
+    },
+    {
+      "id": "bodhi",
+      "cat": "food",
+      "name": "Bodhi Terrace (아난타라 내)",
+      "area": "강변",
+      "areas": [
+        "강변"
+      ],
+      "desc": "강변 뷰 고급 태국 음식, 로맨틱",
+      "hours": "",
+      "dayText": "토 저녁",
+      "days": [
+        "2026-12-12"
+      ],
+      "q": "Bodhi Terrace Anantara Chiang Mai",
+      "menu": "",
+      "tip": ""
+    },
+    {
+      "id": "oxygen",
+      "cat": "food",
+      "name": "Oxygen Dining Room (크로스 리버사이드 내)",
+      "area": "강변",
+      "areas": [
+        "강변"
+      ],
+      "desc": "파인다이닝",
+      "hours": "",
+      "dayText": "토 저녁 대안",
+      "days": [
+        "2026-12-12"
+      ],
+      "q": "Oxygen Dining Room Chiang Mai"
+    },
+    {
+      "id": "walking-street",
+      "cat": "food",
+      "name": "선데이 워킹스트리트 길거리 음식",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "일요일 저녁 길거리 음식으로 저녁",
+      "hours": "",
+      "dayText": "일 저녁",
+      "days": [
+        "2026-12-13"
+      ],
+      "q": "Sunday Walking Street Chiang Mai",
+      "menu": "팟타이 50바트, 무삥 (돼지 꼬치) 10바트, 바나나 로띠 40바트",
+      "tip": ""
+    },
+    {
+      "id": "khunkae",
+      "cat": "juice",
+      "name": "Khun Kae's Juice Bar (쿤캐쥬스바)",
+      "area": "올드타운 문무앙 소이 7",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "설탕 없는 생과일 스무디볼 95바트, 콜드프레스 주스 50바트~",
+      "hours": "09:00~19:30, 금요일 휴무",
+      "closed": [
+        5
+      ],
+      "dayText": "목 오전",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Khun Kae's Juice Bar Chiang Mai",
+      "menu": "스무디볼 95바트 (망고, 믹스베리, 그린: 아보카도·시금치), 콜드프레스 주스 50바트~",
+      "tip": "설탕·시럽 없음, 오픈 직후가 한산, 금요일 휴무"
+    },
+    {
+      "id": "bowlspot",
+      "cat": "juice",
+      "name": "The Bowl Spot",
+      "area": "님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "스무디볼, 포케 등 건강 브런치 (쿤캐보다 과일 많고 1.5배 가격)",
+      "hours": "",
+      "dayText": "월",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "The Bowl Spot Chiang Mai",
+      "menu": "망고 스무디볼, 포케, 데리야키 치킨 덮밥",
+      "tip": ""
+    },
+    {
+      "id": "mango",
+      "cat": "juice",
+      "name": "망고 스티키 라이스, 생과일",
+      "area": "시장 (징자이, 워킹스트리트)",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "",
+      "hours": "",
+      "dayText": "토, 일",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "q": ""
+    },
+    {
+      "id": "lila",
+      "cat": "massage",
+      "name": "Lila Thai Massage",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "180시간 교육 받은 인증 마사지사",
+      "hours": "",
+      "dayText": "목 B안",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Lila Thai Massage Chiang Mai"
+    },
+    {
+      "id": "reliever",
+      "cat": "massage",
+      "name": "Reliever Health Thai Massage",
+      "area": "올드시티 프라포클라오 로드",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "치료 목적의 실력 위주 마사지",
+      "hours": "",
+      "dayText": "목 대안",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Reliever Health Thai Massage Chiang Mai"
+    },
+    {
+      "id": "fahlanna",
+      "cat": "massage",
+      "name": "Fah Lanna Spa",
+      "area": "시내",
+      "areas": [
+        "시내"
+      ],
+      "desc": "타임아웃 추천, 분위기 있는 스파 (커플용)",
+      "hours": "",
+      "dayText": "일",
+      "days": [
+        "2026-12-13"
+      ],
+      "q": "Fah Lanna Spa Chiang Mai"
+    },
+    {
+      "id": "healthland",
+      "cat": "massage",
+      "name": "Health Land",
+      "area": "시내",
+      "areas": [
+        "시내"
+      ],
+      "desc": "태국 전역 체인, 믿을 수 있는 품질",
+      "hours": "",
+      "dayText": "월",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "Health Land Chiang Mai"
+    },
+    {
+      "id": "northgate-jazz",
+      "cat": "jazz",
+      "name": "North Gate Jazz Co-Op",
+      "area": "올드시티 북문",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "2008년부터 운영, 사람이 많아 서서 보는 경우 많음",
+      "hours": "매일 밤 21:00~24:00 라이브",
+      "dayText": "목 밤",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "North Gate Jazz Co-Op Chiang Mai"
+    },
+    {
+      "id": "jazz-alt",
+      "cat": "jazz",
+      "name": "Moment's Notice / The Mellowship / Mahoree City of Music",
+      "area": "시내",
+      "areas": [
+        "시내"
+      ],
+      "desc": "치앙마이 국제 재즈의 날 공식 공연장, 더 조용히 앉아서 듣기 좋은 대안 (영업일 확인)",
+      "hours": "",
+      "dayText": "목 밤 대안",
+      "days": [
+        "2026-12-10"
+      ],
+      "maps": [
+        {
+          "label": "Moment's Notice",
+          "q": "Moment's Notice Jazz Club Chiang Mai"
+        },
+        {
+          "label": "Mellowship",
+          "q": "The Mellowship Jazz Club Chiang Mai"
+        },
+        {
+          "label": "Mahoree",
+          "q": "Mahoree City of Music Chiang Mai"
+        }
+      ]
+    },
+    {
+      "id": "jingjai",
+      "cat": "shop",
+      "name": "징자이 마켓",
+      "area": "올드시티 북쪽",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "토·일 오전 마켓, 수공예품·옷·커피",
+      "hours": "토·일 오전",
+      "dayText": "토 오전",
+      "days": [
+        "2026-12-12"
+      ],
+      "q": "Jing Jai Market Chiang Mai"
+    },
+    {
+      "id": "dibdee",
+      "cat": "shop",
+      "name": "딥디바인더 (DIBDEE BINDER)",
+      "area": "올드타운",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "수제 노트, 문구, 엽서, 액세서리",
+      "hours": "10:00~18:00",
+      "dayText": "금",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "DIBDEE BINDER Chiang Mai"
+    },
+    {
+      "id": "changmoi",
+      "cat": "shop",
+      "name": "창모이 빈티지 골목",
+      "area": "올드시티 근처",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "빈티지 옷, 가방, 소품",
+      "hours": "",
+      "dayText": "금",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "Chang Moi Chiang Mai"
+    },
+    {
+      "id": "warorot",
+      "cat": "shop",
+      "name": "와로롯 시장 (깟루앙)",
+      "area": "창모이 근처",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "치앙마이 가장 오래된 시장, 기념품",
+      "hours": "",
+      "dayText": "금",
+      "days": [
+        "2026-12-11"
+      ],
+      "q": "Warorot Market Chiang Mai"
+    },
+    {
+      "id": "playworks",
+      "cat": "clothes",
+      "name": "플레이웍스 (Playworks)",
+      "area": "마야몰 맞은편, 님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "치앙마이 로컬 디자인 브랜드. 치앙마이 기념 티셔츠, 엽서, 에코백. 카드 가능",
+      "hours": "매일 09:00~22:00",
+      "dayText": "목 또는 월",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "Playworks Chiang Mai"
+    },
+    {
+      "id": "baankangwat",
+      "cat": "shop",
+      "name": "반캉왓",
+      "area": "예술가 마을",
+      "areas": [
+        "반캉왓·치앙마이대"
+      ],
+      "desc": "공방, 소품, 카페",
+      "hours": "",
+      "dayText": "토 또는 일",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "q": "Baan Kang Wat Chiang Mai"
+    },
+    {
+      "id": "bosang",
+      "cat": "shop",
+      "name": "보상 우산 마을·산깜팽 공예 거리",
+      "area": "탄타라 근처",
+      "areas": [
+        "탄타라 주변"
+      ],
+      "desc": "우산, 도자기, 실크",
+      "hours": "",
+      "dayText": "일",
+      "days": [
+        "2026-12-13"
+      ],
+      "q": "Bo Sang Umbrella Village"
+    },
+    {
+      "id": "onenimman-maya",
+      "cat": "shop",
+      "name": "원님만, 마야몰",
+      "area": "님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "쇼핑몰",
+      "hours": "",
+      "dayText": "목, 월",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "maps": [
+        {
+          "label": "원님만",
+          "q": "One Nimman Chiang Mai"
+        },
+        {
+          "label": "마야몰",
+          "q": "MAYA Lifestyle Shopping Center Chiang Mai"
+        }
+      ]
+    },
+    {
+      "id": "centralfestival",
+      "cat": "shop",
+      "name": "센트럴 페스티벌",
+      "area": "탄타라 쪽",
+      "areas": [
+        "탄타라 주변"
+      ],
+      "desc": "쇼핑몰",
+      "hours": "",
+      "dayText": "토",
+      "days": [
+        "2026-12-12"
+      ],
+      "q": "Central Festival Chiang Mai"
+    },
+    {
+      "id": "bkkayy",
+      "cat": "clothes",
+      "name": "BKKAYY 티셔츠 (HUG CRAFT 매장)",
+      "area": "센트럴 에어포트",
+      "areas": [
+        "시내"
+      ],
+      "desc": "태국 음식·과일 그림 티셔츠, 선물 포장",
+      "hours": "",
+      "dayText": "월",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "HUG CRAFT Central Chiangmai Airport"
+    },
+    {
+      "id": "september-sunshine",
+      "cat": "clothes",
+      "name": "September Sunshine",
+      "area": "님만해민 소이 9",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "로컬 의류 편집숍",
+      "hours": "09:00~21:00",
+      "dayText": "목 또는 월",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "September Sunshine Nimman Chiang Mai"
+    },
+    {
+      "id": "elephant-pants",
+      "cat": "clothes",
+      "name": "코끼리 바지, 린넨 옷",
+      "area": "선데이 워킹스트리트, 와로롯 시장",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "시장에서 흥정해서 사기",
+      "hours": "",
+      "dayText": "일, 금",
+      "days": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "q": ""
+    },
+    {
+      "id": "panpuri-onenimman",
+      "cat": "scent",
+      "name": "PAÑPURI 센소리얼 부티크",
+      "area": "원님만 Zone B 1층",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "방콕에서 산 판퓨리. 오일, 향 제품",
+      "hours": "월~금 11:00~21:00, 토·일 11:00~22:00",
+      "dayText": "목, 월 (원님만)",
+      "days": [
+        "2026-12-10",
+        "2026-12-14"
+      ],
+      "q": "PANPURI One Nimman Chiang Mai"
+    },
+    {
+      "id": "panpuri-maya",
+      "cat": "scent",
+      "name": "PAÑPURI 마야",
+      "area": "마야몰 G층",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "",
+      "hours": "매일 10:00~22:00",
+      "dayText": "",
+      "days": [],
+      "q": "PANPURI MAYA Chiang Mai"
+    },
+    {
+      "id": "panpuri-wellness",
+      "cat": "scent",
+      "name": "PAÑPURI 웰니스 스위트",
+      "area": "원님만",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "웰니스 체험 공간",
+      "hours": "매일 10:00~22:00",
+      "dayText": "",
+      "days": [],
+      "q": "PANPURI Wellness One Nimman"
+    },
+    {
+      "id": "panpuri-kingpower",
+      "cat": "scent",
+      "name": "PAÑPURI 킹파워",
+      "area": "치앙마이 공항 국제선 출국장",
+      "areas": [
+        "공항"
+      ],
+      "desc": "출국 전 마지막 구매",
+      "hours": "10:00~22:00",
+      "dayText": "월 밤 (공항)",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "King Power Chiang Mai International Airport"
+    },
+    {
+      "id": "thann",
+      "cat": "scent",
+      "name": "THANN 플래그십",
+      "area": "왓 체디 루앙 맞은편 (프라포클라오 로드)",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "태국 대표 뷰티 브랜드",
+      "hours": "매일 10:00~22:00",
+      "dayText": "목 B안",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "THANN Wat Chedi Luang Chiang Mai"
+    },
+    {
+      "id": "botanique",
+      "cat": "scent",
+      "name": "Botanique (보타니크)",
+      "area": "센트럴 에어포트 3층, 센트럴 페스티벌 G층",
+      "areas": [
+        "시내",
+        "탄타라 주변"
+      ],
+      "desc": "현지 식물로 만든 포푸리, 향 믹스 가능",
+      "hours": "",
+      "dayText": "",
+      "days": [],
+      "maps": [
+        {
+          "label": "센트럴 에어포트",
+          "q": "Central Chiangmai Airport"
+        },
+        {
+          "label": "센트럴 페스티벌",
+          "q": "Central Festival Chiang Mai"
+        }
+      ]
+    },
+    {
+      "id": "copenn",
+      "cat": "scent",
+      "name": "copenn.",
+      "area": "치앙마이 매장 (위치 확인)",
+      "areas": [
+        "위치 확인 필요"
+      ],
+      "desc": "디자인 중심 태국 향 브랜드, 캔들·룸스프레이·핸드크림",
+      "hours": "",
+      "dayText": "",
+      "days": [],
+      "q": "copenn Chiang Mai"
+    },
+    {
+      "id": "local-soap",
+      "cat": "scent",
+      "name": "로컬 수제 비누, 캔들",
+      "area": "징자이 마켓, 워킹스트리트",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "",
+      "hours": "",
+      "dayText": "토, 일",
+      "days": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "q": ""
+    }
+  ],
   "shopping": {
     "groups": [
       {
@@ -423,9 +1635,18 @@
         "budget": "1개당 50~150바트",
         "where": "림핑 슈퍼마켓(원님만 지하), 센트럴 에어포트",
         "items": [
-          { "id": "c1", "text": "도이캄(왕실 프로젝트) 건과일" },
-          { "id": "c2", "text": "코코넛칩" },
-          { "id": "c3", "text": "타이티 믹스" }
+          {
+            "id": "c1",
+            "text": "도이캄(왕실 프로젝트) 건과일"
+          },
+          {
+            "id": "c2",
+            "text": "코코넛칩"
+          },
+          {
+            "id": "c3",
+            "text": "타이티 믹스"
+          }
         ],
         "note": "개별 포장 위주"
       },
@@ -436,11 +1657,26 @@
         "budget": "1개당 200~500바트",
         "where": "원님만, 카페, 딥디바인더, 징자이 마켓",
         "items": [
-          { "id": "f1", "text": "치앙마이 원두" },
-          { "id": "f2", "text": "레몬그라스 핸드크림·디퓨저" },
-          { "id": "f3", "text": "작은 향 제품 (판퓨리, 보타니크)" },
-          { "id": "f4", "text": "딥디바인더 수제 노트" },
-          { "id": "f5", "text": "플레이웍스 소품" }
+          {
+            "id": "f1",
+            "text": "치앙마이 원두"
+          },
+          {
+            "id": "f2",
+            "text": "레몬그라스 핸드크림·디퓨저"
+          },
+          {
+            "id": "f3",
+            "text": "작은 향 제품 (판퓨리, 보타니크)"
+          },
+          {
+            "id": "f4",
+            "text": "딥디바인더 수제 노트"
+          },
+          {
+            "id": "f5",
+            "text": "플레이웍스 소품"
+          }
         ],
         "note": ""
       },
@@ -451,13 +1687,54 @@
         "budget": "어머님 1,500~4,000바트 · 아버님 300~1,500바트",
         "where": "산깜팽 공예 거리, 보상 우산 마을, 카페, 슈퍼마켓",
         "items": [
-          { "id": "p1", "text": "어머님: 실크 스카프 (1,500~4,000바트)" },
-          { "id": "p2", "text": "어머님: 셀라돈 찻잔" },
-          { "id": "p3", "text": "아버님: 진공 포장 차·원두" },
-          { "id": "p4", "text": "아버님: 꿀" },
-          { "id": "p5", "text": "아버님: 셀라돈 찻잔" }
+          {
+            "id": "p1",
+            "text": "어머님: 실크 스카프 (1,500~4,000바트)"
+          },
+          {
+            "id": "p2",
+            "text": "어머님: 셀라돈 찻잔"
+          },
+          {
+            "id": "p3",
+            "text": "아버님: 진공 포장 차·원두"
+          },
+          {
+            "id": "p4",
+            "text": "아버님: 꿀"
+          },
+          {
+            "id": "p5",
+            "text": "아버님: 셀라돈 찻잔"
+          }
         ],
         "note": ""
+      },
+      {
+        "id": "clothes",
+        "name": "옷 쇼핑",
+        "qty": "",
+        "budget": "",
+        "where": "플레이웍스, HUG CRAFT(센트럴 에어포트), September Sunshine, 선데이 워킹스트리트, 와로롯 시장",
+        "items": [
+          {
+            "id": "w1",
+            "text": "치앙마이 기념 티셔츠·에코백 (플레이웍스)"
+          },
+          {
+            "id": "w2",
+            "text": "BKKAYY 음식·과일 티셔츠 (선물 포장)"
+          },
+          {
+            "id": "w3",
+            "text": "코끼리 바지"
+          },
+          {
+            "id": "w4",
+            "text": "린넨 옷"
+          }
+        ],
+        "note": "우리, 지인 선물"
       },
       {
         "id": "us",
@@ -466,9 +1743,18 @@
         "budget": "",
         "where": "징자이 마켓, 보상",
         "items": [
-          { "id": "u1", "text": "징자이 수공예품" },
-          { "id": "u2", "text": "보상 우산" },
-          { "id": "u3", "text": "도자기 컵" }
+          {
+            "id": "u1",
+            "text": "징자이 수공예품"
+          },
+          {
+            "id": "u2",
+            "text": "보상 우산"
+          },
+          {
+            "id": "u3",
+            "text": "도자기 컵"
+          }
         ],
         "note": ""
       }
@@ -479,7 +1765,6 @@
       "귀국 수하물 15+20kg, 무거운 도자기는 기내 가방이나 옷으로 감싸기"
     ]
   },
-
   "tours": [
     {
       "id": "elephant",
@@ -547,7 +1832,6 @@
     "하지 않을 것: 코끼리 목욕, 끈적이 폭포 오르기",
     "탄타라 3박(12/11~14)은 투어 없음"
   ],
-
   "money": {
     "defaultRate": 40,
     "notes": [
@@ -558,19 +1842,73 @@
       "현금이 필요한 곳: 로컬 마사지, 시장, 길거리 음식, 팁"
     ]
   },
-
   "prep": [
-    { "id": "tdac", "text": "태국 디지털 입국카드(TDAC) 작성", "default": true, "note": "입국심사 때 이메일로 받은 QR코드 보여주기" },
-    { "id": "apps", "text": "그랩·볼트 앱 설치", "default": true, "note": "인드라이브는 선택 (가장 저렴, 현금만)" },
-    { "id": "esim", "text": "eSIM 또는 유심", "default": false, "note": "" },
-    { "id": "cash", "text": "현금 4,000~5,000바트 준비", "default": false, "note": "한국 우대 환전 또는 공항 ATM 1회 (수수료 건당 220바트)" },
-    { "id": "wallet", "text": "트래블월렛 약 10,000바트 충전", "default": false, "note": "" },
-    { "id": "airbnb", "text": "아스트라 스카이 리버(12/9~11) 예약 + 셀프 체크인 방법 확인", "default": true, "note": "우편함에서 키 꺼내서 키태그" },
-    { "id": "lasthotel", "text": "12/14 이비스 치앙마이 님만 예약", "default": true, "note": "" },
-    { "id": "elephant", "text": "(A안이면) Elephant Nature Park 예약", "default": false, "note": "12/9 태국 시간 14시(한국 16시) 마감" },
-    { "id": "clothes", "text": "사원용 긴바지 또는 롱스커트, 숄 챙기기", "default": false, "note": "사원 복장: 어깨와 무릎 가리기" },
-    { "id": "swim", "text": "수영복 2벌 챙기기", "default": false, "note": "탄타라 풀빌라" },
-    { "id": "padding", "text": "출국일 두꺼운 패딩은 공항 주차한 차에 두기", "default": false, "note": "" }
+    {
+      "id": "tdac",
+      "text": "태국 디지털 입국카드(TDAC) 작성",
+      "default": true,
+      "note": "입국심사 때 이메일로 받은 QR코드 보여주기"
+    },
+    {
+      "id": "apps",
+      "text": "그랩·볼트 앱 설치",
+      "default": true,
+      "note": "인드라이브는 선택 (가장 저렴, 현금만)"
+    },
+    {
+      "id": "esim",
+      "text": "eSIM 또는 유심",
+      "default": false,
+      "note": ""
+    },
+    {
+      "id": "cash",
+      "text": "현금 4,000~5,000바트 준비",
+      "default": false,
+      "note": "한국 우대 환전 또는 공항 ATM 1회 (수수료 건당 220바트)"
+    },
+    {
+      "id": "wallet",
+      "text": "트래블월렛 약 10,000바트 충전",
+      "default": false,
+      "note": ""
+    },
+    {
+      "id": "airbnb",
+      "text": "아스트라 스카이 리버(12/9~11) 예약 + 셀프 체크인 방법 확인",
+      "default": true,
+      "note": "우편함에서 키 꺼내서 키태그"
+    },
+    {
+      "id": "lasthotel",
+      "text": "12/14 이비스 치앙마이 님만 예약",
+      "default": true,
+      "note": ""
+    },
+    {
+      "id": "elephant",
+      "text": "(A안이면) Elephant Nature Park 예약",
+      "default": false,
+      "note": "12/9 태국 시간 14시(한국 16시) 마감"
+    },
+    {
+      "id": "clothes",
+      "text": "사원용 긴바지 또는 롱스커트, 숄 챙기기",
+      "default": false,
+      "note": "사원 복장: 어깨와 무릎 가리기"
+    },
+    {
+      "id": "swim",
+      "text": "수영복 2벌 챙기기",
+      "default": false,
+      "note": "탄타라 풀빌라"
+    },
+    {
+      "id": "padding",
+      "text": "출국일 두꺼운 패딩은 공항 주차한 차에 두기",
+      "default": false,
+      "note": ""
+    }
   ],
   "prepNote": "상세 짐 체크리스트는 Claude Sheets \"치앙마이 짐 체크리스트\"에 있음",
   "packing": [
@@ -578,19 +1916,45 @@
     "반팔 5, 하의 3, 사원용 긴바지 또는 롱스커트 1, 숄 1, 얇은 긴팔 1, 속옷·양말 6세트, 잠옷 1~2, 수영복 2",
     "신발: 메리제인 통굽 운동화(신고 감), 샌들, 쪼리"
   ],
-
   "emergency": [
-    { "id": "tourist-police", "name": "관광경찰", "phone": "1155", "note": "" },
-    { "id": "embassy", "name": "주태국 한국대사관", "phone": "", "note": "" },
-    { "id": "tantara-phone", "name": "탄타라 리조트", "phone": "", "note": "" },
-    { "id": "airbnb-host", "name": "에어비앤비 호스트", "phone": "", "note": "앱 메시지로 연락" },
-    { "id": "last-phone", "name": "이비스 치앙마이 님만", "phone": "", "note": "" }
+    {
+      "id": "tourist-police",
+      "name": "관광경찰",
+      "phone": "1155",
+      "note": ""
+    },
+    {
+      "id": "embassy",
+      "name": "주태국 한국대사관",
+      "phone": "",
+      "note": ""
+    },
+    {
+      "id": "tantara-phone",
+      "name": "탄타라 리조트",
+      "phone": "",
+      "note": ""
+    },
+    {
+      "id": "airbnb-host",
+      "name": "에어비앤비 호스트",
+      "phone": "",
+      "note": "앱 메시지로 연락"
+    },
+    {
+      "id": "last-phone",
+      "name": "이비스 치앙마이 님만",
+      "phone": "",
+      "note": ""
+    }
   ],
-
   "tips": [
     {
       "title": "사원 복장",
-      "items": ["어깨와 무릎 가리기", "사원용 긴바지 또는 롱스커트, 숄 챙기기"]
+      "items": [
+        "어깨와 무릎 가리기",
+        "사원용 긴바지 또는 롱스커트, 숄 챙기기"
+      ]
     },
     {
       "title": "현금과 결제",
@@ -611,7 +1975,10 @@
     },
     {
       "title": "날씨 (12월)",
-      "items": ["낮 약 30도, 아침저녁 15~17도, 건기라 비가 거의 없음", "도이인타논 정상은 새벽 10도 아래"]
+      "items": [
+        "낮 약 30도, 아침저녁 15~17도, 건기라 비가 거의 없음",
+        "도이인타논 정상은 새벽 10도 아래"
+      ]
     },
     {
       "title": "선물 반입",
@@ -629,23 +1996,74 @@
       ]
     }
   ],
-
   "phrases": [
-    { "ko": "안녕하세요", "th": "สวัสดีค่ะ / ครับ", "say": "사왓디 카 / 크랍", "note": "여자는 '카', 남자는 '크랍'으로 끝내요" },
-    { "ko": "감사합니다", "th": "ขอบคุณค่ะ / ครับ", "say": "컵쿤 카 / 크랍" },
-    { "ko": "얼마예요?", "th": "เท่าไหร่คะ / ครับ", "say": "타오라이 카 / 크랍" },
-    { "ko": "계산서 주세요", "th": "เช็คบิลค่ะ / ครับ", "say": "첵빈 카 / 크랍" },
-    { "ko": "맛있어요", "th": "อร่อย", "say": "아로이" },
-    { "ko": "안 맵게 해주세요", "th": "ไม่เผ็ด", "say": "마이 펫" },
-    { "ko": "얼음 빼주세요", "th": "ไม่ใส่น้ำแข็ง", "say": "마이 싸이 남캥" },
-    { "ko": "죄송합니다 / 실례합니다", "th": "ขอโทษค่ะ / ครับ", "say": "커톳 카 / 크랍" },
-    { "ko": "화장실 어디예요?", "th": "ห้องน้ำอยู่ที่ไหน", "say": "헝남 유 티 나이" },
-    { "ko": "괜찮아요", "th": "ไม่เป็นไร", "say": "마이 뻰 라이" }
+    {
+      "ko": "안녕하세요",
+      "th": "สวัสดีค่ะ / ครับ",
+      "say": "사왓디 카 / 크랍",
+      "note": "여자는 '카', 남자는 '크랍'으로 끝내요"
+    },
+    {
+      "ko": "감사합니다",
+      "th": "ขอบคุณค่ะ / ครับ",
+      "say": "컵쿤 카 / 크랍"
+    },
+    {
+      "ko": "얼마예요?",
+      "th": "เท่าไหร่คะ / ครับ",
+      "say": "타오라이 카 / 크랍"
+    },
+    {
+      "ko": "계산서 주세요",
+      "th": "เช็คบิลค่ะ / ครับ",
+      "say": "첵빈 카 / 크랍"
+    },
+    {
+      "ko": "맛있어요",
+      "th": "อร่อย",
+      "say": "아로이"
+    },
+    {
+      "ko": "안 맵게 해주세요",
+      "th": "ไม่เผ็ด",
+      "say": "마이 펫"
+    },
+    {
+      "ko": "얼음 빼주세요",
+      "th": "ไม่ใส่น้ำแข็ง",
+      "say": "마이 싸이 남캥"
+    },
+    {
+      "ko": "죄송합니다 / 실례합니다",
+      "th": "ขอโทษค่ะ / ครับ",
+      "say": "커톳 카 / 크랍"
+    },
+    {
+      "ko": "화장실 어디예요?",
+      "th": "ห้องน้ำอยู่ที่ไหน",
+      "say": "헝남 유 티 나이"
+    },
+    {
+      "ko": "괜찮아요",
+      "th": "ไม่เป็นไร",
+      "say": "마이 뻰 라이"
+    }
   ],
-
   "albums": [
-    { "when": "낮", "artist": "Norah Jones", "title": "Visions", "year": "2024" },
-    { "when": "밤", "artist": "Laufey", "title": "A Matter of Time", "year": "2025", "alt": "또는 《A Very Laufey Holiday》" }
+    {
+      "when": "낮",
+      "artist": "Norah Jones",
+      "title": "Visions",
+      "year": "2024"
+    },
+    {
+      "when": "밤",
+      "artist": "Laufey",
+      "title": "A Matter of Time",
+      "year": "2025",
+      "alt": "또는 《A Very Laufey Holiday》"
+    }
   ],
-  "albumNote": "참고: Laufey 《Bewitched》는 결혼식 입장곡 앨범"
+  "albumNote": "참고: Laufey 《Bewitched》는 결혼식 입장곡 앨범",
+  "menuNote": "trip-plan.md 출처에서 확인한 메뉴만 적음"
 }
