@@ -317,3 +317,12 @@ body {
 .banner b { font-size: 20px; color: #1f4d27; }
 .menu-line { margin-top: 8px; font-size: 15px; background: var(--sun-soft); border-radius: 10px; padding: 7px 10px; }
 .menu-line b { color: #8a6100; margin-right: 4px; font-size: 14px; }
+
+/* 검색 */
+.searchbox { margin-bottom: 10px; }
+.searchbox input {
+  width: 100%; min-height: 46px; border-radius: 12px; border: 1px solid var(--line); background: var(--card);
+  padding: 8px 14px; font-size: 16px; color: var(--ink); box-sizing: border-box;
+}
+.searchbox input:focus { outline: 2px solid var(--warm); outline-offset: 0; }
+article.place[hidden] { display: none; }

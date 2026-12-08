@@ -294,6 +294,7 @@
     const { date } = nowInfo();
     const cats = [{ id: "all", name: "전체" }].concat(TRIP.categories);
     const tripDays = TRIP.days.filter((d) => TRIP.places.some((p) => (p.days || []).includes(d.date)));
+    const q = f.q || "";
     const list = TRIP.places.filter((p) => {
       if (f.cat !== "all" && p.cat !== f.cat) return false;
       if (f.area !== "all" && !(p.areas || []).includes(f.area)) return false;
@@ -302,12 +303,15 @@
       if (f.hideVisited && isVisited(p.id)) return false;
       return true;
     });
+    const shown = list.filter((p) => !q || placeMatch(placeText(p), q)).length;
     const usedAreas = TRIP.areaOrder.filter((a) => TRIP.places.some((p) => (p.areas || []).includes(a)));
     const visitedCount = TRIP.places.filter((p) => isVisited(p.id)).length;
     const catName = Object.fromEntries(TRIP.categories.map((c) => [c.id, c.name]));
     const checkDay = f.day !== "all" && f.day !== "none" ? f.day : date;
 
-    let html = `<div class="chips">${cats
+    let html = `<div class="searchbox"><input type="search" id="fq" enterkeyhint="search" autocomplete="off"
+        placeholder="🔍 이름·메뉴·지역 검색 (예: 카오소이, 님만)" value="${esc(q)}" aria-label="검색"></div>
+      <div class="chips">${cats
       .map((c) => `<button class="chip ${f.cat === c.id ? "on" : ""}" data-fcat="${c.id}">${esc(c.name)}</button>`)
       .join("")}</div>
       <div class="chips"><button class="chip ${f.day === "all" ? "on" : ""}" data-fday="all">모든 날짜</button>${tripDays
@@ -320,17 +324,17 @@
         </select>
         <button class="chip ${f.hideVisited ? "on" : ""}" id="fhide" style="min-height:44px">간 곳 숨기기</button>
       </div>
-      <p class="small muted" style="margin:0 2px 10px">${list.length}곳 · 방문 ${visitedCount}/${TRIP.places.length}${
+      <p class="small muted" style="margin:0 2px 10px"><span id="fnum">${shown}</span>곳 · 방문 ${visitedCount}/${TRIP.places.length}${
         f.cat !== "all" && TRIP.categoryNotes[f.cat] ? " · " + esc(TRIP.categoryNotes[f.cat]) : ""
       }</p>`;
 
-    if (!list.length) html += `<p class="empty">조건에 맞는 곳이 없어요.</p>`;
+    html += `<p class="empty" id="fempty" ${shown ? "hidden" : ""}>조건에 맞는 곳이 없어요.</p>`;
     html += list
       .map((p) => {
         const v = isVisited(p.id);
         const closedToday = (p.closed || []).includes(weekday(checkDay));
         const maps = p.maps || (p.q ? [{ q: p.q }] : []);
-        return `<article class="card place ${v ? "visited" : ""}">
+        return `<article class="card place ${v ? "visited" : ""}" data-s="${esc(placeText(p))}" ${q && !placeMatch(placeText(p), q) ? "hidden" : ""}>
           <div class="name">${esc(p.name)}</div>
           <div class="meta">
             <span class="badge gray">${esc(catName[p.cat] || "")}</span>
@@ -350,6 +354,16 @@
       })
       .join("");
     return html;
+  }
+
+  function placeText(p) {
+    const catName = (TRIP.categories.find((c) => c.id === p.cat) || {}).name || "";
+    return [p.name, p.area, (p.areas || []).join(" "), catName, p.desc, p.menu, p.tip, p.dayText]
+      .filter(Boolean).join(" ").toLowerCase();
+  }
+  function placeMatch(text, q) {
+    const flat = text.replace(/\s+/g, "");
+    return q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => text.includes(w) || flat.includes(w));
   }
 
   // ---------- 탭: 쇼핑 ----------
@@ -892,6 +906,25 @@
     S.local.set("placeFilter", ui.placeFilter);
     render();
   }
+
+  document.addEventListener("input", (e) => {
+    const t = e.target;
+    if (t.id !== "fq") return;
+    ui.placeFilter.q = t.value.trim();
+    S.local.set("placeFilter", ui.placeFilter);
+    // 다시 그리지 않고 카드만 숨겨서 입력 중 키보드가 닫히지 않게 함
+    const f = ui.placeFilter;
+    let n = 0;
+    document.querySelectorAll("article.place").forEach((a) => {
+      const ok = !f.q || placeMatch(a.dataset.s || "", f.q);
+      a.hidden = !ok;
+      if (ok) n++;
+    });
+    const num = document.getElementById("fnum");
+    if (num) num.textContent = n;
+    const empty = document.getElementById("fempty");
+    if (empty) empty.hidden = n > 0;
+  });
 
   document.addEventListener("change", (e) => {
     const t = e.target;
