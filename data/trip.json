@@ -52,25 +52,24 @@
       "period": "12/9 ~ 12/11 (2박)",
       "from": "2026-12-09",
       "to": "2026-12-11",
-      "name": "에어비앤비 (시내)",
-      "nameEn": "",
-      "booked": false,
-      "status": "미예약 · 호스트에게 셀프 체크인 문의 중",
-      "area": "시내 (추천 지역: 님만해민)",
+      "name": "아스트라 스카이 리버 콘도 (에어비앤비)",
+      "nameEn": "Astra Sky River Condo",
+      "booked": true,
+      "status": "예약 완료 · 셀프 체크인",
+      "area": "창클란",
       "address": "",
       "addressTh": "",
       "phone": "",
-      "checkIn": "12/10 새벽 0:00~0:30 도착 (셀프 체크인 필요)",
+      "checkIn": "12/10 새벽 0:00~0:30 도착 · 셀프 체크인: 우편함에서 키 꺼내서 키태그",
       "checkOut": "12/11 오전",
       "booking": "",
-      "mapQuery": "",
+      "mapQuery": "Astra Sky River Chiang Mai",
       "notes": [
-        "후보: 창클란 아스트라 스카이 리버 16층 콘도 (평점 4.93, 후기 114, 슈퍼호스트, 루프탑 인피니티 풀 7~21시)",
-        "추천 지역은 님만해민"
+        "셀프 체크인: 우편함에서 키 꺼내서 키태그",
+        "16층 콘도 (평점 4.93, 후기 114, 슈퍼호스트)",
+        "루프탑 인피니티 풀 7~21시"
       ],
-      "candidates": [
-        { "name": "창클란 아스트라 스카이 리버 콘도", "mapQuery": "Astra Sky River Chiang Mai" }
-      ]
+      "candidates": []
     },
     {
       "id": "tantara",
@@ -100,10 +99,10 @@
       "period": "12/14 ~ 12/15 (1박)",
       "from": "2026-12-14",
       "to": "2026-12-15",
-      "name": "님만해민 근처 호텔",
-      "nameEn": "",
-      "booked": false,
-      "status": "미예약",
+      "name": "이비스 치앙마이 님만",
+      "nameEn": "ibis Chiang Mai Nimman Journeyhub",
+      "booked": true,
+      "status": "예약 완료",
       "area": "님만해민",
       "address": "",
       "addressTh": "",
@@ -111,15 +110,12 @@
       "checkIn": "12/14 오후 (오전에 짐 먼저 맡기기)",
       "checkOut": "12/14 22:00 → 그랩으로 공항 (10~15분)",
       "booking": "",
-      "mapQuery": "",
+      "mapQuery": "ibis Chiang Mai Nimman Journeyhub",
       "notes": [
-        "놀다가 쉬고 씻고 밤 10시 공항 출발용"
+        "놀다가 쉬고 씻고 밤 10시 공항 출발용",
+        "2022 오픈"
       ],
-      "candidates": [
-        { "name": "1순위 이비스 님만 저니허브 (₩73,200, 2022 오픈)", "mapQuery": "ibis Chiang Mai Nimman Journeyhub" },
-        { "name": "2순위 트래블로지 님만 (₩76,200)", "mapQuery": "Travelodge Nimman Chiang Mai" },
-        { "name": "가성비 신 호텔 님만 (₩57,100, 엘리베이터 없음)", "mapQuery": "Shin Hotel Nimman Chiang Mai" }
-      ]
+      "candidates": []
     }
   ],
   "stayNotes": [
@@ -142,7 +138,7 @@
             { "time": "19:15", "text": "인천 출발 (제주항공 직항)" },
             { "time": "23:35", "text": "치앙마이 도착", "q": "Chiang Mai International Airport" },
             { "text": "공항 ATM 또는 환전 현금" },
-            { "text": "그랩으로 에어비앤비 이동 (셀프 체크인, 12/10 새벽 0시~0시 30분 도착)" }
+            { "text": "그랩으로 아스트라 스카이 리버 이동 (12/10 새벽 0시~0시 30분 도착) → 우편함에서 키 꺼내서 키태그", "q": "Astra Sky River Chiang Mai" }
           ],
           "route": []
         }
@@ -209,7 +205,7 @@
           "id": "main",
           "name": "",
           "items": [
-            { "time": "오전", "text": "에어비앤비 체크아웃" },
+            { "time": "오전", "text": "아스트라 스카이 리버 체크아웃" },
             { "time": "점심", "text": "시내 식당 → 카페" },
             { "time": "14:00쯤", "text": "탄타라 체크인", "q": "Thantara Resort Chiang Mai" },
             { "time": "늦은 오후", "text": "풀빌라 수영" },
@@ -300,7 +296,7 @@
           ],
           "route": [
             { "text": "수영 → 체크아웃" },
-            { "text": "이비스 님만에 짐 (숙소 미예약)", "q": "ibis Chiang Mai Nimman Journeyhub" },
+            { "text": "이비스 님만에 짐 맡기기", "q": "ibis Chiang Mai Nimman Journeyhub" },
             { "text": "카오소이 님만", "places": ["kaosoi-nimman"] },
             { "text": "로스트리 랩", "places": ["roast8ry"] },
             { "text": "원님만 (판퓨리, 림핑 슈퍼마켓에서 회사 선물)", "places": ["panpuri-onenimman"], "q": "Rimping Supermarket One Nimman" },
@@ -569,8 +565,8 @@
     { "id": "esim", "text": "eSIM 또는 유심", "default": false, "note": "" },
     { "id": "cash", "text": "현금 4,000~5,000바트 준비", "default": false, "note": "한국 우대 환전 또는 공항 ATM 1회 (수수료 건당 220바트)" },
     { "id": "wallet", "text": "트래블월렛 약 10,000바트 충전", "default": false, "note": "" },
-    { "id": "airbnb", "text": "에어비앤비(12/9~11) 예약 + 셀프 체크인 확인", "default": false, "note": "현재 미예약, 호스트에게 문의 중" },
-    { "id": "lasthotel", "text": "12/14 님만해민 호텔 예약", "default": false, "note": "1순위 이비스 님만 저니허브" },
+    { "id": "airbnb", "text": "아스트라 스카이 리버(12/9~11) 예약 + 셀프 체크인 방법 확인", "default": true, "note": "우편함에서 키 꺼내서 키태그" },
+    { "id": "lasthotel", "text": "12/14 이비스 치앙마이 님만 예약", "default": true, "note": "" },
     { "id": "elephant", "text": "(A안이면) Elephant Nature Park 예약", "default": false, "note": "12/9 태국 시간 14시(한국 16시) 마감" },
     { "id": "clothes", "text": "사원용 긴바지 또는 롱스커트, 숄 챙기기", "default": false, "note": "사원 복장: 어깨와 무릎 가리기" },
     { "id": "swim", "text": "수영복 2벌 챙기기", "default": false, "note": "탄타라 풀빌라" },
@@ -588,7 +584,7 @@
     { "id": "embassy", "name": "주태국 한국대사관", "phone": "", "note": "" },
     { "id": "tantara-phone", "name": "탄타라 리조트", "phone": "", "note": "" },
     { "id": "airbnb-host", "name": "에어비앤비 호스트", "phone": "", "note": "앱 메시지로 연락" },
-    { "id": "last-phone", "name": "12/14 님만해민 호텔", "phone": "", "note": "" }
+    { "id": "last-phone", "name": "이비스 치앙마이 님만", "phone": "", "note": "" }
   ],
 
   "tips": [
