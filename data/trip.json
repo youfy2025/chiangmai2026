@@ -726,7 +726,7 @@
     }
   ],
   "categoryNotes": {
-    "massage": "여행 중 마사지 2번: 목 딥티슈, 월 헤드스파 (둘 다 미예약)",
+    "massage": "여행 중 마사지 2번: 목 딥티슈(Makkha 또는 센스가든), 월 헤드스파 (둘 다 미예약). 나머지는 대안",
     "newcafe": "2025~2026 오픈",
     "clothes": "우리, 지인 선물",
     "dessert": "12월은 망고 제철이 아니라 덜 달 수 있음. 부아로이·코코넛 아이스크림·빙수 추천",
@@ -1698,6 +1698,129 @@
       "days": [],
       "q": "Maa Yoga Studio Chiang Mai",
       "tip": ""
+    },
+    {
+      "id": "sensegarden",
+      "cat": "massage",
+      "name": "Sense Garden Massage & Spa (센스가든)",
+      "area": "올드시티 북서쪽",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "새로 생긴 정원형 마사지숍. 대나무 벽 아래에서 발 씻고 시작, 창밖 초록 뷰, 차·간식 제공. 대표 메뉴는 허브 스팀(땀 빼기)",
+      "hours": "13:00~22:00",
+      "dayText": "목 (Makkha 대신 가능)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Sense Garden Massage Chiang Mai Sri Poom",
+      "menu": "허브 스팀 + 마사지, 가격은 예약 때 확인 (중간 가격대)",
+      "tip": "33/2 Sri Poom Rd, 북문 재즈바와 가까움. 예약 추천"
+    },
+    {
+      "id": "fahlanna-old",
+      "cat": "massage",
+      "name": "Fah Lanna Spa 올드시티점",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "수상 경력 많은 치앙마이 대표 스파. 란나 정원·나무 데크 분위기, 두 지점 중 올드시티점이 더 예쁘고 마사지사도 좋다는 평",
+      "hours": "",
+      "dayText": "대안",
+      "days": [],
+      "q": "Fah Lanna Spa Old City Chiang Mai",
+      "menu": "전통 타이 마사지, 똑센 (치앙마이 전통 나무망치 마사지)",
+      "tip": "커플 패키지도 있음. 예약 추천"
+    },
+    {
+      "id": "makkha-colonial",
+      "cat": "massage",
+      "name": "Makkha 콜로니얼 가든점 / 앤시언트 하우스점",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "Makkha 다른 지점. 콜로니얼 가든점은 우아한 정원 건물, 인디언 헤드 마사지도 있음",
+      "hours": "",
+      "dayText": "대안",
+      "days": [],
+      "q": "Makkha Health & Spa Colonial Gardens Chiang Mai",
+      "menu": "타이 마사지 60분 790~850바트, 120분 1,480~1,600바트"
+    },
+    {
+      "id": "zira",
+      "cat": "massage",
+      "name": "Zira Spa",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "론리플래닛 탑 초이스 등 수상 경력, 바디랩·하이드로테라피까지 메뉴 다양",
+      "hours": "매일 10:00~22:00",
+      "dayText": "대안",
+      "days": [],
+      "q": "Zira Spa Chiang Mai"
+    },
+    {
+      "id": "cheeva",
+      "cat": "massage",
+      "name": "Cheeva Spa",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "아로마 오일 마사지로 평이 좋은 스파",
+      "hours": "",
+      "dayText": "대안",
+      "days": [],
+      "q": "Cheeva Spa Chiang Mai"
+    },
+    {
+      "id": "oasis",
+      "cat": "massage",
+      "name": "Oasis Spa 님만",
+      "area": "님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "태국 고급 스파 체인, 원님만에서 걸어서 5분. 포핸즈(두 명이 같이) 마사지 후기 좋음",
+      "hours": "",
+      "dayText": "월 대안",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "Oasis Spa Chiang Mai Huay Kaew"
+    },
+    {
+      "id": "senseonsen",
+      "cat": "massage",
+      "name": "Sense Onsen Suandok (온천 + 마사지)",
+      "area": "수안독 (님만 근처)",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "일본식 미네랄 온천 + 마사지. 프라이빗 온천 패키지도 있음, 조용하고 깔끔하다는 후기",
+      "hours": "",
+      "dayText": "월 대안 (헤드스파 대신)",
+      "days": [],
+      "q": "Sense Onsen Suandok Chiang Mai"
+    },
+    {
+      "id": "panwhaen",
+      "cat": "massage",
+      "name": "왓 판왠 타이 마사지 (사원 마사지)",
+      "area": "올드시티",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "사원 안 저렴한 로컬 마사지, 치앙마이 전통 똑센 체험",
+      "hours": "매일 09:00~18:00",
+      "dayText": "선택",
+      "days": [],
+      "q": "Wat Pan Whaen Thai Massage Chiang Mai",
+      "menu": "타이 마사지 60분 200바트, 똑센 60분 300바트",
+      "tip": "현금 준비"
     },
     {
       "id": "palot",
