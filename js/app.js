@@ -97,7 +97,7 @@
         const timed = /^\d{1,2}:\d{2}$/.test(it.time || "");
         return `<li class="${i === nextIdx ? "next" : ""}">
           <div class="t ${timed ? "" : "soft"}">${esc(it.time || "·")}</div>
-          <div class="what">${esc(it.text)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}
+          <div class="what">${esc(it.text)}${recHtml(it)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}
             ${it.q ? `<div class="links">${mapLink(it.q)}</div>` : ""}
           </div>
         </li>`;
@@ -120,7 +120,7 @@
             `<span class="pgroup">${maps || `<span class="pname">${esc(shortName(p.name))}</span>`}<button class="vchk ${v ? "on" : ""}" data-visit="${esc(p.id)}" aria-label="${esc(shortName(p.name))} 방문 체크">${v ? "✓ 다녀옴" : "체크"}</button></span>`
           );
         });
-        return `<li class="${allDone ? "done" : ""}"><span class="rtext">${esc(r.text)}</span>${
+        return `<li class="${allDone ? "done" : ""}"><span class="rtext">${esc(r.text)}${recHtml(r)}</span>${
           links.length ? `<div class="links">${links.join("")}</div>` : ""
         }</li>`;
       })
@@ -292,11 +292,16 @@
   function viewPlaces() {
     const f = ui.placeFilter;
     const { date } = nowInfo();
-    const cats = [{ id: "all", name: "전체" }].concat(TRIP.categories);
+    const cats = [{ id: "all", name: "전체" }];
+    TRIP.categories.forEach((c) => {
+      cats.push(c);
+      if (c.id === "food") cats.push({ id: "michelin", name: "⭐ 미쉐린" });
+    });
     const tripDays = TRIP.days.filter((d) => TRIP.places.some((p) => (p.days || []).includes(d.date)));
     const q = f.q || "";
     const list = TRIP.places.filter((p) => {
-      if (f.cat !== "all" && p.cat !== f.cat) return false;
+      if (f.cat === "michelin") { if (!p.michelin) return false; }
+      else if (f.cat !== "all" && p.cat !== f.cat) return false;
       if (f.area !== "all" && !(p.areas || []).includes(f.area)) return false;
       if (f.day === "none" && (p.days || []).length) return false;
       if (f.day !== "all" && f.day !== "none" && !(p.days || []).includes(f.day)) return false;
@@ -325,7 +330,7 @@
         <button class="chip ${f.hideVisited ? "on" : ""}" id="fhide" style="min-height:44px">간 곳 숨기기</button>
       </div>
       <p class="small muted" style="margin:0 2px 10px"><span id="fnum">${shown}</span>곳 · 방문 ${visitedCount}/${TRIP.places.length}${
-        f.cat !== "all" && TRIP.categoryNotes[f.cat] ? " · " + esc(TRIP.categoryNotes[f.cat]) : ""
+        f.cat === "michelin" ? " · 미쉐린 가이드 태국 2027 (빕구르망 = 가성비 맛집)" : f.cat !== "all" && TRIP.categoryNotes[f.cat] ? " · " + esc(TRIP.categoryNotes[f.cat]) : ""
       }</p>`;
 
     html += `<p class="empty" id="fempty" ${shown ? "hidden" : ""}>조건에 맞는 곳이 없어요.</p>`;
@@ -334,31 +339,57 @@
         const v = isVisited(p.id);
         const closedToday = (p.closed || []).includes(weekday(checkDay));
         const maps = p.maps || (p.q ? [{ q: p.q }] : []);
-        return `<article class="card place ${v ? "visited" : ""}" data-s="${esc(placeText(p))}" ${q && !placeMatch(placeText(p), q) ? "hidden" : ""}>
-          <div class="name">${esc(p.name)}</div>
-          <div class="meta">
-            <span class="badge gray">${esc(catName[p.cat] || "")}</span>
-            ${p.area ? `<span class="badge">${esc(p.area)}</span>` : '<span class="badge red">위치 확인 필요</span>'}
-            ${p.dayText ? `<span class="badge sun">${esc(p.dayText)}</span>` : ""}
-            ${closedToday ? `<span class="badge red">${esc(shortLabel(checkDay))} 휴무</span>` : ""}
+        const hide = q && !placeMatch(placeText(p), q);
+        const line = p.menu ? p.menu : p.desc || "";
+        return `<details class="card place ${v ? "visited" : ""}" data-pid="${esc(p.id)}" data-s="${esc(placeText(p))}" ${hide ? "hidden" : ""} ${openPlaces.has(p.id) ? "open" : ""}>
+          <summary>
+            <div class="ptop"><span class="name">${v ? "✓ " : ""}${esc(p.name)}</span><span class="chev" aria-hidden="true">›</span></div>
+            <div class="meta">
+              ${p.michelin ? `<span class="badge mich">⭐ ${esc(p.michelin)}</span>` : ""}
+              ${p.rec ? '<span class="badge warm">추천·미예약</span>' : ""}
+              ${f.cat === "all" || f.cat === "michelin" ? `<span class="badge gray">${esc(catName[p.cat] || "")}</span>` : ""}
+              ${p.area ? `<span class="badge">${esc(p.area)}</span>` : '<span class="badge red">위치 확인 필요</span>'}
+              ${p.dayText ? `<span class="badge sun">${esc(p.dayText)}</span>` : ""}
+              ${closedToday ? `<span class="badge red">${esc(shortLabel(checkDay))} 휴무</span>` : ""}
+            </div>
+            ${line ? `<div class="pline">${p.menu ? "🍴 " : ""}${esc(line)}</div>` : ""}
+          </summary>
+          <div class="pbody">
+            ${p.desc && p.menu ? `<div class="desc">${esc(p.desc)}</div>` : ""}
+            ${"menu" in p && !p.menu ? '<div class="menu-line"><b>추천 메뉴</b> <span class="muted">확인 필요</span></div>' : ""}
+            ${p.menu ? `<div class="menu-line"><b>추천 메뉴</b> ${esc(p.menu)}</div>` : ""}
+            ${p.tip ? `<div class="tiny muted" style="margin-top:4px">💡 ${esc(p.tip)}</div>` : ""}
+            <div class="tiny" style="margin-top:6px">🕒 ${p.hours ? esc(p.hours) : '<span class="muted">영업시간 확인 필요</span>'}</div>
+            <div class="foot">
+              ${maps.map((m) => mapLink(m.q, m.label)).join("")}
+              <button class="visit ${v ? "on" : ""}" data-visit="${esc(p.id)}">${v ? "✓ 다녀옴" : "방문 체크"}</button>
+            </div>
           </div>
-          ${p.desc ? `<div class="desc">${esc(p.desc)}</div>` : ""}
-          ${"menu" in p ? `<div class="menu-line"><b>추천 메뉴</b> ${p.menu ? esc(p.menu) : '<span class="muted">확인 필요</span>'}</div>` : ""}
-          ${p.tip ? `<div class="tiny muted" style="margin-top:4px">💡 ${esc(p.tip)}</div>` : ""}
-          <div class="tiny" style="margin-top:6px">🕒 ${p.hours ? esc(p.hours) : '<span class="muted">영업시간 확인 필요</span>'}</div>
-          <div class="foot">
-            ${maps.map((m) => mapLink(m.q, m.label)).join("")}
-            <button class="visit ${v ? "on" : ""}" data-visit="${esc(p.id)}">${v ? "✓ 다녀옴" : "방문 체크"}</button>
-          </div>
-        </article>`;
+        </details>`;
       })
       .join("");
     return html;
   }
 
+  const openPlaces = new Set();
+  document.addEventListener(
+    "toggle",
+    (e) => {
+      const el = e.target;
+      if (el.matches && el.matches("details.place")) {
+        if (el.open) openPlaces.add(el.dataset.pid);
+        else openPlaces.delete(el.dataset.pid);
+      }
+    },
+    true
+  );
+  function recHtml(o) {
+    return o.rec ? ` <span class="badge warm">추천·미예약</span>${o.price ? ` <span class="price">${esc(o.price)}</span>` : ""}` : "";
+  }
+
   function placeText(p) {
     const catName = (TRIP.categories.find((c) => c.id === p.cat) || {}).name || "";
-    return [p.name, p.area, (p.areas || []).join(" "), catName, p.desc, p.menu, p.tip, p.dayText]
+    return [p.name, p.area, (p.areas || []).join(" "), catName, p.desc, p.menu, p.tip, p.dayText, p.michelin ? "미쉐린 michelin " + p.michelin : "", p.rec ? "추천 미예약" : ""]
       .filter(Boolean).join(" ").toLowerCase();
   }
   function placeMatch(text, q) {
@@ -915,7 +946,7 @@
     // 다시 그리지 않고 카드만 숨겨서 입력 중 키보드가 닫히지 않게 함
     const f = ui.placeFilter;
     let n = 0;
-    document.querySelectorAll("article.place").forEach((a) => {
+    document.querySelectorAll(".place[data-s]").forEach((a) => {
       const ok = !f.q || placeMatch(a.dataset.s || "", f.q);
       a.hidden = !ok;
       if (ok) n++;
