@@ -1282,8 +1282,8 @@
       "areas": [
         "올드시티"
       ],
-      "desc": "수제 노트, 문구, 엽서, 액세서리",
-      "hours": "10:00~18:00",
+      "desc": "문구 소품샵: 수제 노트, 식물 일러스트 카드, 엽서, 스티커, 액세서리",
+      "hours": "매일 10:00~18:00",
       "dayText": "금",
       "days": [
         "2026-12-11"
@@ -1413,6 +1413,85 @@
         "2026-12-12"
       ],
       "q": "Central Festival Chiang Mai"
+    },
+    {
+      "id": "kaptor",
+      "cat": "shop",
+      "name": "Kaptor Store (문구, 반캉왓)",
+      "area": "반캉왓",
+      "areas": [
+        "반캉왓·치앙마이대"
+      ],
+      "desc": "무표정한 오리 캐릭터 문구류. 반캉왓 안",
+      "hours": "",
+      "dayText": "토",
+      "days": [
+        "2026-12-12"
+      ],
+      "q": "Kaptor Store Baan Kang Wat"
+    },
+    {
+      "id": "noteabook",
+      "cat": "shop",
+      "name": "Note a Book (수제 노트, 반캉왓)",
+      "area": "반캉왓",
+      "areas": [
+        "반캉왓·치앙마이대"
+      ],
+      "desc": "옛 지도·잡지 콜라주로 표지를 만든 수제 노트",
+      "hours": "",
+      "dayText": "토",
+      "days": [
+        "2026-12-12"
+      ],
+      "q": "Note a Book Baan Kang Wat"
+    },
+    {
+      "id": "kalm",
+      "cat": "shop",
+      "name": "Kalm Village (캄 빌리지)",
+      "area": "올드시티 (왓 체디 루앙 근처)",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "란나 목조 건물을 살린 공예·문화 공간. 라이프스타일 숍, 갤러리, 도서관, 카페. 입장 무료",
+      "hours": "수 휴무",
+      "dayText": "목 (사원 산책 때)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Kalm Village Chiang Mai"
+    },
+    {
+      "id": "hqpaper",
+      "cat": "shop",
+      "name": "HQ Paper Maker (싸 종이)",
+      "area": "시내",
+      "areas": [
+        "시내"
+      ],
+      "desc": "치앙마이 특산 수제 뽕나무(싸) 종이 전문점. 색·무늬 종이, 카드, 노트. 종이 만들기 3시간 체험 1인 800바트 (2인 이상)",
+      "hours": "",
+      "dayText": "선택",
+      "days": [],
+      "q": "HQ Paper Maker Chiang Mai"
+    },
+    {
+      "id": "b2s",
+      "cat": "shop",
+      "name": "B2S (태국 문구 체인)",
+      "area": "마야몰·센트럴",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "태국 대형 문구·서점 체인. 태국 브랜드 노트, 펜, 스티커 구경",
+      "hours": "",
+      "dayText": "토·월 (쇼핑몰 갈 때)",
+      "days": [
+        "2026-12-12",
+        "2026-12-14"
+      ],
+      "q": "B2S Maya Chiang Mai"
     },
     {
       "id": "bkkayy",
