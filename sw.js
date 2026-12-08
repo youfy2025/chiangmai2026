@@ -1,6 +1,6 @@
 // 오프라인용 서비스 워커: 앱 파일과 여행 데이터를 캐시해 두고,
-// 온라인이면 새 버전을 받아 캐시를 갱신한다(stale-while-revalidate).
-const CACHE = "cm2026-v11";
+// 온라인이면 항상 최신 파일을 먼저 받고(network-first), 안 되면 캐시를 쓴다.
+const CACHE = "cm2026-v12";
 const ASSETS = [
   "./",
   "index.html",
@@ -16,7 +16,7 @@ const ASSETS = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -34,14 +34,17 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== self.location.origin) return; // 날씨·Firebase 등 외부 요청은 그대로
   e.respondWith(
     caches.open(CACHE).then(async (cache) => {
-      const cached = await cache.match(req, { ignoreSearch: true });
-      const network = fetch(req)
-        .then((res) => {
-          if (res && res.ok) cache.put(req, res.clone());
-          return res;
-        })
-        .catch(() => cached);
-      return cached || network;
+      const cached = () => cache.match(req, { ignoreSearch: true });
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 4000); // 느린 해외 데이터면 4초 뒤 캐시 사용
+        const res = await fetch(req.mode === "navigate" ? req.url : req, { cache: "no-cache", signal: ctrl.signal });
+        clearTimeout(timer);
+        if (res && res.ok) cache.put(req, res.clone());
+        return res;
+      } catch (err) {
+        return (await cached()) || Response.error();
+      }
     })
   );
 });
