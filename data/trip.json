@@ -2,7 +2,7 @@
   "_comment": "이 파일은 docs/planning/trip-plan.md 를 옮긴 데이터입니다. 계획이 바뀌면 이 파일만 고치면 됩니다. trip-plan.md에 없는 정보는 빈 문자열(\"\")로 두면 화면에 '확인 필요' 또는 '입력 필요'로 표시됩니다.",
   "meta": {
     "title": "치앙마이 2026",
-    "subtitle": "신혼 2인 · 쉬엄쉬엄 여행",
+    "subtitle": "12월의 치앙마이",
     "start": "2026-12-09",
     "end": "2026-12-15",
     "timezone": "Asia/Bangkok",

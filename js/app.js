@@ -174,6 +174,39 @@
     return html;
   }
 
+
+  // ---------- 치앙마이 꾸밈 (도이수텝 산, 열대 잎, 콤로이 등불) ----------
+  const LEAF = (x, y, r, s, fill, op) =>
+    `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})" opacity="${op}">
+      <path d="M0 0C26-22 78-26 120-4C80 22 30 24 0 0Z" fill="${fill}"/>
+      <path d="M2 0C40-4 80-5 118-4" stroke="#ffffff" stroke-opacity=".55" stroke-width="2" fill="none"/>
+      ${[24, 44, 64, 84].map((v) => `<path d="M${v} -3L${v + 14} -16M${v} -3L${v + 12} 11" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.4"/>`).join("")}
+    </g>`;
+  const LANTERN = (x, y, s, op) =>
+    `<g transform="translate(${x} ${y}) scale(${s})" opacity="${op}">
+      <ellipse cx="0" cy="6" rx="16" ry="18" fill="#ffe7a3" opacity=".45"/>
+      <path d="M-8 -6h16l3 20h-22z" fill="#ffd36e"/>
+      <path d="M-8 -6h16" stroke="#f2a93b" stroke-width="2"/>
+      <ellipse cx="0" cy="15" rx="5" ry="2.2" fill="#f7952f"/>
+    </g>`;
+  function decoHero() {
+    return `<svg class="deco" viewBox="0 0 400 200" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+      <circle cx="318" cy="96" r="30" fill="#fff3bf" opacity=".9"/>
+      ${LANTERN(276, 70, 0.8, 0.95)}${LANTERN(300, 36, 0.6, 0.85)}${LANTERN(252, 30, 0.5, 0.75)}
+      ${LEAF(318, 6, 40, 1.0, "#8fcf6e", 0.85)}${LEAF(362, 30, 80, 0.9, "#6dbb57", 0.8)}${LEAF(300, -6, 8, 0.75, "#b5e08f", 0.85)}
+      <path d="M0 178C40 150 80 140 120 152S190 118 240 132 320 104 400 128V200H0Z" fill="#c9eaa6" opacity=".75"/>
+      <path d="M0 190C60 168 110 166 160 176S260 150 310 160 370 154 400 162V200H0Z" fill="#9fd57e" opacity=".8"/>
+    </svg>`;
+  }
+  function decoFoot() {
+    return `<svg class="deco-foot" viewBox="0 0 400 70" aria-hidden="true">
+      <path d="M0 58C50 40 90 36 140 44S230 22 280 32 360 26 400 36V70H0Z" fill="#d6efbd"/>
+      <path d="M0 66C70 52 130 52 190 58S310 46 400 52V70H0Z" fill="#b5e08f"/>
+      ${LANTERN(170, 16, 0.55, 0.8)}${LANTERN(200, 8, 0.75, 0.9)}${LANTERN(232, 18, 0.5, 0.75)}
+      ${LEAF(10, 64, -50, 0.42, "#8fcf6e", 0.9)}${LEAF(392, 62, -130, 0.42, "#6dbb57", 0.9)}
+    </svg><div class="deco-foot-text">Chiang Mai · December 2026</div>`;
+  }
+
   // ---------- 탭: 오늘 ----------
   function viewToday() {
     const { date, time } = nowInfo();
@@ -183,21 +216,21 @@
     if (date < start) {
       const n = dayDiff(date, start);
       showDate = start;
-      html += `<section class="hero">
+      html += `<section class="hero">${decoHero()}
         <div class="date">${esc(shortLabel(date))} · 치앙마이 시간 ${esc(time)}</div>
         <div class="big"><span class="dday">D-${n}</span>출국까지</div>
         <div class="sub">${esc(TRIP.meta.subtitle)} · 12/9 ~ 12/15</div>
       </section>`;
       html += prepSummaryCard();
     } else if (date > end) {
-      html += `<section class="hero"><div class="date">${esc(shortLabel(date))}</div>
+      html += `<section class="hero">${decoHero()}<div class="date">${esc(shortLabel(date))}</div>
         <div class="big">여행 끝! 수고했어요</div><div class="sub">사진 정리하면서 앨범 다시 듣기 🎧</div></section>
         <a class="btn" href="#schedule">지난 일정 보기</a>`;
       return html;
     } else {
       const dayNo = dayDiff(start, date) + 1;
       const day = getDay(date);
-      html += `<section class="hero">
+      html += `<section class="hero">${decoHero()}
         <div class="date">Day ${dayNo} · ${esc(day ? day.label : shortLabel(date))} · ${esc(time)}</div>
         <div class="big">${esc(day ? day.title : "")}</div>
         <div class="sub">${day && stayById[day.stay] ? "숙소: " + esc(stayById[day.stay].name) : ""}</div>
@@ -372,7 +405,7 @@
     { id: "sync", ic: "🔗", name: "공유 설정" }
   ];
   function viewMore() {
-    return `<div class="menu">${MORE.map((m) => `<a href="#more/${m.id}"><span class="ic">${m.ic}</span><b>${esc(m.name)}</b></a>`).join("")}</div>`;
+    return `<div class="banner">${decoHero()}<b>치앙마이 여행 도구함</b><div class="small muted">12월의 치앙마이 · 12/9 ~ 12/15</div></div><div class="menu">${MORE.map((m) => `<a href="#more/${m.id}"><span class="ic">${m.ic}</span><b>${esc(m.name)}</b></a>`).join("")}</div>`;
   }
 
   function editField(key, label, placeholder, opts) {
@@ -781,7 +814,7 @@
     const y = window.scrollY;
     const sameView = render.lastKey === tab + "/" + sub;
     const chipScroll = [...document.querySelectorAll(".chips")].map((c) => c.scrollLeft);
-    $app.innerHTML = html;
+    $app.innerHTML = html + decoFoot();
     $title.textContent = title;
     document.title = title === TRIP.meta.title ? title : `${title} · ${TRIP.meta.title}`;
     document.querySelectorAll(".tabbar a").forEach((a) => a.classList.toggle("on", a.dataset.tab === tab));
