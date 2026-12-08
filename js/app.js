@@ -422,7 +422,7 @@
         <div>체크아웃: ${or(st.checkOut)}</div>
         <div>주소: ${addr ? esc(addr) : need(st.booked ? "확인 필요" : "예약 후 입력")}</div>
         <div>전화: ${st.phone || S.get("contacts/" + st.id + "-phone") ? esc(st.phone || S.get("contacts/" + st.id + "-phone")) : need("확인 필요")}</div>
-        <div>예약 확인 정보: ${st.booking ? esc(st.booking) : S.get("booking/" + st.id) ? esc(S.get("booking/" + st.id)) : need("확인 필요")}</div>
+        ${st.booking ? `<div>예약 확인 정보: ${esc(st.booking)}</div>` : ""}
       </div>
       ${st.notes.length ? `<ul class="plain small" style="margin-top:8px">${st.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
       <div class="row wrap" style="margin-top:10px">
@@ -430,7 +430,6 @@
         ${(st.candidates || []).map((c) => mapLink(c.mapQuery, shortCand(c.name))).join("")}
       </div>
       ${(st.candidates || []).length ? `<ul class="plain tiny muted" style="margin-top:8px">${st.candidates.map((c) => `<li>${esc(c.name)}</li>`).join("")}</ul>` : ""}
-      ${st.booking ? "" : editField("booking/" + st.id, "예약 확인 정보 메모 (예약번호 등)", "예약 후 입력", { multiline: true })}
     </div>`;
   }
   function shortCand(name) {
