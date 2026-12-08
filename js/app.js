@@ -399,7 +399,7 @@
 
   // ---------- 탭: 쇼핑 ----------
   function shopItems(g) {
-    const base = g.items.map((it) => ({ id: g.id + "-" + it.id, text: it.text, custom: false }));
+    const base = g.items.map((it) => ({ id: g.id + "-" + it.id, text: it.text, ic: it.ic, img: it.img, custom: false }));
     const custom = S.get("shop/custom", {});
     const extra = Object.entries(custom)
       .filter(([, v]) => v && v.group === g.id)
@@ -422,7 +422,14 @@
           <div class="tiny muted">${g.budget ? "예산 " + esc(g.budget) + "<br>" : ""}${g.where ? "살 곳: " + esc(g.where) : ""}${g.note ? "<br>" + esc(g.note) : ""}</div>
           <div style="margin-top:6px">${items
             .map((it) =>
-              checkRow({ key: "shop/done/" + it.id, checked: !!S.get("shop/done/" + it.id), label: esc(it.text), del: it.custom ? it.id : "" })
+              checkRow({
+                key: "shop/done/" + it.id,
+                checked: !!S.get("shop/done/" + it.id),
+                label: `${it.ic ? `<span class="sic">${it.ic}</span>` : ""}${esc(it.text)}${
+                  it.img ? ` <a class="photo" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(it.img)}" target="_blank" rel="noopener">📷 사진</a>` : ""
+                }`,
+                del: it.custom ? it.id : ""
+              })
             )
             .join("")}</div>
           <form class="addrow" data-addshop="${esc(g.id)}">

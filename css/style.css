@@ -348,3 +348,7 @@ details.place[hidden] { display: none; }
 .fullscreen.grab .th { font-size: 26px; }
 .fullscreen.grab .en { font-size: 20px; }
 .grab .need, .grab .th .need { font-size: 15px; }
+
+/* 쇼핑 품목 아이콘·사진 링크 */
+.sic { display: inline-block; width: 1.5em; }
+a.photo { display: inline-block; font-size: 12px; padding: 1px 8px; margin-left: 4px; border-radius: 999px; background: var(--warm-soft, #fdeedd); color: #8a4b12; text-decoration: none; white-space: nowrap; vertical-align: 1px; }

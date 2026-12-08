@@ -2740,31 +2740,45 @@
         "items": [
           {
             "id": "c1",
-            "text": "도이캄(왕실 프로젝트) 건과일·잼"
+            "text": "도이캄(왕실 프로젝트) 건과일·잼",
+            "ic": "🍑",
+            "img": "Doi Kham dried fruit"
           },
           {
             "id": "c4",
-            "text": "건망고 (개별 포장)"
+            "text": "건망고 (개별 포장)",
+            "ic": "🥭",
+            "img": "Thai dried mango snack pack"
           },
           {
             "id": "c2",
-            "text": "코코넛칩"
+            "text": "코코넛칩",
+            "ic": "🥥",
+            "img": "Thai coconut chips snack"
           },
           {
             "id": "c5",
-            "text": "코깨 땅콩 (태국 과자)"
+            "text": "코깨 땅콩 (태국 과자)",
+            "ic": "🥜",
+            "img": "Koh-Kae peanuts"
           },
           {
             "id": "c6",
-            "text": "두리안·바나나·잭프루트 칩"
+            "text": "두리안·바나나·잭프루트 칩",
+            "ic": "🍌",
+            "img": "Thai durian chips banana chips snack"
           },
           {
             "id": "c3",
-            "text": "차트라뮤 타이티 (잎 또는 3in1 스틱)"
+            "text": "차트라뮤 타이티 (잎 또는 3in1 스틱)",
+            "ic": "🍵",
+            "img": "ChaTraMue Thai tea 3in1"
           },
           {
             "id": "c7",
-            "text": "똠얌 라면·커리 페이스트 (해산물·채식 맛만)"
+            "text": "똠얌 라면·커리 페이스트 (해산물·채식 맛만)",
+            "ic": "🍜",
+            "img": "MAMA tom yum shrimp instant noodles"
           }
         ],
         "note": "개별 포장 위주. 고기 들어간 것(고기맛 라면, 돼지고기 포 등)은 반입 불가"
@@ -2782,7 +2796,9 @@
           },
           {
             "id": "f3",
-            "text": "작은 향 제품 (판퓨리, 보타니크, 허브 베이직스)"
+            "text": "작은 향 제품 (판퓨리, 보타니크, 허브 베이직스)",
+            "ic": "🌿",
+            "img": "Panpuri Herb Basics"
           },
           {
             "id": "f6",
@@ -2798,7 +2814,9 @@
           },
           {
             "id": "f7",
-            "text": "미스틴·스리찬드 (여자 지인)"
+            "text": "미스틴·스리찬드 (여자 지인)",
+            "ic": "💄",
+            "img": "Mistine Srichand powder"
           }
         ],
         "note": "2~3개씩 묶어서 선물"
@@ -2812,11 +2830,15 @@
         "items": [
           {
             "id": "p6",
-            "text": "어머님: 판퓨리·THANN 바디 세트"
+            "text": "어머님: 판퓨리·THANN 바디 세트",
+            "ic": "🧴",
+            "img": "Panpuri gift set THANN gift set"
           },
           {
             "id": "p9",
-            "text": "아버님: 도이퉁 마카다미아, 도이캄 주스·잼"
+            "text": "아버님: 도이퉁 마카다미아, 도이캄 주스·잼",
+            "ic": "🌰",
+            "img": "Doi Tung macadamia"
           },
           {
             "id": "p10",
@@ -2868,7 +2890,9 @@
           },
           {
             "id": "u5",
-            "text": "콜게이트 하트 치약"
+            "text": "콜게이트 하트 치약",
+            "ic": "🪥",
+            "img": "태국 콜게이트 하트 치약"
           }
         ],
         "note": ""
