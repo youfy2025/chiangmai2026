@@ -172,7 +172,7 @@
           "items": [
             {
               "time": "10:00",
-              "text": "조금 늦잠 → 쿤캐 주스바 브런치 (09:00 오픈, 금요일 휴무라 오늘)"
+              "text": "조금 늦잠 → 브런치: 쿤캐 주스바 (09:00 오픈) 또는 강가 Chivit Thamma Da 또는 Cafe de Thaan Aoan"
             },
             {
               "time": "11:30",
@@ -210,9 +210,11 @@
           ],
           "route": [
             {
-              "text": "쿤캐 주스바 브런치",
+              "text": "브런치: 쿤캐 / Chivit Thamma Da / Thaan Aoan",
               "places": [
-                "khunkae"
+                "khunkae",
+                "chivit",
+                "thaanaoan"
               ]
             },
             {
@@ -2722,6 +2724,57 @@
         "2026-12-10"
       ],
       "q": "Chiang Mai Night Bazaar"
+    },
+    {
+      "id": "chivit",
+      "cat": "cafe",
+      "name": "Chivit Thamma Da (치윗 탐마다)",
+      "area": "강변 (왓껫, 숙소에서 강 건너)",
+      "areas": [
+        "강변"
+      ],
+      "desc": "강가 잔디밭에서 먹는 브런치. 콜로니얼 하우스, 분위기 좋은 데이트 브런치",
+      "hours": "",
+      "dayText": "목 브런치 후보",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Chivit Thamma Da Chiang Mai",
+      "menu": "브런치, 애프터눈 티"
+    },
+    {
+      "id": "thaanaoan",
+      "cat": "cafe",
+      "name": "Cafe de Thaan Aoan",
+      "area": "올드시티 (왓 체디 루앙 근처)",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "과일 듬뿍 팬케이크, 친절한 서비스",
+      "hours": "매일 07:00~20:00",
+      "dayText": "목 브런치 후보",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Cafe de Thaan Aoan Chiang Mai",
+      "menu": "과일 팬케이크, 간단한 아침"
+    },
+    {
+      "id": "saneha",
+      "cat": "food",
+      "name": "치앙마이 브렉퍼스트 레스토랑 (SANEHA)",
+      "area": "올드시티 가장자리 (쁘라뽁끌라우 로드)",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "아침 전문 식당, 현지인·여행자 모두 많이 감. 구글 4.4 (261)",
+      "hours": "",
+      "dayText": "목 브런치 후보",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Chiang Mai Breakfast Restaurant SANEHA",
+      "menu": null
     }
   ],
   "shopping": {
