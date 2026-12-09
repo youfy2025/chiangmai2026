@@ -2771,19 +2771,20 @@
     {
       "id": "rosemary",
       "cat": "cafe",
-      "name": "Rosemary Brasserie (로즈메리 브라세리)",
+      "name": "Rosemary Brasserie (말라디 랑데부 호텔 안)",
       "area": "숙소 근처 (걸어서 약 500m)",
       "areas": [
         "강변"
       ],
-      "desc": "유럽식·건강식 브런치, 트립어드바이저 5.0 (후기 293). \"아침 먹기 좋은 곳\" 후기",
-      "hours": "",
+      "desc": "호텔 정원·수영장 뷰 유리벽 레스토랑. 아침 시간(07:00~11:15)은 투숙객 조식 위주라 외부 손님은 11:30 이후 추천. 트립어드바이저 5.0, 가격대 $$~$$$",
+      "hours": "07:00~11:15 (조식), 11:30~22:00",
       "dayText": "목 브런치 (걸어서)",
       "days": [
         "2026-12-10"
       ],
       "q": "Rosemary Brasserie Chiang Mai Chang Khlan",
-      "menu": "아침 세트, 유럽식 브런치"
+      "menu": "아침 세트, 유럽식 브런치",
+      "tip": "150/1 Changklan Rd. 10시에 가려면 외부 손님도 조식 되는지 먼저 확인"
     },
     {
       "id": "bellagoose",
