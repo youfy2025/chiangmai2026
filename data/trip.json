@@ -172,55 +172,53 @@
           "items": [
             {
               "time": "10:00",
-              "text": "조금 늦잠 → 걸어서 브런치: Rosemary Brasserie 또는 Bella Goose Cafe (숙소에서 도보 5~10분) → 그랩으로 올드시티"
+              "text": "기상, 씻고 준비"
             },
             {
               "time": "11:30",
-              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ 맞은편 THANN)",
+              "text": "걸어서 브런치: Rosemary Brasserie (도보 7~8분, 11:30부터 외부 손님 OK) · 대안 Bella Goose Cafe",
+              "q": "Rosemary Brasserie Maladee Rendezvous Chiang Mai"
+            },
+            {
+              "time": "12:45",
+              "text": "그랩으로 올드시티: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ 맞은편 THANN, 코코넛 아이스크림)",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "time": "13:00",
-              "text": "점심 SP 치킨 또는 미쉐린 Euang Kam Sai"
-            },
-            {
-              "time": "14:00",
-              "text": "마사지 ① 타이 또는 아로마 오일 (중간 세기) · 센스가든 / Fah Lanna 올드시티 / 저녁이면 Charis",
+              "time": "14:30",
+              "text": "마사지 ① 타이 또는 아로마 오일 (중간 세기) · 센스가든 / Fah Lanna 올드시티",
               "rec": true,
               "price": "가격은 예약 때 확인",
               "q": "Sense Garden Massage Chiang Mai Sri Poom"
             },
             {
-              "time": "15:30",
+              "time": "16:00",
               "text": "카페 (노스게이트 스피릿 또는 아카 아마)"
             },
             {
-              "time": "16:45",
-              "text": "숙소 복귀 → 루프탑 인피니티 풀 (150m) 노을 수영 🏊 도이수텝 뷰"
+              "time": "17:00",
+              "text": "숙소 복귀 → 루프탑 인피니티 풀 노을 수영 🏊 (해 지는 시간 약 17:50)"
             },
             {
-              "time": "18:30",
-              "text": "마트 구경 (물은 이미 삼) 빅C 마켓 판팁 또는 림핑 나와랏",
+              "time": "18:45",
+              "text": "마트 구경 빅C 마켓 판팁 또는 림핑 나와랏",
               "q": "Big C Market Pantip Chiang Mai"
             },
             {
-              "time": "19:15",
+              "time": "19:30",
               "text": "저녁 미쉐린 Rasik 또는 아누산 시장 → 나이트바자 구경 (걸어서)"
             },
             {
               "time": "21:00",
-              "text": "(선택) 재즈바 Moment's Notice 또는 Noir CMI"
+              "text": "(선택) 재즈바 Moment's Notice 또는 Noir CMI (저녁에 마사지했다면 Charis는 이 시간 대안)"
             }
           ],
           "route": [
             {
-              "text": "걸어서 브런치: Rosemary / Bella Goose / Little Brown (또는 올드시티 쿤캐·Thaan Aoan)",
+              "text": "걸어서 브런치 Rosemary / Bella Goose",
               "places": [
                 "rosemary",
-                "bellagoose",
-                "littlebrown",
-                "khunkae",
-                "thaanaoan"
+                "bellagoose"
               ]
             },
             {
@@ -245,21 +243,13 @@
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "text": "점심 SP 치킨 또는 Euang Kam Sai",
-              "places": [
-                "spchicken",
-                "euangkamsai"
-              ]
-            },
-            {
               "text": "마사지 ① (중간 세기)",
               "places": [
                 "sensegarden",
                 "fahlanna-old",
                 "charis"
               ],
-              "rec": true,
-              "price": ""
+              "rec": true
             },
             {
               "text": "카페 노스게이트 스피릿",
@@ -268,10 +258,10 @@
               ]
             },
             {
-              "text": "숙소 루프탑 풀 노을 수영"
+              "text": "숙소 루프탑 노을 수영"
             },
             {
-              "text": "마트: 빅C 판팁 / 림핑 나와랏 (물)",
+              "text": "마트 빅C 판팁 / 림핑 나와랏",
               "places": [
                 "bigc-pantip",
                 "rimping-nawarat"
