@@ -12,7 +12,7 @@
     "principles": [
       "매일 점심·저녁 외식, 카페 1~2곳, 쇼핑",
       "탄타라 기간에는 하루 한 번 풀빌라 수영 (주로 늦은 오후나 저녁)",
-      "탄타라 3박은 투어 없음. 야시장은 일요일 선데이 워킹스트리트 하나만"
+      "투어는 금요일 저녁 도이수텝 하나. 야시장은 일요일 선데이 워킹스트리트 하나만 (목요일 나이트바자는 숙소 앞 구경)"
     ]
   },
   "flights": [
@@ -157,125 +157,76 @@
     {
       "date": "2026-12-10",
       "label": "12/10(목)",
-      "title": "시내 (A안/B안 미정)",
+      "title": "시내 쉬엄쉬엄 (투어 없음)",
       "stay": "airbnb",
-      "notes": [],
+      "notes": [
+        "짐 싸느라 피곤한 날: 늦잠, 투어 없이 구경·카페·마트"
+      ],
       "plans": [
         {
-          "id": "A",
-          "name": "A안: 코끼리 + 카페·쇼핑",
+          "id": "main",
+          "name": "쉬엄쉬엄 시내",
           "items": [
             {
-              "time": "10:00",
-              "text": "늦잠 후 브런치 카페"
-            },
-            {
-              "time": "점심~17:30",
-              "text": "Elephant Nature Park 오후 반나절 (먹이 주기·관찰만, 전날 태국 시간 14시 예약 마감)",
-              "q": "Elephant Nature Park"
-            },
-            {
-              "time": "19:00",
-              "text": "님만해민 저녁"
-            },
-            {
-              "time": "20:00",
-              "text": "원님만·마야몰 쇼핑, 야간 카페",
-              "q": "One Nimman Chiang Mai"
-            }
-          ],
-          "route": [
-            {
-              "text": "클레이 카페 브런치",
-              "places": [
-                "claycafe"
-              ]
-            },
-            {
-              "text": "점심 미쉐린 Gongkham (매림, 코끼리 가는 길)",
-              "places": [
-                "gongkham"
-              ]
-            },
-            {
-              "text": "코끼리 (Elephant Nature Park)",
-              "q": "Elephant Nature Park"
-            },
-            {
-              "text": "저녁 통템토",
-              "places": [
-                "tongtemtoh"
-              ]
-            },
-            {
-              "text": "원님만 (판퓨리)",
-              "places": [
-                "panpuri-onenimman"
-              ]
-            },
-            {
-              "text": "(선택) 재즈바",
-              "places": [
-                "northgate-jazz",
-                "moments"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "B",
-          "name": "B안: 카페·맛집·쇼핑 투어",
-          "items": [
-            {
-              "time": "10:00",
-              "text": "브런치 카페"
+              "time": "11:00",
+              "text": "늦잠 → 쿤캐 주스바 브런치 (금요일 휴무라 오늘)"
             },
             {
               "time": "12:30",
-              "text": "점심 카오소이"
-            },
-            {
-              "time": "14:00",
-              "text": "올드시티 사원 산책 (왓 체디 루앙, 왓 프라싱)",
+              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ 맞은편 THANN)",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "time": "15:30",
-              "text": "카페 2번째"
+              "time": "13:30",
+              "text": "점심 SP 치킨 또는 미쉐린 Euang Kam Sai"
+            },
+            {
+              "time": "15:00",
+              "text": "카페 (노스게이트 스피릿 또는 아카 아마)"
             },
             {
               "time": "16:30",
-              "text": "마사지 ① 딥티슈 (Makkha 라차담넌점)",
+              "text": "마사지 ① 딥티슈 (Makkha 라차담넌점 또는 센스가든)",
               "rec": true,
               "price": "60분 850바트~",
               "q": "Makkha Health & Spa Rachadamnoen Chiang Mai"
             },
             {
-              "time": "18:30",
-              "text": "님만해민 저녁"
+              "time": "18:00",
+              "text": "마트 (필수: 물) 빅C 마켓 판팁 또는 림핑 나와랏 → 숙소에 짐 두기",
+              "q": "Big C Market Pantip Chiang Mai"
             },
             {
-              "time": "20:00",
-              "text": "원님만·마야몰 쇼핑",
-              "q": "One Nimman Chiang Mai"
+              "time": "19:00",
+              "text": "저녁 미쉐린 Rasik 또는 아누산 시장 → 나이트바자 구경 (걸어서)"
+            },
+            {
+              "time": "21:00",
+              "text": "(선택) 재즈바 Moment's Notice 또는 Noir CMI"
             }
           ],
           "route": [
             {
-              "text": "쿤캐쥬스바 (아침, 금요일 휴무라 이날)",
+              "text": "쿤캐 주스바 브런치",
               "places": [
                 "khunkae"
               ]
             },
             {
-              "text": "왓 프라싱, 아카 아마 프라싱점",
+              "text": "왓 프라싱, 아카 아마",
               "places": [
                 "akhaama"
               ],
               "q": "Wat Phra Singh Chiang Mai"
             },
             {
-              "text": "왓 체디 루앙, 맞은편 THANN, 코코넛 아이스크림",
+              "text": "캄 빌리지",
+              "places": [
+                "kalm"
+              ]
+            },
+            {
+              "text": "왓 체디 루앙, THANN, 코코넛 아이스크림",
               "places": [
                 "thann",
                 "coconut-ice"
@@ -283,53 +234,47 @@
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "text": "점심 SP 치킨 또는 흐언펜 (미쉐린: Euang Kam Sai)",
+              "text": "점심 SP 치킨 또는 Euang Kam Sai",
               "places": [
                 "spchicken",
-                "huenphen",
                 "euangkamsai"
               ]
             },
             {
-              "text": "노스게이트 스피릿 (카페)",
+              "text": "카페 노스게이트 스피릿",
               "places": [
                 "northgate-spirit"
               ]
             },
             {
-              "text": "마사지 ① 딥티슈 Makkha",
+              "text": "마사지 ① 딥티슈",
               "places": [
-                "makkha"
+                "makkha",
+                "sensegarden"
               ],
               "rec": true,
               "price": "60분 850바트~"
             },
             {
-              "text": "(선택) 노을 한 잔 MAI The Sky Bar",
+              "text": "마트: 빅C 판팁 / 림핑 나와랏 (물)",
               "places": [
-                "maisky"
+                "bigc-pantip",
+                "rimping-nawarat"
               ]
             },
             {
-              "text": "저녁 통템토 (또는 미쉐린 Rasik)",
+              "text": "저녁 Rasik 또는 아누산 → 나이트바자",
               "places": [
-                "tongtemtoh",
-                "rasik"
+                "rasik",
+                "anusarn",
+                "nightbazaar"
               ]
             },
             {
-              "text": "원님만 (판퓨리)",
+              "text": "(선택) 재즈바",
               "places": [
-                "panpuri-onenimman"
-              ]
-            },
-            {
-              "text": "(선택) 재즈바: 노스게이트 재즈 코업·아카이브, 모먼츠 노티스 + 부아로이",
-              "places": [
-                "northgate-jazz",
-                "northgate-arkive",
                 "moments",
-                "bualoy"
+                "noir"
               ]
             }
           ]
@@ -339,9 +284,11 @@
     {
       "date": "2026-12-11",
       "label": "12/11(금)",
-      "title": "시내 → 탄타라",
+      "title": "시내 → 탄타라 · 저녁 도이수텝 투어",
       "stay": "tantara",
-      "notes": [],
+      "notes": [
+        "도이수텝 저녁 투어는 아직 미예약. 탄타라(산깜팽)는 무료 픽업 범위 밖일 수 있어 예약 때 확인, 안 되면 그랩으로 타패 게이트 미팅"
+      ],
       "plans": [
         {
           "id": "main",
@@ -360,25 +307,24 @@
               "text": "창모이·와로롯 시장, 딥디바인더, 카페"
             },
             {
-              "time": "14:00쯤",
-              "text": "탄타라 체크인"
+              "time": "14:00",
+              "text": "탄타라 체크인 → 잠깐 수영"
             },
             {
-              "time": "늦은 오후",
-              "text": "풀빌라 수영"
+              "time": "16:30~17:30",
+              "text": "도이수텝 저녁 투어 픽업 (약 4시간, 왓 우몽 또는 왓 파랏 포함)",
+              "rec": true,
+              "price": "약 600~900바트/인",
+              "q": "Wat Phra That Doi Suthep"
             },
             {
-              "time": "저녁",
-              "text": "외식 (강변 또는 게 요리 러드롯·아누산 시장, 탄타라에서 차로 약 10분)"
-            },
-            {
-              "time": "밤",
-              "text": "(선택) 빠롯 망고 스티키 라이스"
+              "time": "21:30쯤",
+              "text": "투어 끝나고 늦은 저녁 (아누산 시장·나이트바자, 탄타라에서 차로 약 10분) 또는 빠롯 망고 스티키 라이스"
             }
           ],
           "route": [
             {
-              "text": "블루누들 (10~11시) 또는 미쉐린 꾸이짭",
+              "text": "블루누들 또는 미쉐린 꾸이짭",
               "places": [
                 "bluenoodle",
                 "guayjub"
@@ -399,17 +345,19 @@
               ]
             },
             {
-              "text": "14시 탄타라"
+              "text": "14시 탄타라, 수영"
             },
             {
-              "text": "수영"
+              "text": "도이수텝 저녁 투어",
+              "q": "Wat Phra That Doi Suthep",
+              "rec": true,
+              "price": "약 600~900바트/인"
             },
             {
-              "text": "저녁 The Riverside 또는 게 요리 (러드롯·아누산)",
+              "text": "늦은 저녁 아누산 시장",
               "places": [
-                "riverside",
-                "lerdrote",
-                "anusarn"
+                "anusarn",
+                "palot"
               ]
             }
           ]
@@ -1678,7 +1626,7 @@
     {
       "id": "makkha",
       "cat": "massage",
-      "name": "Makkha Health & Spa 라차담넌점 (딥티슈)",
+      "name": "Makkha 라차담넌점 (딥티슈)",
       "area": "올드시티",
       "areas": [
         "올드시티"
@@ -2496,10 +2444,8 @@
       ],
       "desc": "북부 태국 음식, 코끼리 A안 때",
       "hours": "매일 09:00~21:00",
-      "dayText": "목 A안",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Gongkham Mae Rim",
       "tip": "",
       "michelin": "빕구르망",
@@ -2707,6 +2653,72 @@
       ],
       "q": "The White Rabbit Chiang Mai",
       "tip": ""
+    },
+    {
+      "id": "bigc-pantip",
+      "cat": "shop",
+      "name": "빅C 마켓 판팁",
+      "area": "창클란 (나이트바자)",
+      "areas": [
+        "강변"
+      ],
+      "desc": "나이트바자 근처 마트, 자정까지. 물·간식·회사 선물 사기 좋음. 에어비앤비와 가까움",
+      "hours": "매일 ~24:00",
+      "dayText": "목 (필수: 물)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Big C Market Pantip Chiang Mai"
+    },
+    {
+      "id": "rimping-nawarat",
+      "cat": "shop",
+      "name": "림핑 슈퍼마켓 나와랏점",
+      "area": "나이트바자 근처",
+      "areas": [
+        "강변"
+      ],
+      "desc": "치앙마이 대표 고급 슈퍼. 수입품·과일·선물용 과자",
+      "hours": "",
+      "dayText": "목 (빅C 대신 가능)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Rimping Supermarket Nawarat Chiang Mai"
+    },
+    {
+      "id": "rimping-skp",
+      "cat": "shop",
+      "name": "림핑 산깜팽점 (새로 생김)",
+      "area": "산깜팽 (탄타라 근처)",
+      "areas": [
+        "탄타라 주변"
+      ],
+      "desc": "탄타라 근처에 새로 생긴 림핑. 풀빌라 머무는 동안 물·간식 보충",
+      "hours": "매일 08:00~21:00",
+      "dayText": "금~월 (탄타라 머무는 동안)",
+      "days": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "q": "Rimping San Kamphaeng"
+    },
+    {
+      "id": "nightbazaar",
+      "cat": "shop",
+      "name": "치앙마이 나이트바자",
+      "area": "창클란",
+      "areas": [
+        "강변"
+      ],
+      "desc": "매일 저녁 열리는 야시장 거리 (구경 위주). 아누산 시장과 붙어 있음. 에어비앤비에서 걸어서",
+      "hours": "매일 17:00~23:00",
+      "dayText": "목 저녁 (구경)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Chiang Mai Night Bazaar"
     }
   ],
   "shopping": {
@@ -2881,14 +2893,14 @@
   },
   "tours": [
     {
-      "id": "elephant",
-      "name": "Elephant Nature Park 반나절",
-      "type": "코끼리 · 12/10 A안",
-      "desc": "먹이 주기와 관찰만 (목욕 안 함). A안 기준 점심 무렵 ~ 17:30쯤",
-      "pickup": "호텔 또는 올드시티 사무실 (픽업 시간 확인 필요)",
-      "deadline": "전날 태국 시간 14시 예약 마감 (12/10 이용 시 12/9 14시 = 한국 16시)",
+      "id": "doisuthep",
+      "name": "도이수텝 저녁 투어 (12/11 금, 미예약)",
+      "type": "반나절 · 저녁 약 4시간",
+      "desc": "사람 적은 저녁에 도이수텝 사원 + 왓 우몽(동굴 사원) 또는 왓 파랏(숲속 사원). 노을·야경·스님 독경. 후보: ① 도이수텝+왓 우몽 나이트 투어 (클룩, 4.5점·후기 602) ② 도이수텝+왓 파랏 저녁 투어 (Trips Chiang Mai, 898바트, 10/10점) ③ LocalCNXTours (808바트, 4시간 30분) ④ OH-HOO TRAVEL 왓 우몽 나이트 (약 18달러, 17:30 출발)",
+      "pickup": "호텔 픽업 범위 확인 (탄타라 안 되면 그랩으로 타패 게이트 미팅)",
+      "deadline": "보통 출발 24시간 전까지 무료 취소",
       "bookingUrl": "",
-      "q": "Elephant Nature Park"
+      "q": "Wat Phra That Doi Suthep"
     },
     {
       "id": "inthanon",
@@ -2944,7 +2956,8 @@
   "tourNotes": [
     "조인 투어 무료 픽업은 보통 님만해민, 올드시티까지 (탄타라는 범위 밖일 가능성 높음)",
     "하지 않을 것: 코끼리 목욕, 끈적이 폭포 오르기",
-    "탄타라 3박(12/11~14)은 투어 없음"
+    "12/10(목)은 투어 없이 쉬엄쉬엄",
+    "사원 갈 때 어깨·무릎 가리는 옷"
   ],
   "money": {
     "defaultRate": 40,
@@ -3000,10 +3013,10 @@
       "note": ""
     },
     {
-      "id": "elephant",
-      "text": "(A안이면) Elephant Nature Park 예약",
+      "id": "doisuthep",
+      "text": "12/11 도이수텝 저녁 투어 예약",
       "default": false,
-      "note": "12/9 태국 시간 14시(한국 16시) 마감"
+      "note": "픽업 범위(탄타라) 확인"
     },
     {
       "id": "clothes",

@@ -129,7 +129,8 @@
   function shortName(name) {
     // "Roast8ry Lab (로스트리 랩)" → "로스트리 랩"
     const m = /\(([^)]+)\)\s*$/.exec(name);
-    if (m && /[가-힣]/.test(m[1])) return m[1];
+    // 앞부분이 영어 이름일 때만 괄호 속 한국어 이름을 씀 ("아누산 시장 (나이트바자 근처)" → "아누산 시장")
+    if (m && /[가-힣]/.test(m[1]) && !/[가-힣]/.test(name.slice(0, m.index))) return m[1];
     return name.replace(/\s*\(.*?\)\s*/g, " ").trim();
   }
 
