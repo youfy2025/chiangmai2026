@@ -518,6 +518,25 @@
     html += `<div class="card"><ul class="plain small">${TRIP.stayNotes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`;
     return html;
   }
+  function copyBtn(text, label) {
+    return text ? `<button type="button" class="copybtn" data-copy="${esc(text)}">📋 ${label || "복사"}</button>` : "";
+  }
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    toast("복사했어요");
+  }
   function stayAddress(st) {
     return st.address || S.get(`addr/${st.id}/en`, "");
   }
@@ -533,7 +552,7 @@
         <div>지역: ${esc(st.area)}</div>
         <div>체크인: ${or(st.checkIn)}</div>
         <div>체크아웃: ${or(st.checkOut)}</div>
-        <div>주소: ${addr ? esc(addr) : need(st.booked ? "확인 필요" : "예약 후 입력")}</div>
+        <div>주소: ${addr ? esc(addr) + " " + copyBtn(addr) : need(st.booked ? "확인 필요" : "예약 후 입력")}</div>
         <div>전화: ${st.phone || S.get("contacts/" + st.id + "-phone") ? esc(st.phone || S.get("contacts/" + st.id + "-phone")) : need("확인 필요")}</div>
         ${st.booking ? `<div>예약 확인 정보: ${esc(st.booking)}</div>` : ""}
       </div>
@@ -557,10 +576,10 @@
         const th = st.addressTh || S.get(`addr/${st.id}/th`, "");
         return `<div class="card grab">
           <div class="row"><div class="grow tiny muted">${esc(st.period)}</div>${st.booked ? "" : '<span class="badge red">미예약</span>'}</div>
-          <div style="font-size:20px;font-weight:800">${esc(st.nameEn || st.name)}</div>
-          <div class="label">태국어 주소</div>
+          <div style="font-size:20px;font-weight:800">${esc(st.nameEn || st.name)} ${copyBtn(st.nameEn || st.name, "이름 복사")}</div>
+          <div class="label">태국어 주소 ${copyBtn(th)}</div>
           <div class="th" lang="th">${th ? esc(th) : need("입력 필요")}</div>
-          <div class="label">영어 주소</div>
+          <div class="label">영어 주소 ${copyBtn(en)}</div>
           <div class="en">${en ? esc(en) : need(st.booked ? "확인 필요" : "예약 후 입력")}</div>
           <div class="row wrap" style="margin-top:12px">
             <button class="btn primary" data-big="${esc(st.id)}">크게 보기</button>
@@ -920,6 +939,13 @@
 
   // ---------- 이벤트 ----------
   document.addEventListener("click", (e) => {
+    const cp = e.target.closest("[data-copy]");
+    if (cp) {
+      e.preventDefault();
+      e.stopPropagation();
+      copyText(cp.dataset.copy);
+      return;
+    }
     const pick = e.target.closest("[data-pickimg]");
     if (pick) {
       e.preventDefault();
