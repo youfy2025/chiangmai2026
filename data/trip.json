@@ -185,10 +185,10 @@
             },
             {
               "time": "14:00",
-              "text": "마사지 ① 딥티슈 (Makkha 라차담넌점 또는 센스가든)",
+              "text": "마사지 ① 타이 또는 아로마 오일 (중간 세기) · 센스가든 / Fah Lanna 올드시티 / 저녁이면 Charis",
               "rec": true,
-              "price": "60분 850바트~",
-              "q": "Makkha Health & Spa Rachadamnoen Chiang Mai"
+              "price": "가격은 예약 때 확인",
+              "q": "Sense Garden Massage Chiang Mai Sri Poom"
             },
             {
               "time": "15:30",
@@ -252,13 +252,14 @@
               ]
             },
             {
-              "text": "마사지 ① 딥티슈",
+              "text": "마사지 ① (중간 세기)",
               "places": [
-                "makkha",
-                "sensegarden"
+                "sensegarden",
+                "fahlanna-old",
+                "charis"
               ],
               "rec": true,
-              "price": "60분 850바트~"
+              "price": ""
             },
             {
               "text": "카페 노스게이트 스피릿",
@@ -688,7 +689,7 @@
     }
   ],
   "categoryNotes": {
-    "massage": "여행 중 마사지 2번: 목 딥티슈(Makkha 또는 센스가든), 월 헤드스파 (둘 다 미예약). 나머지는 대안",
+    "massage": "여행 중 마사지 2번: 목 타이·아로마 오일(중간 세기), 월 헤드스파 (둘 다 미예약). 나머지는 대안",
     "newcafe": "2025~2026 오픈",
     "clothes": "우리, 지인 선물",
     "dessert": "12월은 망고 제철이 아니라 덜 달 수 있음. 부아로이·코코넛 아이스크림·빙수 추천",
