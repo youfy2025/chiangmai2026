@@ -172,7 +172,7 @@
           "items": [
             {
               "time": "10:00",
-              "text": "조금 늦잠 → 브런치: 쿤캐 주스바 (09:00 오픈) 또는 Cafe de Thaan Aoan (07:00 오픈), 둘 다 올드시티라 그랩 10분쯤"
+              "text": "조금 늦잠 → 걸어서 브런치: Rosemary Brasserie 또는 Bella Goose Cafe (숙소에서 도보 5~10분) → 그랩으로 올드시티"
             },
             {
               "time": "11:30",
@@ -214,11 +214,13 @@
           ],
           "route": [
             {
-              "text": "브런치: 쿤캐 / Thaan Aoan / SANEHA",
+              "text": "걸어서 브런치: Rosemary / Bella Goose / Little Brown (또는 올드시티 쿤캐·Thaan Aoan)",
               "places": [
+                "rosemary",
+                "bellagoose",
+                "littlebrown",
                 "khunkae",
-                "thaanaoan",
-                "saneha"
+                "thaanaoan"
               ]
             },
             {
@@ -2765,6 +2767,55 @@
       ],
       "q": "Chiang Mai Breakfast Restaurant SANEHA",
       "menu": null
+    },
+    {
+      "id": "rosemary",
+      "cat": "cafe",
+      "name": "Rosemary Brasserie (로즈메리 브라세리)",
+      "area": "숙소 근처 (걸어서 약 500m)",
+      "areas": [
+        "강변"
+      ],
+      "desc": "유럽식·건강식 브런치, 트립어드바이저 5.0 (후기 293). \"아침 먹기 좋은 곳\" 후기",
+      "hours": "",
+      "dayText": "목 브런치 (걸어서)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Rosemary Brasserie Chiang Mai Chang Khlan",
+      "menu": "아침 세트, 유럽식 브런치"
+    },
+    {
+      "id": "bellagoose",
+      "cat": "cafe",
+      "name": "Bella Goose Cafe (벨라 구스)",
+      "area": "숙소 근처 (걸어서 약 300m)",
+      "areas": [
+        "강변"
+      ],
+      "desc": "미국식 카페, 트립어드바이저 4.6",
+      "hours": "",
+      "dayText": "목 브런치 (걸어서)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Bella Goose Cafe Chiang Mai"
+    },
+    {
+      "id": "littlebrown",
+      "cat": "cafe",
+      "name": "Little Brown Cafe",
+      "area": "숙소 근처 (걸어서 5~6분)",
+      "areas": [
+        "강변"
+      ],
+      "desc": "숙소에서 가장 가까운 카페 중 하나",
+      "hours": "",
+      "dayText": "목 아침 (걸어서)",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Little Brown Cafe Chang Khlan Chiang Mai"
     }
   ],
   "shopping": {
