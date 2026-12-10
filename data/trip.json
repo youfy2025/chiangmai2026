@@ -178,22 +178,31 @@
             },
             {
               "time": "15:00",
-              "text": "🛍️ 캄 빌리지 숍·갤러리 구경",
+              "text": "🛍️ 캄 빌리지 구경",
               "q": "Kalm Village Chiang Mai"
             },
             {
-              "time": "15:25",
-              "text": "☕ 캄 빌리지 안 카페에서 커피 + 쉬기"
+              "time": "15:15",
+              "text": "👀 가는 길에 왓 체디 루앙 잠깐 (바깥에서 탑, 15분)",
+              "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "time": "16:05",
-              "text": "🚶 걸어서 왓 체디 루앙 (근처) 탑 한 바퀴 + 코코넛 아이스크림, 시간 남으면 랏차담넌 로드 가게 조금",
-              "q": "Wat Chedi Luang Chiang Mai",
-              "alt": "왓 프라싱·아카 아마는 오늘 패스"
+              "time": "15:30",
+              "text": "🚶 랏차담넌 로드 따라 서쪽으로 가게 구경하며 걷기 (약 15분)"
+            },
+            {
+              "time": "15:45",
+              "text": "☕ 아카 아마 프라싱점 커피 + 쉬기",
+              "q": "Akha Ama Coffee Phra Singh"
+            },
+            {
+              "time": "16:25",
+              "text": "🚶 바로 옆 왓 프라싱 바깥 + 근처 골목 산책",
+              "q": "Wat Phra Singh Chiang Mai"
             },
             {
               "time": "16:45",
-              "text": "🚕 왓 체디 루앙 앞에서 그랩 → 센스가든 (33/2 Sri Poom Rd)",
+              "text": "🚕 그랩 → 센스가든 (33/2 Sri Poom Rd, 5~10분)",
               "q": "Sense Garden Massage Chiang Mai Sri Poom"
             },
             {
@@ -230,17 +239,24 @@
               ]
             },
             {
-              "text": "캄 빌리지 구경 + 안 카페 커피",
+              "text": "캄 빌리지",
               "places": [
                 "kalm"
               ]
             },
             {
-              "text": "왓 체디 루앙 + 코코넛 아이스크림",
-              "places": [
-                "coconut-ice"
-              ],
+              "text": "왓 체디 루앙 잠깐",
               "q": "Wat Chedi Luang Chiang Mai"
+            },
+            {
+              "text": "랏차담넌 로드 걷기 → 아카 아마 커피",
+              "places": [
+                "akhaama"
+              ]
+            },
+            {
+              "text": "왓 프라싱 산책",
+              "q": "Wat Phra Singh Chiang Mai"
             },
             {
               "text": "센스가든 17:00",
