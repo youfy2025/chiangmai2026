@@ -177,28 +177,27 @@
               "q": "Cafe de Thaan Aoan Chiang Mai"
             },
             {
-              "time": "14:20",
-              "text": "👀 조금 보기: 왓 체디 루앙 (바깥에서 큰 탑 한 바퀴, 20~30분)",
+              "time": "15:00",
+              "text": "🛍️ 캄 빌리지 (지금 여기, 30분쯤 구경)",
+              "q": "Kalm Village Chiang Mai"
+            },
+            {
+              "time": "15:30",
+              "text": "👀 왓 체디 루앙 (바로 근처, 바깥에서 탑 한 바퀴) + 코코넛 아이스크림",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "time": "14:50",
-              "text": "🚶 랏차담넌 로드 따라 서쪽으로 (약 10~15분)"
+              "time": "15:50",
+              "text": "🚶 랏차담넌 로드 따라 서쪽으로 가게 구경하며 걷기 (약 15분)"
             },
             {
-              "time": "15:05",
-              "text": "☕ 커피: 아카 아마 프라싱점 + 바로 옆 왓 프라싱 잠깐",
+              "time": "16:05",
+              "text": "☕ 아카 아마 프라싱점 커피 (바로 옆 왓 프라싱은 바깥에서 슬쩍)",
               "q": "Akha Ama Coffee Phra Singh"
             },
             {
-              "time": "15:50",
-              "text": "🛍️ 다시 걷기·쇼핑: 랏차담넌 로드 가게들 구경하며 동쪽으로 → 캄 빌리지 (공예·라이프스타일 숍)",
-              "q": "Kalm Village Chiang Mai",
-              "alt": "캄 빌리지는 란나 목조 가옥 안뜰에 숍·갤러리·카페가 모인 무료 공간"
-            },
-            {
               "time": "16:45",
-              "text": "🚕 캄 빌리지 앞에서 그랩 → 센스가든 (33/2 Sri Poom Rd)",
+              "text": "🚕 그랩 → 센스가든 (33/2 Sri Poom Rd, 5~10분)",
               "q": "Sense Garden Massage Chiang Mai Sri Poom"
             },
             {
@@ -235,6 +234,12 @@
               ]
             },
             {
+              "text": "캄 빌리지",
+              "places": [
+                "kalm"
+              ]
+            },
+            {
               "text": "왓 체디 루앙 + 코코넛 아이스크림",
               "places": [
                 "coconut-ice"
@@ -242,16 +247,9 @@
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "text": "아카 아마 커피 + 왓 프라싱",
+              "text": "랏차담넌 로드 걷기 → 아카 아마 커피",
               "places": [
                 "akhaama"
-              ],
-              "q": "Wat Phra Singh Chiang Mai"
-            },
-            {
-              "text": "랏차담넌 로드 쇼핑 → 캄 빌리지",
-              "places": [
-                "kalm"
               ]
             },
             {
