@@ -97,7 +97,7 @@
         const timed = /^\d{1,2}:\d{2}$/.test(it.time || "");
         return `<li class="${i === nextIdx ? "next" : ""}">
           <div class="t ${timed ? "" : "soft"}">${esc(it.time || "·")}</div>
-          <div class="what">${esc(it.text)}${recHtml(it)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}${it.alt ? `<div class="alt">후보: ${esc(it.alt)}</div>` : ""}
+          <div class="what">${esc(it.text)}${recHtml(it)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}${it.info ? `<div class="info">${esc(it.info)}</div>` : ""}${it.alt ? `<div class="alt">후보: ${esc(it.alt)}</div>` : ""}
             ${it.q ? `<div class="links">${mapLink(it.q)}</div>` : ""}
           </div>
         </li>`;
@@ -307,6 +307,7 @@
       if (f.day === "none" && (p.days || []).length) return false;
       if (f.day !== "all" && f.day !== "none" && !(p.days || []).includes(f.day)) return false;
       if (f.hideVisited && isVisited(p.id)) return false;
+      if (f.onlyVisited && !isVisited(p.id)) return false;
       return true;
     });
     const shown = list.filter((p) => !q || placeMatch(placeText(p), q)).length;
@@ -328,7 +329,11 @@
           <option value="all">모든 지역</option>
           ${usedAreas.map((a) => `<option value="${esc(a)}" ${f.area === a ? "selected" : ""}>${esc(a)}</option>`).join("")}
         </select>
-        <button class="chip ${f.hideVisited ? "on" : ""}" id="fhide" style="min-height:44px">간 곳 숨기기</button>
+        <button class="chip" id="fnear" style="min-height:44px">📍 내 근처</button>
+      </div>
+      <div class="chips">
+        <button class="chip ${f.onlyVisited ? "on" : ""}" id="fonly">✓ 간 곳만</button>
+        <button class="chip ${f.hideVisited ? "on" : ""}" id="fhide">간 곳 숨기기</button>
       </div>
       <p class="small muted" style="margin:0 2px 10px"><span id="fnum">${shown}</span>곳 · 방문 ${visitedCount}/${TRIP.places.length}${
         f.cat === "michelin" ? " · 미쉐린 가이드 태국 2027 (빕구르망 = 가성비 맛집)" : f.cat !== "all" && TRIP.categoryNotes[f.cat] ? " · " + esc(TRIP.categoryNotes[f.cat]) : ""
@@ -386,6 +391,42 @@
   );
   function recHtml(o) {
     return o.rec ? ` <span class="badge warm">추천·미예약</span>${o.price ? ` <span class="price">${esc(o.price)}</span>` : ""}` : "";
+  }
+
+  // 지역 중심 좌표(대략). 가게별 좌표가 없어서 "가장 가까운 지역"으로 걸러줌
+  const AREA_CENTER = {
+    "님만해민": [18.7996, 98.9676],
+    "올드시티": [18.788, 98.9867],
+    "강변": [18.785, 99.001],
+    "탄타라 주변": [18.79, 99.05],
+    "반캉왓·치앙마이대": [18.7766, 98.9486],
+    "공항": [18.7668, 98.9626]
+  };
+  function kmBetween(a, b) {
+    const R = 6371, r = Math.PI / 180;
+    const dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(h));
+  }
+  function findNearArea() {
+    if (!navigator.geolocation) return toast("이 기기에서는 위치를 쓸 수 없어요");
+    toast("내 위치 확인 중…");
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const me = [pos.coords.latitude, pos.coords.longitude];
+        let best = null, bestKm = Infinity;
+        Object.entries(AREA_CENTER).forEach(([a, c]) => {
+          const km = kmBetween(me, c);
+          if (km < bestKm) { best = a; bestKm = km; }
+        });
+        if (!best || bestKm > 10) return toast("근처에 등록된 지역이 없어요");
+        ui.placeFilter.area = best;
+        saveFilter();
+        toast(`지금 ‘${best}’ 근처예요 (약 ${bestKm.toFixed(1)}km)`);
+      },
+      () => toast("위치 권한을 허용해 주세요"),
+      { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 }
+    );
   }
 
   function placeText(p) {
@@ -966,7 +1007,7 @@
       document.body.appendChild(el);
       return;
     }
-    const t = e.target.closest("[data-visit],[data-day],[data-plan],[data-choose],[data-fcat],[data-fday],#fhide,[data-del],[data-big],#wrefresh,#reload,[data-gocat]");
+    const t = e.target.closest("[data-visit],[data-day],[data-plan],[data-choose],[data-fcat],[data-fday],#fhide,#fonly,#fnear,[data-del],[data-big],#wrefresh,#reload,[data-gocat]");
     if (!t) return;
     if (t.dataset.visit) {
       e.preventDefault();
@@ -991,7 +1032,14 @@
       saveFilter();
     } else if (t.id === "fhide") {
       ui.placeFilter.hideVisited = !ui.placeFilter.hideVisited;
+      if (ui.placeFilter.hideVisited) ui.placeFilter.onlyVisited = false;
       saveFilter();
+    } else if (t.id === "fonly") {
+      ui.placeFilter.onlyVisited = !ui.placeFilter.onlyVisited;
+      if (ui.placeFilter.onlyVisited) ui.placeFilter.hideVisited = false;
+      saveFilter();
+    } else if (t.id === "fnear") {
+      findNearArea();
     } else if (t.dataset.del) {
       e.preventDefault();
       const id = t.dataset.del;
