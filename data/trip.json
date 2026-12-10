@@ -171,22 +171,22 @@
           "name": "쉬엄쉬엄 시내",
           "items": [
             {
-              "time": "12:10",
+              "time": "12:30",
               "text": "숙소 출발 → 그랩 10~15분"
             },
             {
-              "time": "12:30",
+              "time": "12:50",
               "text": "브런치 Spice Garden 또는 Fern Forest Cafe",
               "q": "Spice Garden Chiang Mai Mun Mueang"
             },
             {
-              "time": "14:00",
-              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ THANN, 코코넛 아이스크림) → 카페",
+              "time": "14:20",
+              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ THANN, 코코넛 아이스크림)",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
               "time": "17:00",
-              "text": "숙소 복귀 → 루프탑 노을 수영 🏊 (해 지는 시간 약 17:50)"
+              "text": "16:30쯤 그랩으로 숙소 복귀 → 루프탑 노을 수영 🏊 (해 지는 시간 약 17:50)"
             },
             {
               "time": "18:30",
