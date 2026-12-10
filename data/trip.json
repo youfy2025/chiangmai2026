@@ -172,17 +172,36 @@
           "items": [
             {
               "time": "12:30",
-              "text": "숙소 출발 → 그랩 10~15분"
+              "text": "숙소 출발 → 그랩 10~15분 (목적지: SP Chicken)"
             },
             {
               "time": "12:50",
-              "text": "브런치 Spice Garden 또는 Fern Forest Cafe",
-              "q": "Spice Garden Chiang Mai Mun Mueang"
+              "text": "점심 SP 치킨: 마늘 통닭 + 쏨땀 + 찹쌀밥",
+              "q": "SP Chicken Chiang Mai"
+            },
+            {
+              "time": "13:40",
+              "text": "카페 아카 아마 프라싱점 (바로 옆, 걸어서)",
+              "q": "Akha Ama Coffee Phra Singh"
             },
             {
               "time": "14:20",
-              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ THANN, 코코넛 아이스크림)",
+              "text": "왓 프라싱 구경",
+              "q": "Wat Phra Singh Chiang Mai"
+            },
+            {
+              "time": "14:50",
+              "text": "캄 빌리지 (공예·라이프스타일 숍, 걸어서)",
+              "q": "Kalm Village Chiang Mai"
+            },
+            {
+              "time": "15:30",
+              "text": "왓 체디 루앙 + 맞은편 THANN, 코코넛 아이스크림",
               "q": "Wat Chedi Luang Chiang Mai"
+            },
+            {
+              "time": "16:30",
+              "text": "왓 체디 루앙 앞에서 그랩으로 숙소"
             },
             {
               "time": "17:00",
@@ -206,17 +225,19 @@
           ],
           "route": [
             {
-              "text": "브런치 Spice Garden / Fern Forest",
+              "text": "점심 SP 치킨",
               "places": [
-                "spicegarden",
-                "fernforest"
+                "spchicken"
               ]
             },
             {
-              "text": "왓 프라싱, 아카 아마",
+              "text": "카페 아카 아마 프라싱점",
               "places": [
                 "akhaama"
-              ],
+              ]
+            },
+            {
+              "text": "왓 프라싱",
               "q": "Wat Phra Singh Chiang Mai"
             },
             {
@@ -237,7 +258,7 @@
               "text": "숙소 루프탑 노을 수영"
             },
             {
-              "text": "이른 저녁 아누산 + 나이트바자 잠옷 쇼핑",
+              "text": "이른 저녁 아누산 + 나이트바자 티셔츠",
               "places": [
                 "anusarn",
                 "nightbazaar"
@@ -249,12 +270,6 @@
                 "sensegarden"
               ],
               "rec": true
-            },
-            {
-              "text": "빅C 판팁 (자정까지)",
-              "places": [
-                "bigc-pantip"
-              ]
             }
           ]
         }
