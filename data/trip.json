@@ -171,33 +171,27 @@
           "name": "쉬엄쉬엄 시내",
           "items": [
             {
-              "time": "12:30",
-              "text": "숙소 출발 → 그랩 10~15분 (목적지: SP Chicken)"
+              "time": "13:00",
+              "text": "그랩 출발 → 목적지 Fern Forest Cafe (54/1 Singharat Rd)"
             },
             {
-              "time": "12:50",
-              "text": "점심 SP 치킨: 마늘 통닭 + 쏨땀 + 찹쌀밥",
-              "q": "SP Chicken Chiang Mai",
-              "alt": "Euang Kam Sai (미쉐린 빕구르망, 11~21시) · 흐언펜 (북부 가정식, 영수증 확인 필수)"
+              "time": "13:15",
+              "text": "브런치 Fern Forest Cafe: 치즈 오믈렛 브렉퍼스트, 코코넛 케이크 (매일 08:30~18:30)",
+              "q": "Fern Forest Cafe Chiang Mai",
+              "alt": "Spice Garden (영업시간 확인 후) · Cafe de Thaan Aoan"
             },
             {
-              "time": "13:40",
-              "text": "카페 아카 아마 프라싱점 (바로 옆, 걸어서)",
-              "q": "Akha Ama Coffee Phra Singh",
-              "alt": "Fern Forest Cafe (숲속 정원, 코코넛 케이크) · Cafe de Thaan Aoan (왓 체디 루앙 근처) · 노스게이트 스피릿"
-            },
-            {
-              "time": "14:20",
-              "text": "왓 프라싱 (반바지라 바깥에서만 구경)",
+              "time": "14:30",
+              "text": "왓 프라싱 (걸어서, 바깥에서만 구경)",
               "q": "Wat Phra Singh Chiang Mai"
             },
             {
-              "time": "14:50",
-              "text": "캄 빌리지 (공예·라이프스타일 숍, 걸어서)",
+              "time": "15:00",
+              "text": "캄 빌리지 (공예·라이프스타일 숍)",
               "q": "Kalm Village Chiang Mai"
             },
             {
-              "time": "15:30",
+              "time": "15:40",
               "text": "왓 체디 루앙 (바깥에서 큰 탑 구경) + 맞은편 THANN, 코코넛 아이스크림",
               "q": "Wat Chedi Luang Chiang Mai"
             },
@@ -228,23 +222,15 @@
           ],
           "route": [
             {
-              "text": "점심 SP 치킨",
+              "text": "브런치 Fern Forest Cafe",
               "places": [
-                "spchicken",
-                "huenphen",
-                "euangkamsai"
-              ]
-            },
-            {
-              "text": "카페 아카 아마 프라싱점",
-              "places": [
-                "akhaama",
                 "fernforest",
+                "spicegarden",
                 "thaanaoan"
               ]
             },
             {
-              "text": "왓 프라싱",
+              "text": "왓 프라싱 (바깥)",
               "q": "Wat Phra Singh Chiang Mai"
             },
             {
