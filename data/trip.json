@@ -172,41 +172,36 @@
           "items": [
             {
               "time": "12:10",
-              "text": "숙소 출발 (집에서 요거트로 가볍게) → 그랩 10~15분"
+              "text": "숙소 출발 → 그랩 10~15분"
             },
             {
               "time": "12:30",
-              "text": "브런치 Spice Garden 또는 Fern Forest Cafe (둘 다 올드시티)",
+              "text": "브런치 Spice Garden 또는 Fern Forest Cafe",
               "q": "Spice Garden Chiang Mai Mun Mueang"
             },
             {
               "time": "14:00",
-              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ 맞은편 THANN, 코코넛 아이스크림)",
+              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ THANN, 코코넛 아이스크림) → 카페",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "time": "15:30",
-              "text": "마사지 ① 타이 또는 아로마 오일 (중간 세기) · 센스가든 / Fah Lanna 올드시티",
-              "rec": true,
-              "price": "가격은 예약 때 확인",
-              "q": "Sense Garden Massage Chiang Mai Sri Poom"
-            },
-            {
               "time": "17:00",
-              "text": "숙소 복귀 → 루프탑 인피니티 풀 노을 수영 🏊 (해 지는 시간 약 17:50)"
+              "text": "숙소 복귀 → 루프탑 노을 수영 🏊 (해 지는 시간 약 17:50)"
             },
             {
-              "time": "18:45",
-              "text": "마트 구경 빅C 마켓 판팁 또는 림핑 나와랏",
-              "q": "Big C Market Pantip Chiang Mai"
+              "time": "18:30",
+              "text": "이른 저녁 숙소 근처 (Rasik 또는 아누산 시장)"
             },
             {
               "time": "19:30",
-              "text": "저녁 미쉐린 Rasik 또는 아누산 시장 → 나이트바자 구경 (걸어서)"
+              "text": "센스가든 마사지 2시간 (허브 찜질 + 타이 또는 아로마)",
+              "rec": true,
+              "price": "가격은 예약 때 확인 · 13:00~22:00",
+              "q": "Sense Garden Massage Chiang Mai Sri Poom"
             },
             {
-              "time": "21:00",
-              "text": "(선택) 재즈바 Moment's Notice 또는 Noir CMI"
+              "time": "21:45",
+              "text": "그랩으로 숙소 → 샤워 (가는 길 빅C 마켓 판팁은 자정까지)"
             }
           ],
           "route": [
@@ -239,37 +234,26 @@
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "text": "마사지 ① (중간 세기)",
+              "text": "숙소 루프탑 노을 수영"
+            },
+            {
+              "text": "이른 저녁 Rasik / 아누산",
               "places": [
-                "sensegarden",
-                "fahlanna-old",
-                "charis"
+                "rasik",
+                "anusarn"
+              ]
+            },
+            {
+              "text": "센스가든 마사지 2시간",
+              "places": [
+                "sensegarden"
               ],
               "rec": true
             },
             {
-              "text": "숙소 루프탑 노을 수영"
-            },
-            {
-              "text": "마트 빅C 판팁 / 림핑 나와랏",
+              "text": "빅C 판팁 (자정까지)",
               "places": [
-                "bigc-pantip",
-                "rimping-nawarat"
-              ]
-            },
-            {
-              "text": "저녁 Rasik 또는 아누산 → 나이트바자",
-              "places": [
-                "rasik",
-                "anusarn",
-                "nightbazaar"
-              ]
-            },
-            {
-              "text": "(선택) 재즈바",
-              "places": [
-                "moments",
-                "noir"
+                "bigc-pantip"
               ]
             }
           ]
