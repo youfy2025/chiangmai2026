@@ -171,33 +171,33 @@
           "name": "쉬엄쉬엄 시내",
           "items": [
             {
-              "time": "13:00",
-              "text": "그랩 출발 → 목적지 Fern Forest Cafe (54/1 Singharat Rd)"
+              "time": "13:05",
+              "text": "그랩 출발 → 목적지 Cafe de Thaan Aoan (154/5 Prapokklao Rd Soi 4)"
             },
             {
-              "time": "13:15",
-              "text": "브런치 Fern Forest Cafe: 치즈 오믈렛 브렉퍼스트, 코코넛 케이크 (매일 08:30~18:30)",
-              "q": "Fern Forest Cafe Chiang Mai",
-              "alt": "Spice Garden (영업시간 확인 후) · Cafe de Thaan Aoan"
+              "time": "13:20",
+              "text": "브런치 Cafe de Thaan Aoan: 과일 팬케이크 (매일 07:00~20:00)",
+              "q": "Cafe de Thaan Aoan Chiang Mai",
+              "alt": "Fern Forest Cafe · Spice Garden"
             },
             {
               "time": "14:30",
-              "text": "왓 프라싱 (걸어서, 바깥에서만 구경)",
-              "q": "Wat Phra Singh Chiang Mai"
-            },
-            {
-              "time": "15:00",
-              "text": "캄 빌리지 (공예·라이프스타일 숍)",
-              "q": "Kalm Village Chiang Mai"
-            },
-            {
-              "time": "15:40",
-              "text": "왓 체디 루앙 (바깥에서 큰 탑 구경) + 맞은편 THANN, 코코넛 아이스크림",
+              "text": "왓 체디 루앙 (바로 근처, 바깥에서 큰 탑 구경) + 맞은편 THANN, 코코넛 아이스크림",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
+              "time": "15:20",
+              "text": "캄 빌리지 (걸어서)",
+              "q": "Kalm Village Chiang Mai"
+            },
+            {
+              "time": "16:00",
+              "text": "왓 프라싱 (걸어서, 바깥에서 구경)",
+              "q": "Wat Phra Singh Chiang Mai"
+            },
+            {
               "time": "16:30",
-              "text": "왓 체디 루앙 앞에서 그랩으로 숙소"
+              "text": "왓 프라싱 앞에서 그랩으로 숙소"
             },
             {
               "time": "17:00",
@@ -222,21 +222,9 @@
           ],
           "route": [
             {
-              "text": "브런치 Fern Forest Cafe",
+              "text": "브런치 Cafe de Thaan Aoan",
               "places": [
-                "fernforest",
-                "spicegarden",
                 "thaanaoan"
-              ]
-            },
-            {
-              "text": "왓 프라싱 (바깥)",
-              "q": "Wat Phra Singh Chiang Mai"
-            },
-            {
-              "text": "캄 빌리지",
-              "places": [
-                "kalm"
               ]
             },
             {
@@ -246,6 +234,16 @@
                 "coconut-ice"
               ],
               "q": "Wat Chedi Luang Chiang Mai"
+            },
+            {
+              "text": "캄 빌리지",
+              "places": [
+                "kalm"
+              ]
+            },
+            {
+              "text": "왓 프라싱 (바깥)",
+              "q": "Wat Phra Singh Chiang Mai"
             },
             {
               "text": "숙소 루프탑 노을 수영"
