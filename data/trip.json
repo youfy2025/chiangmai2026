@@ -171,29 +171,25 @@
           "name": "쉬엄쉬엄 시내",
           "items": [
             {
-              "time": "10:00",
-              "text": "기상, 씻고 준비"
+              "time": "12:10",
+              "text": "숙소 출발 (집에서 요거트로 가볍게) → 그랩 10~15분"
             },
             {
-              "time": "11:30",
-              "text": "걸어서 브런치: Rosemary Brasserie (도보 7~8분, 11:30부터 외부 손님 OK) · 대안 Bella Goose Cafe",
-              "q": "Rosemary Brasserie Maladee Rendezvous Chiang Mai"
+              "time": "12:30",
+              "text": "브런치 Spice Garden 또는 Fern Forest Cafe (둘 다 올드시티)",
+              "q": "Spice Garden Chiang Mai Mun Mueang"
             },
             {
-              "time": "12:45",
-              "text": "그랩으로 올드시티: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ 맞은편 THANN, 코코넛 아이스크림)",
+              "time": "14:00",
+              "text": "올드시티 구경: 왓 프라싱 → 캄 빌리지 → 왓 체디 루앙 (+ 맞은편 THANN, 코코넛 아이스크림)",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "time": "14:30",
+              "time": "15:30",
               "text": "마사지 ① 타이 또는 아로마 오일 (중간 세기) · 센스가든 / Fah Lanna 올드시티",
               "rec": true,
               "price": "가격은 예약 때 확인",
               "q": "Sense Garden Massage Chiang Mai Sri Poom"
-            },
-            {
-              "time": "16:00",
-              "text": "카페 (노스게이트 스피릿 또는 아카 아마)"
             },
             {
               "time": "17:00",
@@ -210,15 +206,15 @@
             },
             {
               "time": "21:00",
-              "text": "(선택) 재즈바 Moment's Notice 또는 Noir CMI (저녁에 마사지했다면 Charis는 이 시간 대안)"
+              "text": "(선택) 재즈바 Moment's Notice 또는 Noir CMI"
             }
           ],
           "route": [
             {
-              "text": "걸어서 브런치 Rosemary / Bella Goose",
+              "text": "브런치 Spice Garden / Fern Forest",
               "places": [
-                "rosemary",
-                "bellagoose"
+                "spicegarden",
+                "fernforest"
               ]
             },
             {
@@ -250,12 +246,6 @@
                 "charis"
               ],
               "rec": true
-            },
-            {
-              "text": "카페 노스게이트 스피릿",
-              "places": [
-                "northgate-spirit"
-              ]
             },
             {
               "text": "숙소 루프탑 노을 수영"
@@ -2808,6 +2798,40 @@
         "2026-12-10"
       ],
       "q": "Little Brown Cafe Chang Khlan Chiang Mai"
+    },
+    {
+      "id": "spicegarden",
+      "cat": "cafe",
+      "name": "Spice Garden (스파이스 가든)",
+      "area": "올드시티 (Mun Mueang Rd)",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "타임아웃 치앙마이 브런치 1위. 정원에서 셰프 티우의 계절 세트 브런치 (태국·퓨전·서양), 라이브 음악, 스파이스 티 무한리필. 아시안 메뉴 추천",
+      "hours": "",
+      "dayText": "목 브런치",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Spice Garden Chiang Mai Mun Mueang",
+      "menu": "계절 세트 브런치, 아시안 메뉴"
+    },
+    {
+      "id": "fernforest",
+      "cat": "cafe",
+      "name": "Fern Forest Cafe (펀 포레스트)",
+      "area": "올드시티 (왓 프라싱 근처)",
+      "areas": [
+        "올드시티"
+      ],
+      "desc": "숲속 같은 정원 카페, 오래된 브런치 명소",
+      "hours": "매일 08:30~18:30",
+      "dayText": "목 브런치",
+      "days": [
+        "2026-12-10"
+      ],
+      "q": "Fern Forest Cafe Chiang Mai",
+      "menu": "치즈 오믈렛 브렉퍼스트, 시그니처 코코넛 케이크"
     }
   ],
   "shopping": {
