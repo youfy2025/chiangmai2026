@@ -178,32 +178,27 @@
             },
             {
               "time": "14:20",
-              "text": "🚶 같은 소이 4 안: 캄 빌리지 (무료)",
-              "q": "Kalm Village Chiang Mai",
-              "alt": "란나 목조 가옥 여러 채가 안뜰로 이어진 공예·문화 공간. 공예품·라이프스타일 숍, 갤러리, 작은 박물관, 도서관, 카페. 대바구니 무늬 검은 벽돌 담장이 사진 포인트"
-            },
-            {
-              "time": "15:00",
-              "text": "🚶 쁘라뽁끌라우 로드로 나와 왓 체디 루앙 (바깥에서 큰 탑 한 바퀴) + 경내 코코넛 아이스크림",
+              "text": "👀 조금 보기: 왓 체디 루앙 (바깥에서 큰 탑 한 바퀴, 20~30분)",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "time": "15:40",
-              "text": "🚶 랏차담넌 로드 따라 서쪽으로 걸어가며 거리 구경 (약 10~15분)"
+              "time": "14:50",
+              "text": "🚶 랏차담넌 로드 따라 서쪽으로 (약 10~15분)"
             },
             {
-              "time": "15:55",
-              "text": "☕ 아카 아마 프라싱점: 커피 + 디저트로 쉬기",
+              "time": "15:05",
+              "text": "☕ 커피: 아카 아마 프라싱점 + 바로 옆 왓 프라싱 잠깐",
               "q": "Akha Ama Coffee Phra Singh"
             },
             {
-              "time": "16:35",
-              "text": "🛕 바로 옆 왓 프라싱 (바깥에서 하얀 법당·금색 탑, 15분)",
-              "q": "Wat Phra Singh Chiang Mai"
+              "time": "15:50",
+              "text": "🛍️ 다시 걷기·쇼핑: 랏차담넌 로드 가게들 구경하며 동쪽으로 → 캄 빌리지 (공예·라이프스타일 숍)",
+              "q": "Kalm Village Chiang Mai",
+              "alt": "캄 빌리지는 란나 목조 가옥 안뜰에 숍·갤러리·카페가 모인 무료 공간"
             },
             {
-              "time": "16:50",
-              "text": "🚕 왓 프라싱 앞에서 그랩 → 센스가든 (33/2 Sri Poom Rd, 5~10분)",
+              "time": "16:45",
+              "text": "🚕 캄 빌리지 앞에서 그랩 → 센스가든 (33/2 Sri Poom Rd)",
               "q": "Sense Garden Massage Chiang Mai Sri Poom"
             },
             {
@@ -240,12 +235,6 @@
               ]
             },
             {
-              "text": "캄 빌리지",
-              "places": [
-                "kalm"
-              ]
-            },
-            {
               "text": "왓 체디 루앙 + 코코넛 아이스크림",
               "places": [
                 "coconut-ice"
@@ -253,14 +242,17 @@
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
-              "text": "아카 아마 커피",
+              "text": "아카 아마 커피 + 왓 프라싱",
               "places": [
                 "akhaama"
-              ]
+              ],
+              "q": "Wat Phra Singh Chiang Mai"
             },
             {
-              "text": "왓 프라싱 (바깥)",
-              "q": "Wat Phra Singh Chiang Mai"
+              "text": "랏차담넌 로드 쇼핑 → 캄 빌리지",
+              "places": [
+                "kalm"
+              ]
             },
             {
               "text": "센스가든 17:00",
