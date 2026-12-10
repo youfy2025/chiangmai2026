@@ -183,22 +183,17 @@
             },
             {
               "time": "15:25",
-              "text": "☕ 캄 빌리지 안 카페에서 커피 + 쉬기",
-              "alt": "아카 아마는 서쪽 끝이라 오늘은 패스, 금요일 오전이나 다음에"
+              "text": "☕ 캄 빌리지 안 카페에서 커피 + 쉬기"
             },
             {
               "time": "16:05",
-              "text": "🚶 왓 체디 루앙 (바깥에서 탑 한 바퀴) + 코코넛 아이스크림",
-              "q": "Wat Chedi Luang Chiang Mai"
-            },
-            {
-              "time": "16:25",
-              "text": "🚶 랏차담넌 로드 따라 서쪽으로 가게 구경하며 걷기 → 왓 프라싱 바깥",
-              "q": "Wat Phra Singh Chiang Mai"
+              "text": "🚶 걸어서 왓 체디 루앙 (근처) 탑 한 바퀴 + 코코넛 아이스크림, 시간 남으면 랏차담넌 로드 가게 조금",
+              "q": "Wat Chedi Luang Chiang Mai",
+              "alt": "왓 프라싱·아카 아마는 오늘 패스"
             },
             {
               "time": "16:45",
-              "text": "🚕 왓 프라싱 앞에서 그랩 → 센스가든 (5~10분)",
+              "text": "🚕 왓 체디 루앙 앞에서 그랩 → 센스가든 (33/2 Sri Poom Rd)",
               "q": "Sense Garden Massage Chiang Mai Sri Poom"
             },
             {
@@ -246,10 +241,6 @@
                 "coconut-ice"
               ],
               "q": "Wat Chedi Luang Chiang Mai"
-            },
-            {
-              "text": "랏차담넌 로드 걷기 → 왓 프라싱",
-              "q": "Wat Phra Singh Chiang Mai"
             },
             {
               "text": "센스가든 17:00",
