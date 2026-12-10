@@ -184,7 +184,7 @@
             },
             {
               "time": "15:00",
-              "text": "🚶 쁘라뽁끌라우 로드로 나와 왓 체디 루앙 (바깥에서 큰 탑 한 바퀴) → 경내 코코넛 아이스크림 → 길 건너 맞은편 THANN",
+              "text": "🚶 쁘라뽁끌라우 로드로 나와 왓 체디 루앙 (바깥에서 큰 탑 한 바퀴) → 경내 코코넛 아이스크림",
               "q": "Wat Chedi Luang Chiang Mai"
             },
             {
@@ -242,10 +242,9 @@
               ]
             },
             {
-              "text": "왓 체디 루앙 + 코코넛 아이스크림 + THANN",
+              "text": "왓 체디 루앙 + 코코넛 아이스크림",
               "places": [
-                "coconut-ice",
-                "thann"
+                "coconut-ice"
               ],
               "q": "Wat Chedi Luang Chiang Mai"
             },
@@ -1558,22 +1557,6 @@
         "2026-12-14"
       ],
       "q": "King Power Chiang Mai International Airport"
-    },
-    {
-      "id": "thann",
-      "cat": "scent",
-      "name": "THANN 플래그십",
-      "area": "왓 체디 루앙 맞은편 (프라포클라오 로드)",
-      "areas": [
-        "올드시티"
-      ],
-      "desc": "태국 대표 뷰티 브랜드",
-      "hours": "매일 10:00~22:00",
-      "dayText": "목 B안",
-      "days": [
-        "2026-12-10"
-      ],
-      "q": "THANN Wat Chedi Luang Chiang Mai"
     },
     {
       "id": "botanique",
@@ -2937,13 +2920,13 @@
         "name": "양가 부모님",
         "qty": "어머님 2개 · 아버님 2개",
         "budget": "어머님 1,000~3,000바트 · 아버님 300~1,500바트",
-        "where": "원님만(월), THANN(목), 공항",
+        "where": "원님만(월), 공항",
         "items": [
           {
             "id": "p6",
-            "text": "어머님: 판퓨리·THANN 바디 세트",
+            "text": "어머님: 판퓨리 바디 세트",
             "ic": "🧴",
-            "img": "Panpuri gift set THANN gift set"
+            "img": "Panpuri gift set"
           },
           {
             "id": "p9",
