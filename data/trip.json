@@ -193,13 +193,13 @@
             },
             {
               "time": "16:00",
-              "text": "왓 프라싱 (걸어서, 바깥에서 구경) → 근처 카페에서 잠깐 쉬기",
-              "q": "Wat Phra Singh Chiang Mai",
-              "alt": "아카 아마 프라싱점 (바로 옆)"
+              "text": "왓 프라싱 (바깥) → 카페 + 디저트 Fern Forest Cafe: 커피 + 시그니처 코코넛 케이크 (18:30까지)",
+              "q": "Fern Forest Cafe Chiang Mai",
+              "alt": "아카 아마 프라싱점 (커피 맛집, 왓 프라싱 옆)"
             },
             {
               "time": "16:50",
-              "text": "그랩 5분 → 센스가든 (33/2 Sri Poom Rd)"
+              "text": "센스가든으로 이동 (가까움, 그랩 5분)"
             },
             {
               "time": "17:00",
@@ -244,8 +244,9 @@
               ]
             },
             {
-              "text": "왓 프라싱 (바깥), 아카 아마",
+              "text": "왓 프라싱 (바깥) → Fern Forest 커피·코코넛 케이크",
               "places": [
+                "fernforest",
                 "akhaama"
               ],
               "q": "Wat Phra Singh Chiang Mai"
