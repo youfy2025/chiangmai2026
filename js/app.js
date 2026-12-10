@@ -390,6 +390,7 @@
     true
   );
   function recHtml(o) {
+    if (o.booked) return ' <span class="badge">예약 완료</span>';
     return o.rec ? ` <span class="badge warm">추천·미예약</span>${o.price ? ` <span class="price">${esc(o.price)}</span>` : ""}` : "";
   }
 
