@@ -177,12 +177,14 @@
             {
               "time": "12:50",
               "text": "점심 SP 치킨: 마늘 통닭 + 쏨땀 + 찹쌀밥",
-              "q": "SP Chicken Chiang Mai"
+              "q": "SP Chicken Chiang Mai",
+              "alt": "흐언펜 (북부 가정식, 갱항레) · Euang Kam Sai (미쉐린 빕구르망, 11~21시) · 카오소이 매싸이 (미쉐린, 16시까지)"
             },
             {
               "time": "13:40",
               "text": "카페 아카 아마 프라싱점 (바로 옆, 걸어서)",
-              "q": "Akha Ama Coffee Phra Singh"
+              "q": "Akha Ama Coffee Phra Singh",
+              "alt": "Fern Forest Cafe (숲속 정원, 코코넛 케이크) · Cafe de Thaan Aoan (왓 체디 루앙 근처) · 노스게이트 스피릿"
             },
             {
               "time": "14:20",
@@ -205,11 +207,12 @@
             },
             {
               "time": "17:00",
-              "text": "16:30쯤 그랩으로 숙소 복귀 → 루프탑 노을 수영 🏊 (해 지는 시간 약 17:50)"
+              "text": "루프탑 노을 수영 🏊 (해 지는 시간 약 17:50)"
             },
             {
               "time": "18:30",
-              "text": "이른 저녁 아누산 시장 (나이트바자 안) + 잠옷용 코끼리 바지·티셔츠 구경"
+              "text": "이른 저녁 아누산 시장 (나이트바자 안) + 귀여운 티셔츠 구경",
+              "alt": "Rasik (미쉐린, 화 휴무) · 그 외 나이트바자 길거리 음식"
             },
             {
               "time": "19:30",
@@ -227,13 +230,17 @@
             {
               "text": "점심 SP 치킨",
               "places": [
-                "spchicken"
+                "spchicken",
+                "huenphen",
+                "euangkamsai"
               ]
             },
             {
               "text": "카페 아카 아마 프라싱점",
               "places": [
-                "akhaama"
+                "akhaama",
+                "fernforest",
+                "thaanaoan"
               ]
             },
             {

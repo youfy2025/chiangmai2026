@@ -97,7 +97,7 @@
         const timed = /^\d{1,2}:\d{2}$/.test(it.time || "");
         return `<li class="${i === nextIdx ? "next" : ""}">
           <div class="t ${timed ? "" : "soft"}">${esc(it.time || "·")}</div>
-          <div class="what">${esc(it.text)}${recHtml(it)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}
+          <div class="what">${esc(it.text)}${recHtml(it)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}${it.alt ? `<div class="alt">후보: ${esc(it.alt)}</div>` : ""}
             ${it.q ? `<div class="links">${mapLink(it.q)}</div>` : ""}
           </div>
         </li>`;
