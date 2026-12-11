@@ -2958,6 +2958,24 @@
             "text": "포키 크러시드 프루츠 (패션프루트 요거트+망고)",
             "ic": "🍫",
             "img": "Pocky Crushed Fruits passion fruit yoghurt mango Thailand"
+          },
+          {
+            "id": "c9",
+            "text": "레이즈 칠리&솔트 (버터베어 한정판)",
+            "ic": "🥔",
+            "img": "Lay's chili salt Butterbear limited edition Thailand"
+          },
+          {
+            "id": "c10",
+            "text": "브이푸드 코코넛 크림 비스킷",
+            "ic": "🍪",
+            "img": "VFOODS coconut cream biscuit"
+          },
+          {
+            "id": "c11",
+            "text": "카라무쵸 스트롱 (매운 감자칩)",
+            "ic": "🌶️",
+            "img": "Koikeya Karamucho Strong Thailand"
           }
         ],
         "note": "개별 포장 위주. 고기 들어간 것(고기맛 라면, 돼지고기 포 등)은 반입 불가"
@@ -3002,6 +3020,18 @@
             "text": "타이거플라스트 마이멜로디·쿠로미 방수 밴드",
             "ic": "🩹",
             "img": "Tigerplast My Melody Kuromi waterproof film plaster"
+          },
+          {
+            "id": "f9",
+            "text": "캐시돌 립밤 (세븐일레븐·이브앤보이, 199바트)",
+            "ic": "💋",
+            "img": "Cathy Doll lip balm grape tea frappe"
+          },
+          {
+            "id": "f10",
+            "text": "굿굿즈 동전지갑·안경집 (징자이 마켓)",
+            "ic": "👛",
+            "img": "Good Goods Jing Jai coin purse"
           }
         ],
         "note": "2~3개씩 묶어서 선물"
@@ -3075,9 +3105,9 @@
           },
           {
             "id": "u5",
-            "text": "콜게이트 하트 치약",
+            "text": "콜게이트 맥스프레시 레인보우 하트 치약 (후기: 69바트, 2개 99바트)",
             "ic": "🪥",
-            "img": "태국 콜게이트 하트 치약"
+            "img": "Colgate MaxFresh Rainbow Fresh Breath Hearts"
           },
           {
             "id": "u9",
@@ -3087,13 +3117,13 @@
           },
           {
             "id": "u10",
-            "text": "코끼리 바지 (와로롯 시장이 저렴, 밑단 고무줄·주머니 확인)",
+            "text": "코끼리 바지 (와로롯 시장이 저렴, 밑단 고무줄·주머니·비침 확인)",
             "ic": "🐘",
             "img": "Thai elephant pants"
           },
           {
             "id": "u11",
-            "text": "콜게이트 해리포터 치약",
+            "text": "콜게이트 해리포터 치약 (센트럴 페스티벌 지하 Tops에서 봤다는 후기, 105바트 이상)",
             "ic": "🪥",
             "img": "Colgate Harry Potter sorting hat toothpaste"
           },
