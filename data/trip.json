@@ -770,6 +770,7 @@
     "님만해민",
     "올드시티",
     "강변",
+    "나이트바자",
     "탄타라 주변",
     "반캉왓·치앙마이대",
     "시내",
@@ -1717,7 +1718,8 @@
       "name": "Charis Spa (2026 신상 럭셔리 스파)",
       "area": "창클란 (나이트바자)",
       "areas": [
-        "강변"
+        "강변",
+        "나이트바자"
       ],
       "desc": "2026년 4월 오픈. 열대 정원, 모던 란나 인테리어, 트리트먼트룸 6개, 커플 VVIP룸. 에어비앤비와 가까움",
       "hours": "매일 10:00~22:00",
@@ -2185,7 +2187,8 @@
       "name": "아누산 시장 (나이트바자 근처)",
       "area": "나이트바자",
       "areas": [
-        "강변"
+        "강변",
+        "나이트바자"
       ],
       "desc": "해산물 식당 모음, 탄타라에서 가까움",
       "hours": "",
@@ -2222,7 +2225,8 @@
       "name": "Rasik Local Kitchen",
       "area": "창클란",
       "areas": [
-        "강변"
+        "강변",
+        "나이트바자"
       ],
       "desc": "태국 컨템퍼러리, 에어비앤비와 가까움. 예약 필수(회차당 14~16석)",
       "hours": "17:00~22:00, 화 휴무",
@@ -2729,7 +2733,8 @@
       "name": "빅C 마켓 판팁",
       "area": "창클란 (나이트바자)",
       "areas": [
-        "강변"
+        "강변",
+        "나이트바자"
       ],
       "desc": "나이트바자 근처 마트, 자정까지. 물·간식·회사 선물 사기 좋음. 에어비앤비와 가까움",
       "hours": "매일 ~24:00",
@@ -2745,7 +2750,8 @@
       "name": "림핑 슈퍼마켓 나와랏점",
       "area": "나이트바자 근처",
       "areas": [
-        "강변"
+        "강변",
+        "나이트바자"
       ],
       "desc": "치앙마이 대표 고급 슈퍼. 수입품·과일·선물용 과자",
       "hours": "",
@@ -2779,7 +2785,8 @@
       "name": "치앙마이 나이트바자",
       "area": "창클란",
       "areas": [
-        "강변"
+        "강변",
+        "나이트바자"
       ],
       "desc": "매일 저녁 열리는 야시장 거리 (구경 위주). 아누산 시장과 붙어 있음. 에어비앤비에서 걸어서",
       "hours": "매일 17:00~23:00",
@@ -2906,6 +2913,106 @@
       ],
       "q": "Fern Forest Cafe Chiang Mai",
       "menu": "치즈 오믈렛 브렉퍼스트, 시그니처 코코넛 케이크"
+    },
+    {
+      "id": "kitipanit",
+      "cat": "food",
+      "name": "Kiti Panit (키티파닛)",
+      "area": "타패 로드 (나이트바자 도보 10분)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "1880년대 티크 저택의 북부 태국 요리. 산초 소고기 볶음, 항레 무, 팍깟쩌무",
+      "hours": "11:30~15:00, 17:00~22:00, 화 휴무",
+      "q": "Kiti Panit Chiang Mai",
+      "michelin": "미쉐린",
+      "tip": "카드 가능",
+      "menu": null
+    },
+    {
+      "id": "gardenlemongrass",
+      "cat": "food",
+      "name": "The Garden by Lemongrass",
+      "area": "로이크로 길 (나이트바자)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "정원 자리가 있는 태국 식당, 늦게까지 영업. 트립어드바이저 4.9",
+      "hours": "매일 17:00~01:00",
+      "q": "The Garden by Lemongrass Loi Kroh Chiang Mai",
+      "tip": "",
+      "menu": null
+    },
+    {
+      "id": "loikrohthai",
+      "cat": "food",
+      "name": "Loi Kroh Thai Foods",
+      "area": "로이크로 소이 1 (나이트바자)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "주문 즉시 만드는 길가 태국 식당, 현지인·장기 여행자 단골",
+      "hours": "매일 19:00~03:00",
+      "q": "Loi Kroh Thai Foods Chiang Mai",
+      "tip": "",
+      "menu": null
+    },
+    {
+      "id": "maadae",
+      "cat": "food",
+      "name": "Maadae Slow Fish Kitchen (마대)",
+      "area": "타패 로드 (나이트바자 도보 10분)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "남부식 해산물, 춤폰 어부에게 직접 받는 해산물",
+      "hours": "매일 11:00~14:00, 17:00~22:00",
+      "q": "Maadae Slow Fish Kitchen Chiang Mai",
+      "michelin": "빕구르망",
+      "tip": "",
+      "menu": null
+    },
+    {
+      "id": "paakdang",
+      "cat": "food",
+      "name": "Paak Dang Riverside (빡댕)",
+      "area": "강변 (나이트바자에서 그랩 10분)",
+      "areas": [
+        "강변"
+      ],
+      "desc": "강변 해산물 식당. 큰 민물새우, 파인애플 해산물 볶음밥",
+      "hours": "매일 17:00~22:30",
+      "q": "Paak Dang Riverside Restaurant Chiang Mai",
+      "tip": "예약 +66-94-9949353",
+      "menu": null
+    },
+    {
+      "id": "selfcafe",
+      "cat": "cafe",
+      "name": "SELF (셀프)",
+      "area": "짜른프라텟 로드 (나이트바자)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "미니멀 스페셜티 카페, 발효 과일 커피 음료",
+      "hours": "매일 10:00~17:00",
+      "q": "SELF Charoen Prathet Rd Chiang Mai",
+      "tip": "",
+      "menu": null
+    },
+    {
+      "id": "makkha-nb",
+      "cat": "massage",
+      "name": "Makkha 나이트바자점 (딥티슈)",
+      "area": "로이크로 길 105 (나이트바자)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "모던 젠 스타일 스파. 실력 좋은 체인, 60분 850바트부터",
+      "hours": "10:00~23:00 (마지막 예약 22:00)",
+      "q": "Makkha Health & Spa Night Bazaar",
+      "tip": "",
+      "menu": null
     }
   ],
   "shopping": {
