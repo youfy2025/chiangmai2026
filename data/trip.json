@@ -300,19 +300,19 @@
           "items": [
             {
               "time": "12:00",
-              "text": "체크아웃 → 🚕 탄타라에 짐 맡기기",
+              "text": "체크아웃 → 🚕 탄타라 얼리 체크인",
               "q": "Thantara Resort Chiang Mai"
             },
             {
-              "time": "12:45",
+              "time": "13:15",
               "text": "🚕 점심 미나 (Meena)",
               "q": "Meena Rice Based Cuisine San Kamphaeng",
               "alt": "Huen Jai Yong (09~17시)",
               "info": "논 옆 정원 식당, 오색 밥 (미쉐린 빕구르망, 10~20시)"
             },
             {
-              "time": "14:00",
-              "text": "🚕 탄타라 체크인, 쉬기"
+              "time": "14:15",
+              "text": "🚕 탄타라 복귀, 쉬기"
             },
             {
               "time": "14:45",
