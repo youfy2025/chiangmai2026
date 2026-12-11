@@ -339,7 +339,7 @@
               "time": "21:00~21:20",
               "text": "나이트바자 도착 → 🚶 저녁 더 가든 바이 레몬그라스",
               "q": "The Garden by Lemongrass Loi Kroh Chiang Mai",
-              "alt": "로컬: 산빠코이 카놈찐 (미쉐린, 그랩 5~10분) · 한밤 프라이드치킨 (~01시) · 키티파닛 (~22시)",
+              "alt": "레몬그라스 타이 (~24시) · 앨리스 (~23:30) · 한밤 프라이드치킨 (~01시)",
               "info": "로이크로 길 정원 태국 식당 (17~01시)"
             },
             {
@@ -3101,6 +3101,23 @@
       "hours": "24시간",
       "q": "Jok Sompet Chiang Mai",
       "tip": "웡나이 아침식사 4위"
+    },
+    {
+      "id": "lemongrass-cuisine",
+      "cat": "food",
+      "name": "Lemongrass Thai Cuisine (레몬그라스)",
+      "area": "로이크로 길 (나이트바자)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "나이트바자 바로 옆 오래된 태국 식당. 구글 리뷰 1,800+, 트립어드바이저 3,000+. 예약 없이 가는 곳, 저렴",
+      "menu": "똠얌, 파인애플 볶음밥",
+      "hours": "매일 09:00~24:00",
+      "walk": "맥도날드에서 도보 약 3분",
+      "q": "Lemongrass Thai Cuisine Loi Kroh Chiang Mai",
+      "lat": 18.783951,
+      "lng": 99.001129,
+      "tip": "맵기 조절 요청 가능"
     }
   ],
   "shopping": {
