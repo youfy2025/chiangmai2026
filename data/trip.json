@@ -626,7 +626,7 @@
             {
               "time": "저녁",
               "text": "님만해민 저녁",
-              "alt": "Hotel Yayee 루프탑 한 잔"
+              "alt": "웜업 카페 주변 로컬 거리 (19시~) · Hotel Yayee 루프탑 한 잔"
             },
             {
               "time": "19:00",
@@ -2996,6 +2996,12 @@
             "text": "미스틴·스리찬드 (여자 지인)",
             "ic": "💄",
             "img": "Mistine Srichand powder"
+          },
+          {
+            "id": "f8",
+            "text": "타이거플라스트 마이멜로디·쿠로미 방수 밴드",
+            "ic": "🩹",
+            "img": "Tigerplast My Melody Kuromi waterproof film plaster"
           }
         ],
         "note": "2~3개씩 묶어서 선물"
@@ -3078,6 +3084,30 @@
             "text": "태국 알루미늄 무늬 컵 (와로롯 근처 그릇 가게)",
             "ic": "🥤",
             "img": "Thai embossed aluminium cup with handle"
+          },
+          {
+            "id": "u10",
+            "text": "코끼리 바지 (와로롯 시장이 저렴, 밑단 고무줄·주머니 확인)",
+            "ic": "🐘",
+            "img": "Thai elephant pants"
+          },
+          {
+            "id": "u11",
+            "text": "콜게이트 해리포터 치약",
+            "ic": "🪥",
+            "img": "Colgate Harry Potter sorting hat toothpaste"
+          },
+          {
+            "id": "u12",
+            "text": "리스테린 프레시버스트 포켓 미스트",
+            "ic": "🌬️",
+            "img": "Listerine Freshburst Pocketmist Thailand"
+          },
+          {
+            "id": "u13",
+            "text": "부츠 솔탄 선스틱 SPF30 (부츠 매장)",
+            "ic": "☀️",
+            "img": "Boots Soltan Protect Moisturise suncare stick SPF30"
           }
         ],
         "note": ""
