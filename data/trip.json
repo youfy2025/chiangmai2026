@@ -337,18 +337,18 @@
             },
             {
               "time": "21:00~21:20",
-              "text": "나이트바자 도착 → 저녁 아누산 시장",
-              "alt": "빠롯 망고 스티키 라이스"
+              "text": "나이트바자 도착 → 🚕 저녁 더 리버사이드",
+              "q": "The Riverside Bar & Restaurant Chiang Mai",
+              "alt": "Munch Room (모벤픽 2층, ~24시) · Maadae (~22시)",
+              "info": "핑강변 태국 음식점, 라이브 밴드 (주방 ~01시)"
             },
             {
-              "time": "22:00",
-              "text": "🛒 빅C 판팁: 기념품 장보기 → 🚕 탄타라",
-              "q": "Big C Market Pantip Chiang Mai",
-              "info": "24시까지"
+              "time": "22:45",
+              "text": "🚕 탄타라 체크인"
             },
             {
-              "time": "23:00",
-              "text": "탄타라 체크인 (선택) 🏊 풀빌라 밤 수영"
+              "time": "23:30",
+              "text": "(선택) 🏊 풀빌라 밤 수영"
             }
           ],
           "route": [
