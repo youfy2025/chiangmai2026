@@ -1174,10 +1174,9 @@
       "name": "Bodhi Terrace (아난타라 내)",
       "area": "강변",
       "areas": [
-        "강변",
-        "나이트바자"
+        "강변"
       ],
-      "desc": "강변 뷰 고급 태국 음식, 로맨틱",
+      "desc": "아난타라 호텔 안 강변 레스토랑 (호텔 식당, 가격대 높음)",
       "hours": "",
       "dayText": "",
       "days": [],
@@ -2937,8 +2936,8 @@
       "hours": "11:30~15:00, 17:00~22:00, 화 휴무",
       "q": "Kiti Panit Chiang Mai",
       "michelin": "미쉐린",
-      "tip": "카드 가능",
-      "menu": null,
+      "tip": "예약 추천 +66 80 191 7996 · 카드 가능",
+      "menu": "항레(북부 커리), 산초 소고기 볶음, 팍깟쩌무(돼지갈비 수프), 카오마오 디저트",
       "walk": "맥도날드에서 도보 약 10분",
       "lat": 18.787968,
       "lng": 99.000467
@@ -2955,7 +2954,7 @@
       "hours": "매일 17:00~01:00",
       "q": "The Garden by Lemongrass Loi Kroh Chiang Mai",
       "tip": "",
-      "menu": null,
+      "menu": "소기름 볶음밥+피카냐 스테이크, 농어찜",
       "walk": "맥도날드에서 도보 약 3분",
       "lat": 18.783991,
       "lng": 99.000887
@@ -2990,7 +2989,7 @@
       "q": "Maadae Slow Fish Kitchen Chiang Mai",
       "michelin": "빕구르망",
       "tip": "",
-      "menu": null,
+      "menu": "숯불 생선구이, 게살 오믈렛, 수제 콜라, 망고 셔벗",
       "walk": "맥도날드에서 도보 약 10분",
       "lat": 18.78804,
       "lng": 99.000896
@@ -3054,7 +3053,7 @@
       "walk": "맥도날드에서 도보 약 5분",
       "q": "Alice's Restaurant Loi Kroh Chiang Mai",
       "tip": "",
-      "menu": null,
+      "menu": "새우 파낭 커리, 망고 찹쌀밥",
       "lat": 18.784134,
       "lng": 98.99732
     },
