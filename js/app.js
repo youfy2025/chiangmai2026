@@ -344,9 +344,10 @@
       if (qs.length > 1) {
         const dest = qs[qs.length - 1];
         const wps = qs.slice(0, -1);
-        const url = "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=" +
+        const origin = AREA_ORIGIN[f.area] ? "&origin=" + encodeURIComponent(AREA_ORIGIN[f.area]) : "";
+        const url = "https://www.google.com/maps/dir/?api=1&travelmode=walking" + origin + "&destination=" +
           encodeURIComponent(dest) + "&waypoints=" + encodeURIComponent(wps.join("|"));
-        html += `<a class="mapall" href="${url}" target="_blank" rel="noopener">🗺 ‘${esc(f.area)}’ ${qs.length}곳 지도에서 한눈에 보기</a>`;
+        html += `<a class="mapall" href="${url}" target="_blank" rel="noopener">🗺 ‘${esc(f.area)}’ ${qs.length}곳 지도에 찍어 보기</a>`;
       }
     }
     html += `<p class="empty" id="fempty" ${shown ? "hidden" : ""}>조건에 맞는 곳이 없어요.</p>`;
@@ -405,6 +406,14 @@
     return o.rec ? ` <span class="badge warm">추천·미예약</span>${o.price ? ` <span class="price">${esc(o.price)}</span>` : ""}` : "";
   }
 
+  // 지역 지도 보기 출발점 (내 위치 대신)
+  const AREA_ORIGIN = {
+    "나이트바자": "McDonald's Night Bazaar Chiang Mai Changklan Road",
+    "님만해민": "One Nimman Chiang Mai",
+    "올드시티": "Tha Phae Gate Chiang Mai",
+    "강변": "McDonald's Night Bazaar Chiang Mai Changklan Road",
+    "탄타라 주변": "Thantara Resort Chiang Mai"
+  };
   // 지역 중심 좌표(대략). 가게별 좌표가 없어서 "가장 가까운 지역"으로 걸러줌
   const AREA_CENTER = {
     "님만해민": [18.7996, 98.9676],
