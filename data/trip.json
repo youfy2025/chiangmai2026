@@ -2952,6 +2952,12 @@
             "text": "똠얌 라면·커리 페이스트 (해산물·채식 맛만)",
             "ic": "🍜",
             "img": "MAMA tom yum shrimp instant noodles"
+          },
+          {
+            "id": "c8",
+            "text": "포키 크러시드 프루츠 (패션프루트 요거트+망고)",
+            "ic": "🍫",
+            "img": "Pocky Crushed Fruits passion fruit yoghurt mango Thailand"
           }
         ],
         "note": "개별 포장 위주. 고기 들어간 것(고기맛 라면, 돼지고기 포 등)은 반입 불가"
@@ -3066,6 +3072,12 @@
             "text": "콜게이트 하트 치약",
             "ic": "🪥",
             "img": "태국 콜게이트 하트 치약"
+          },
+          {
+            "id": "u9",
+            "text": "태국 알루미늄 무늬 컵 (와로롯 근처 그릇 가게)",
+            "ic": "🥤",
+            "img": "Thai embossed aluminium cup with handle"
           }
         ],
         "note": ""
