@@ -1,6 +1,6 @@
 // 오프라인용 서비스 워커: 앱 파일과 여행 데이터를 캐시해 두고,
 // 온라인이면 항상 최신 파일을 먼저 받고(network-first), 안 되면 캐시를 쓴다.
-const CACHE = "cm2026-v67";
+const CACHE = "cm2026-v68";
 const ASSETS = [
   "./",
   "index.html",
