@@ -361,3 +361,13 @@ button.photo.add { border: 0; font: inherit; font-size: 12px; cursor: pointer; b
 
 .phours{font-size:12px;color:var(--muted,#888);margin-top:3px}
 a.mapall{display:block;text-align:center;padding:12px;margin:0 0 12px;border-radius:12px;background:#e8f0fe;color:#1a56c4;font-weight:600;text-decoration:none}
+
+button.mapall.inapp{width:100%;border:0;font-size:15px;cursor:pointer;background:#2f7d4f;color:#fff}
+.mapsheet{position:fixed;inset:0;z-index:9999;background:#fff;display:flex;flex-direction:column}
+.maphead{display:flex;gap:8px;align-items:center;padding:calc(env(safe-area-inset-top) + 8px) 12px 8px}
+.maphead b{flex:1;font-size:16px}
+.maphead button{border:0;border-radius:10px;padding:8px 12px;background:#eef2ee;font-size:14px}
+#pmap{flex:1}
+.leaflet-div-icon.pin,.pin{background:none;border:0}
+.pin span{display:inline-block;transform:translate(-50%,-100%);white-space:nowrap;max-width:120px;overflow:hidden;text-overflow:ellipsis;background:#fff;border:2px solid #2f7d4f;border-radius:14px;padding:2px 6px;font-size:11px;font-weight:600;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.pin.anchor span{background:#ffd54a;border-color:#b8860b}

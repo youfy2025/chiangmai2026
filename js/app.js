@@ -350,6 +350,9 @@
         html += `<a class="mapall" href="${url}" target="_blank" rel="noopener">🗺 ‘${esc(f.area)}’ ${qs.length}곳 지도에 찍어 보기</a>`;
       }
     }
+    ui.geoList = list.filter((p) => p.lat && (!q || placeMatch(placeText(p), q)));
+    const geo = list.filter((p) => p.lat && (!q || placeMatch(placeText(p), q)));
+    if (geo.length) html += `<button class="mapall inapp" id="fmap">📍 지도로 한눈에 보기 (${geo.length}곳)</button>`;
     html += `<p class="empty" id="fempty" ${shown ? "hidden" : ""}>조건에 맞는 곳이 없어요.</p>`;
     html += list
       .map((p) => {
@@ -404,6 +407,59 @@
   function recHtml(o) {
     if (o.booked) return ' <span class="badge">예약 완료</span>';
     return o.rec ? ` <span class="badge warm">추천·미예약</span>${o.price ? ` <span class="price">${esc(o.price)}</span>` : ""}` : "";
+  }
+
+
+  // ---- 앱 안 지도 (Leaflet + OpenStreetMap) ----
+  function loadLeaflet() {
+    if (window.L) return Promise.resolve();
+    return new Promise((res, rej) => {
+      const css = document.createElement("link");
+      css.rel = "stylesheet";
+      css.href = "vendor/leaflet/leaflet.css";
+      document.head.appendChild(css);
+      const s = document.createElement("script");
+      s.src = "vendor/leaflet/leaflet.js";
+      s.onload = res; s.onerror = rej;
+      document.head.appendChild(s);
+    });
+  }
+  const CAT_ICON = { food: "🍽", cafe: "☕", newcafe: "☕", dessert: "🍰", juice: "🥤", shop: "🛍", clothes: "👕", scent: "🌿", massage: "💆", jazz: "🎷" };
+  async function openPlaceMap(places) {
+    const wrap = document.createElement("div");
+    wrap.className = "mapsheet";
+    wrap.innerHTML = `<div class="maphead"><b>지도 (${places.length}곳)</b><button id="mapme">📍 내 위치</button><button id="mapclose">닫기</button></div><div id="pmap"></div>`;
+    document.body.appendChild(wrap);
+    wrap.querySelector("#mapclose").onclick = () => wrap.remove();
+    try { await loadLeaflet(); } catch (e) { toast("지도를 불러오지 못했어요"); wrap.remove(); return; }
+    const map = L.map(wrap.querySelector("#pmap"), { zoomControl: true });
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap" }).addTo(map);
+    const pts = [];
+    const pin = (txt, cls) => L.divIcon({ className: "pin " + (cls || ""), html: `<span>${txt}</span>`, iconSize: null });
+    places.forEach((p) => {
+      const ll = [p.lat, p.lng]; pts.push(ll);
+      const label = (CAT_ICON[p.cat] || "📍") + " " + esc(shortName(p.name));
+      const gm = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(p.q || p.name);
+      L.marker(ll, { icon: pin(label) }).addTo(map).bindPopup(
+        `<b>${esc(p.name)}</b>${p.michelin ? " ⭐" + esc(p.michelin) : ""}<br>${p.hours ? "🕒 " + esc(p.hours) + "<br>" : ""}${p.walk ? "🚶 " + esc(p.walk) + "<br>" : ""}<a href="${gm}" target="_blank" rel="noopener">구글지도에서 열기</a>`
+      );
+    });
+    (TRIP.mapAnchors || []).forEach((a) => {
+      const ll = [a.lat, a.lng];
+      if (pts.length && pts.some((p) => Math.abs(p[0] - a.lat) < 0.03 && Math.abs(p[1] - a.lng) < 0.03)) {
+        L.marker(ll, { icon: pin(esc(a.name), "anchor"), zIndexOffset: 1000 }).addTo(map); pts.push(ll);
+      }
+    });
+    if (pts.length > 1) map.fitBounds(pts, { padding: [40, 40] }); else map.setView(pts[0] || [18.787, 99.0], 16);
+    let me = null;
+    wrap.querySelector("#mapme").onclick = () => {
+      if (!navigator.geolocation) return toast("위치를 쓸 수 없어요");
+      navigator.geolocation.getCurrentPosition((pos) => {
+        const ll = [pos.coords.latitude, pos.coords.longitude];
+        if (me) me.setLatLng(ll); else me = L.circleMarker(ll, { radius: 8, color: "#fff", weight: 3, fillColor: "#1a73e8", fillOpacity: 1 }).addTo(map);
+        map.setView(ll, 16);
+      }, () => toast("위치 권한을 허용해 주세요"), { enableHighAccuracy: true, timeout: 10000 });
+    };
   }
 
   // 지역 지도 보기 출발점 (내 위치 대신)
@@ -1029,7 +1085,7 @@
       document.body.appendChild(el);
       return;
     }
-    const t = e.target.closest("[data-visit],[data-day],[data-plan],[data-choose],[data-fcat],[data-fday],#fhide,#fonly,#fnear,[data-del],[data-big],#wrefresh,#reload,[data-gocat]");
+    const t = e.target.closest("[data-visit],[data-day],[data-plan],[data-choose],[data-fcat],[data-fday],#fhide,#fonly,#fnear,[data-del],[data-big],#wrefresh,#reload,[data-gocat],#fmap");
     if (!t) return;
     if (t.dataset.visit) {
       e.preventDefault();
@@ -1062,6 +1118,8 @@
       saveFilter();
     } else if (t.id === "fnear") {
       findNearArea();
+    } else if (t.id === "fmap") {
+      openPlaceMap(ui.geoList || []);
     } else if (t.dataset.del) {
       e.preventDefault();
       const id = t.dataset.del;
