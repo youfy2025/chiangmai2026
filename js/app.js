@@ -339,6 +339,16 @@
         f.cat === "michelin" ? " · 미쉐린 가이드 태국 2027 (빕구르망 = 가성비 맛집)" : f.cat !== "all" && TRIP.categoryNotes[f.cat] ? " · " + esc(TRIP.categoryNotes[f.cat]) : ""
       }</p>`;
 
+    if (f.area !== "all" && list.length > 1) {
+      const qs = list.filter((p) => p.q && (!q || placeMatch(placeText(p), q))).slice(0, 10).map((p) => p.q);
+      if (qs.length > 1) {
+        const dest = qs[qs.length - 1];
+        const wps = qs.slice(0, -1);
+        const url = "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=" +
+          encodeURIComponent(dest) + "&waypoints=" + encodeURIComponent(wps.join("|"));
+        html += `<a class="mapall" href="${url}" target="_blank" rel="noopener">🗺 ‘${esc(f.area)}’ ${qs.length}곳 지도에서 한눈에 보기</a>`;
+      }
+    }
     html += `<p class="empty" id="fempty" ${shown ? "hidden" : ""}>조건에 맞는 곳이 없어요.</p>`;
     html += list
       .map((p) => {
@@ -359,6 +369,7 @@
               ${closedToday ? `<span class="badge red">${esc(shortLabel(checkDay))} 휴무</span>` : ""}
             </div>
             ${line ? `<div class="pline">${p.menu ? "🍴 " : ""}${esc(line)}</div>` : ""}
+            ${p.hours || p.walk ? `<div class="phours">${p.hours ? "🕒 " + esc(p.hours) : ""}${p.hours && p.walk ? " · " : ""}${p.walk ? "🚶 " + esc(p.walk) : ""}</div>` : ""}
           </summary>
           <div class="pbody">
             ${p.desc && p.menu ? `<div class="desc">${esc(p.desc)}</div>` : ""}

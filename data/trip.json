@@ -1174,17 +1174,17 @@
       "name": "Bodhi Terrace (아난타라 내)",
       "area": "강변",
       "areas": [
-        "강변"
+        "강변",
+        "나이트바자"
       ],
       "desc": "강변 뷰 고급 태국 음식, 로맨틱",
       "hours": "",
-      "dayText": "토 저녁",
-      "days": [
-        "2026-12-12"
-      ],
+      "dayText": "",
+      "days": [],
       "q": "Bodhi Terrace Anantara Chiang Mai",
       "menu": "",
-      "tip": ""
+      "tip": "",
+      "walk": "맥도날드에서 도보 약 7분"
     },
     {
       "id": "oxygen",
@@ -2198,7 +2198,8 @@
       ],
       "q": "Anusarn Market Chiang Mai",
       "tip": "",
-      "menu": "해산물"
+      "menu": "해산물",
+      "walk": "맥도날드에서 도보 약 5분"
     },
     {
       "id": "belen",
@@ -2927,7 +2928,8 @@
       "q": "Kiti Panit Chiang Mai",
       "michelin": "미쉐린",
       "tip": "카드 가능",
-      "menu": null
+      "menu": null,
+      "walk": "맥도날드에서 도보 약 10분"
     },
     {
       "id": "gardenlemongrass",
@@ -2941,7 +2943,8 @@
       "hours": "매일 17:00~01:00",
       "q": "The Garden by Lemongrass Loi Kroh Chiang Mai",
       "tip": "",
-      "menu": null
+      "menu": null,
+      "walk": "맥도날드에서 도보 약 3분"
     },
     {
       "id": "loikrohthai",
@@ -2955,7 +2958,8 @@
       "hours": "매일 19:00~03:00",
       "q": "Loi Kroh Thai Foods Chiang Mai",
       "tip": "",
-      "menu": null
+      "menu": null,
+      "walk": "맥도날드에서 도보 약 5분"
     },
     {
       "id": "maadae",
@@ -2965,12 +2969,13 @@
       "areas": [
         "나이트바자"
       ],
-      "desc": "남부식 해산물, 춤폰 어부에게 직접 받는 해산물",
+      "desc": "남부식 해산물, 춤폰 어부에게 직접 받는 해산물. 구글 4.4 (리뷰 1,307)",
       "hours": "매일 11:00~14:00, 17:00~22:00",
       "q": "Maadae Slow Fish Kitchen Chiang Mai",
       "michelin": "빕구르망",
       "tip": "",
-      "menu": null
+      "menu": null,
+      "walk": "맥도날드에서 도보 약 10분"
     },
     {
       "id": "paakdang",
@@ -2998,7 +3003,8 @@
       "hours": "매일 10:00~17:00",
       "q": "SELF Charoen Prathet Rd Chiang Mai",
       "tip": "",
-      "menu": null
+      "menu": null,
+      "walk": "맥도날드에서 도보 약 10분"
     },
     {
       "id": "makkha-nb",
@@ -3011,6 +3017,22 @@
       "desc": "모던 젠 스타일 스파. 실력 좋은 체인, 60분 850바트부터",
       "hours": "10:00~23:00 (마지막 예약 22:00)",
       "q": "Makkha Health & Spa Night Bazaar",
+      "tip": "",
+      "menu": null,
+      "walk": "맥도날드에서 도보 약 3분"
+    },
+    {
+      "id": "alices",
+      "cat": "food",
+      "name": "Alice's Restaurant (앨리스)",
+      "area": "로이크로 길 74/1 (나이트바자)",
+      "areas": [
+        "나이트바자"
+      ],
+      "desc": "유기농 재료 중심 식당. 구글 4.7",
+      "hours": "매일 12:00~23:30",
+      "walk": "맥도날드에서 도보 약 5분",
+      "q": "Alice's Restaurant Loi Kroh Chiang Mai",
       "tip": "",
       "menu": null
     }
