@@ -449,6 +449,11 @@
               "info": "남문 앞 · 17~24시 · 깎은 과일"
             },
             {
+              "time": "20:50",
+              "text": "🚶 우알라이 토요 워킹스트리트 (방문)",
+              "q": "Wualai Walking Street Chiang Mai"
+            },
+            {
               "time": "21:00",
               "text": "🚕 므앙마이 시장: 과일 구매",
               "q": "Muang Mai Market Chiang Mai",
@@ -3136,7 +3141,7 @@
       "q": "Chiang Mai Gate Market",
       "lat": 18.7806,
       "lng": 98.9884,
-      "dayText": "토 밤 (망고만 있었음)"
+      "dayText": "토 밤 (방문, 과일은 망고만)"
     },
     {
       "cat": "shop",
@@ -3144,7 +3149,9 @@
       "areas": [
         "올드시티"
       ],
-      "days": [],
+      "days": [
+        "2026-12-12"
+      ],
       "id": "wualai",
       "name": "우알라이 토요 워킹스트리트",
       "desc": "토요일만 · 약 1km 노점 · 은세공 거리",
@@ -3152,7 +3159,7 @@
       "q": "Wualai Walking Street Chiang Mai",
       "lat": 18.7788,
       "lng": 98.987,
-      "dayText": "토요일만 (이번엔 안 감)"
+      "dayText": "토 밤 (방문)"
     },
     {
       "cat": "food",
