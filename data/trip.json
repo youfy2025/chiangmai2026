@@ -426,10 +426,16 @@
             },
             {
               "time": "16:15",
-              "text": "🍵 몬순티 왓껫점: 차 + 저녁까지 여기서",
+              "text": "🍵 몬순티 왓껫점: 차 마시고 찻잎 사기",
               "q": "Monsoon Tea Wat Ket Chiang Mai",
-              "info": "매일 10~21시 · 찻잎 오믈렛+미양 페스토 220바트 · 찻잎 선물 구매",
-              "alt": "Magnolia Café (강 건너, 17~22시)"
+              "info": "매일 10~21시"
+            },
+            {
+              "time": "17:00",
+              "text": "🍽 저녁 Magnolia Café (미쉐린 빕구르망)",
+              "q": "Magnolia Cafe Chiang Mai Rattanakosin Road",
+              "info": "월~토 17~22시 · 마른 오징어 튀김+땅콩소스, 수박+연어 플로스 · 판단 푸딩 서비스",
+              "alt": "Huen Phen (마사지 샵 근처, 17~22시)"
             },
             {
               "time": "18:45",
