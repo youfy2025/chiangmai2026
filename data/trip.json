@@ -425,6 +425,11 @@
               "info": "매일 6~18시 · 2·3층 옷 · 흥정 가능"
             },
             {
+              "time": "16:15",
+              "text": "🍵 몬순티 왓껫점",
+              "q": "Monsoon Tea Wat Ket Chiang Mai"
+            },
+            {
               "time": "17:45",
               "text": "🍽 저녁 CHUM Northern Kitchen @Old City",
               "q": "CHUM Northern Kitchen Old City Chiang Mai",
@@ -505,7 +510,7 @@
             },
             {
               "time": "09:00",
-              "text": "🚕 징자이 마켓 (노점 간식·소품·몬순티 찻잎)",
+              "text": "🚕 징자이 마켓 (노점 간식·소품)",
               "q": "Jing Jai Market Chiang Mai",
               "alt": "코코넛 마켓",
               "info": "토·일 아침 마켓, 13~14시쯤 파장 · 굿굿즈 소품샵"
@@ -543,7 +548,7 @@
             },
             {
               "time": "17:45",
-              "text": "🧼 솝포소울 + 🍵 몬순티 타패 게이트점",
+              "text": "🧼 솝포소울 (타패 게이트 근처)",
               "q": "Soap for Soul Chiang Mai Tha Phae",
               "info": "워킹스트리트 시작점 근처 · 영업시간 확인 필요"
             },
@@ -3200,9 +3205,9 @@
       "hours": "왓껫점 매일 10~21시",
       "q": "Monsoon Tea Chiang Mai",
       "days": [
-        "2026-12-13"
+        "2026-12-12"
       ],
-      "dayText": "일 징자이 마켓 · 17:45 타패 게이트점"
+      "dayText": "토 왓껫점 (방문)"
     },
     {
       "id": "soapforsoul",
