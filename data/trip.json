@@ -358,28 +358,19 @@
           ],
           "route": [
             {
-              "text": "블루누들 또는 미쉐린 꾸이짭",
+              "text": "탄타라 체크인, 짐 맡기기"
+            },
+            {
+              "text": "점심 미나",
               "places": [
-                "bluenoodle",
-                "guayjub"
+                "meena"
               ]
             },
             {
-              "text": "창모이 골목, 와로롯 시장",
+              "text": "SELF 카페",
               "places": [
-                "changmoi",
-                "warorot"
+                "selfcafe"
               ]
-            },
-            {
-              "text": "딥디바인더 (노트·연필), 바트커피",
-              "places": [
-                "dibdee",
-                "bart"
-              ]
-            },
-            {
-              "text": "탄타라 체크인"
             },
             {
               "text": "투어 픽업: 나이트바자 맥도날드 앞",
@@ -390,14 +381,16 @@
               "q": "Wat Phra That Doi Suthep"
             },
             {
-              "text": "늦은 저녁 아누산 시장",
+              "text": "저녁 키티파닛",
               "places": [
-                "anusarn",
-                "palot"
+                "kitipanit"
               ]
             },
             {
-              "text": "풀빌라 밤 수영"
+              "text": "나이트바자 구경, 세븐일레븐",
+              "places": [
+                "nightbazaar"
+              ]
             }
           ]
         }
@@ -466,32 +459,41 @@
           ],
           "route": [
             {
-              "text": "징자이 마켓",
+              "text": "와로롯 시장 (코끼리 바지)",
               "places": [
-                "jingjai"
+                "warorot"
               ]
             },
             {
-              "text": "점심 (징자이 빌리지 또는 미쉐린 Sanae)",
+              "text": "몬순티 왓껫점",
               "places": [
-                "sanae"
+                "monsoontea"
               ]
             },
             {
-              "text": "반캉왓, 그래프 반캉왓점",
+              "text": "저녁 CHUM",
               "places": [
-                "baankangwat",
-                "graph-bkw"
+                "chum-oldcity"
               ]
             },
             {
-              "text": "탄타라 수영"
+              "text": "타이마사지 막카 랏차담넌점",
+              "places": [
+                "makkha"
+              ],
+              "booked": true
             },
             {
-              "text": "저녁 Bodhi Terrace",
+              "text": "치앙마이 게이트 야시장, 우알라이",
               "places": [
-                "bodhi",
-                "huansoontaree"
+                "cmgate-market",
+                "wualai"
+              ]
+            },
+            {
+              "text": "므앙마이 시장 (과일)",
+              "places": [
+                "muangmai"
               ]
             }
           ]
@@ -577,34 +579,48 @@
           ],
           "route": [
             {
-              "text": "(선택) 탁발 + 회복 요가",
+              "text": "징자이 마켓",
               "places": [
-                "yoga-alms"
-              ],
-              "rec": true
-            },
-            {
-              "text": "수영"
-            },
-            {
-              "text": "점심 125 Garden Cafe 또는 미쉐린 Huen Jai Yong·Meena",
-              "places": [
-                "125garden",
-                "huenjaiyong",
-                "meena"
+                "jingjai"
               ]
             },
             {
-              "text": "보상 우산 마을 구경·산깜팽 공예 거리",
+              "text": "점심 징자이 빌리지 (대안 125 Garden)",
+              "places": [
+                "125garden"
+              ]
+            },
+            {
+              "text": "보상 우산 마을",
               "places": [
                 "bosang"
               ]
             },
             {
-              "text": "선데이 워킹스트리트 저녁",
+              "text": "(선택) 림핑 산깜팽점",
               "places": [
-                "walking-street",
-                "roti"
+                "rimping-skp"
+              ]
+            },
+            {
+              "text": "탄타라 수영"
+            },
+            {
+              "text": "솝포소울 (타패 게이트)",
+              "places": [
+                "soapforsoul"
+              ]
+            },
+            {
+              "text": "저녁 반란다이 (예약)",
+              "places": [
+                "baanlandai"
+              ]
+            },
+            {
+              "text": "(선택) 딥티슈 마사지",
+              "places": [
+                "makkha"
               ]
             }
           ]
@@ -683,7 +699,7 @@
           ],
           "route": [
             {
-              "text": "수영 → 체크아웃"
+              "text": "(선택) 수영 → 체크아웃"
             },
             {
               "text": "이비스 님만에 짐 맡기기"
@@ -703,9 +719,11 @@
               ]
             },
             {
-              "text": "원님만 (판퓨리, 림핑 슈퍼마켓에서 회사 선물)",
+              "text": "플레이웍스 (티셔츠) → 원님만·마야몰 (판퓨리, 림핑 슈퍼)",
               "places": [
-                "panpuri-onenimman"
+                "playworks",
+                "panpuri-onenimman",
+                "onenimman-maya"
               ]
             },
             {
@@ -720,10 +738,8 @@
               "text": "체크인, 샤워"
             },
             {
-              "text": "님만 저녁",
-              "places": [
-                "yayee"
-              ]
+              "text": "님만 저녁 무카타",
+              "places": []
             },
             {
               "text": "22시 공항",
