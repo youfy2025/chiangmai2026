@@ -534,12 +534,6 @@
               "info": "우산 만드는 과정 구경, 우산·부채·사 종이 공예 (08:30~17:00)"
             },
             {
-              "time": "14:15",
-              "text": "(선택) 🛒 림핑 산깜팽점: 간식·치약",
-              "q": "Rimping Supermarket San Kamphaeng",
-              "info": "08~21시 · 술은 17시부터라 오늘은 X"
-            },
-            {
               "time": "15:00",
               "text": "🏊 탄타라 풀빌라 수영",
               "info": "물이 가장 따뜻한 오후"
@@ -569,13 +563,13 @@
             },
             {
               "time": "20:00",
-              "text": "(선택) 💆 마사지: Fah Lanna Spa 올드시티점",
-              "q": "Fah Lanna Spa Old City Chiang Mai",
-              "info": "반란다이에서 걸어서 5~10분 · 타이·오일 마사지 · 예약 053 416191 (영업시간 확인)"
+              "text": "🛒 센트럴 페스티벌 Tops: 회사·지인·부모님 선물 + 술",
+              "q": "Central Festival Chiang Mai",
+              "info": "몰 10~22시 · 숙소 가는 길 · 술 17시 이후 OK"
             },
             {
-              "time": "21:30",
-              "text": "🚕 탄타라 복귀 (그랩 30~40분)"
+              "time": "21:45",
+              "text": "🚕 탄타라 복귀 (그랩 20~30분)"
             }
           ],
           "route": [
@@ -598,12 +592,6 @@
               ]
             },
             {
-              "text": "(선택) 림핑 산깜팽점",
-              "places": [
-                "rimping-skp"
-              ]
-            },
-            {
               "text": "탄타라 수영"
             },
             {
@@ -619,9 +607,9 @@
               ]
             },
             {
-              "text": "(선택) 마사지 Fah Lanna Spa",
+              "text": "센트럴 페스티벌 Tops (선물·술)",
               "places": [
-                "fahlanna-old"
+                "centralfestival"
               ]
             }
           ]
@@ -1488,8 +1476,10 @@
       ],
       "desc": "쇼핑몰",
       "hours": "",
-      "dayText": "선택",
-      "days": [],
+      "dayText": "일 20:00 선물·술 장보기",
+      "days": [
+        "2026-12-13"
+      ],
       "q": "Central Festival Chiang Mai"
     },
     {
@@ -1877,10 +1867,8 @@
       ],
       "desc": "수상 경력 많은 치앙마이 대표 스파. 란나 정원·나무 데크 분위기, 두 지점 중 올드시티점이 더 예쁘고 마사지사도 좋다는 평",
       "hours": "",
-      "dayText": "일 저녁 대안 (예약 필요)",
-      "days": [
-        "2026-12-13"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Fah Lanna Spa Old City Chiang Mai",
       "menu": "전통 타이 마사지, 똑센 (치앙마이 전통 나무망치 마사지)",
       "tip": "커플 패키지도 있음. 예약 추천"
@@ -2805,10 +2793,8 @@
       ],
       "desc": "탄타라 근처에 새로 생긴 림핑. 풀빌라 머무는 동안 물·간식 보충",
       "hours": "매일 08:00~21:00",
-      "dayText": "일 14:15 (선택)",
-      "days": [
-        "2026-12-13"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Rimping San Kamphaeng"
     },
     {
