@@ -1389,7 +1389,8 @@
       "hours": "",
       "dayText": "금",
       "days": [
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "q": "Warorot Market Chiang Mai"
     },
@@ -1733,16 +1734,17 @@
     {
       "id": "makkha",
       "cat": "massage",
-      "name": "Makkha 라차담넌점 (딥티슈)",
+      "name": "Makkha 랏차담넌점 (타이마사지)",
       "area": "올드시티",
       "areas": [
         "올드시티"
       ],
       "desc": "꾸밈보다 실력 위주, 부위별 압 조절을 잘함. 딥티슈 오일 마사지",
-      "hours": "10:00~24:00",
+      "hours": "10~24시",
       "dayText": "목 B안 16:30 [추천·미예약]",
       "days": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-12"
       ],
       "q": "Makkha Health & Spa Rachadamnoen Chiang Mai",
       "tip": "라차담넌 로드 145/4, 예약 추천",
@@ -3154,6 +3156,59 @@
       "lat": 18.783951,
       "lng": 99.001129,
       "tip": "맵기 조절 요청 가능"
+    },
+    {
+      "cat": "시장",
+      "area": "남문 앞",
+      "areas": [
+        "올드시티"
+      ],
+      "days": [
+        "2026-12-12"
+      ],
+      "id": "cmgate-market",
+      "name": "치앙마이 게이트 야시장",
+      "desc": "현지인 위주 먹거리 야시장 · 깎은 과일",
+      "hours": "17~24시 (아침시장 04:30~12시)",
+      "q": "Chiang Mai Gate Market",
+      "lat": 18.7806,
+      "lng": 98.9884,
+      "dayText": "12/12 밤 과일"
+    },
+    {
+      "cat": "시장",
+      "area": "남문 건너편 우알라이 로드",
+      "areas": [
+        "올드시티"
+      ],
+      "days": [
+        "2026-12-12"
+      ],
+      "id": "wualai",
+      "name": "우알라이 토요 워킹스트리트",
+      "desc": "토요일만 · 약 1km 노점 · 은세공 거리",
+      "hours": "토 16~22시쯤",
+      "q": "Wualai Walking Street Chiang Mai",
+      "lat": 18.7788,
+      "lng": 98.987,
+      "dayText": "12/12 밤"
+    },
+    {
+      "cat": "식당",
+      "area": "올드시티 인타와로롯 로드",
+      "areas": [
+        "올드시티"
+      ],
+      "days": [
+        "2026-12-12"
+      ],
+      "id": "chum-oldcity",
+      "name": "CHUM Northern Kitchen @Old City",
+      "desc": "미쉐린 등재 Chum(싸라피) 시내점 · 구글 4.6 (1,211)",
+      "menu": "갱항레, 치앙다 달걀볶음, 찐룽, 찐쏨목, 할머니 오믈렛, 생선 커리",
+      "hours": "~20시",
+      "q": "CHUM Northern Kitchen Old City Chiang Mai",
+      "dayText": "12/12 저녁 (방문)"
     }
   ],
   "shopping": {
