@@ -439,10 +439,15 @@
             },
             {
               "time": "20:40",
-              "text": "🚶 치앙마이 게이트 → 우알라이 토요 워킹스트리트 + 과일",
-              "q": "Wualai Saturday Walking Street",
-              "info": "걸어서 15분 안팎 · 우알라이 ~23시, 게이트 야시장 ~24시 · 깎은 과일",
-              "alt": "므앙마이 시장 (그랩, 24시간)"
+              "text": "🚶 치앙마이 게이트 야시장: 과일",
+              "q": "Chiang Mai Gate Night Market",
+              "info": "남문 앞 · 17~24시 · 깎은 과일"
+            },
+            {
+              "time": "21:15",
+              "text": "🚶 우알라이 토요 워킹스트리트 구경",
+              "q": "Wualai Walking Street Chiang Mai",
+              "info": "남문 건너편 우알라이 로드 · ~23시"
             },
             {
               "time": "22:00",
