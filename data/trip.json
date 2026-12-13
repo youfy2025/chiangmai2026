@@ -953,10 +953,8 @@
       ],
       "desc": "새로 오픈한 정원 카페 겸 식당",
       "hours": "",
-      "dayText": "일 점심 대안",
-      "days": [
-        "2026-12-13"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "125 Garden Cafe Bistro San Kamphaeng"
     },
     {
@@ -1450,7 +1448,7 @@
       ],
       "desc": "쇼핑몰",
       "hours": "10~22시",
-      "dayText": "일 14:20 회사 간식·바디로션·방향제",
+      "dayText": "일 13:20 회사 간식·부모님·바디로션·방향제",
       "days": [
         "2026-12-13"
       ],
@@ -1601,7 +1599,7 @@
       ],
       "desc": "",
       "hours": "매일 10:00~22:00",
-      "dayText": "",
+      "dayText": "제외",
       "days": [],
       "q": "PANPURI MAYA Chiang Mai"
     },
@@ -2148,7 +2146,7 @@
       ],
       "desc": "게 요리",
       "hours": "화~일 11~14:30, 17~22시 · 월 휴무",
-      "dayText": "일 18:30 저녁 (예약 필요)",
+      "dayText": "일 저녁 후보 (예약 필요)",
       "days": [
         "2026-12-13"
       ],
@@ -3197,6 +3195,39 @@
         "2026-12-13"
       ],
       "dayText": "일 17:45"
+    },
+    {
+      "id": "amai",
+      "cat": "newcafe",
+      "name": "A-mai Homemade Bakery & Cafe",
+      "area": "센트럴 페스티벌 뒤 골목 (파함)",
+      "areas": [
+        "탄타라 주변"
+      ],
+      "desc": "구글 4.9 · 직접 굽는 케이크, 예쁜 인테리어",
+      "menu": "코코넛 케이크, 치즈케이크, 오렌지 케이크, 캐러멜 아이스라떼",
+      "q": "A-mai Homemade Bakery and Cafe Chiang Mai",
+      "days": [
+        "2026-12-13"
+      ],
+      "dayText": "일 12:00"
+    },
+    {
+      "id": "khaofang",
+      "cat": "dessert",
+      "name": "Khaofang dessert café",
+      "area": "파함",
+      "areas": [
+        "탄타라 주변"
+      ],
+      "desc": "구글 4.4 · 분위기 좋은 디저트 카페",
+      "menu": "초콜릿 퍼지 케이크, 커피",
+      "hours": "확인 필요",
+      "q": "Khaofang dessert cafe Fa Ham Chiang Mai",
+      "days": [
+        "2026-12-13"
+      ],
+      "dayText": "일 14:40"
     }
   ],
   "shopping": {
@@ -3338,7 +3369,7 @@
           },
           {
             "id": "w3",
-            "text": "코끼리 바지 (반바지 4·긴바지 6)"
+            "text": "코끼리 바지: 긴바지 7 구매 완료 · 반바지 4 남음"
           }
         ],
         "note": "우리, 지인 선물"
