@@ -373,3 +373,10 @@ button.mapall.inapp{width:100%;border:0;font-size:15px;cursor:pointer;background
 .pin.anchor span{background:#ffd54a;border-color:#b8860b}
 
 .what .info{white-space:pre-line}
+
+.shopbtn{margin-top:6px}
+.shoplist{overflow:auto}
+.shoplist .slrow{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #eee;font-size:14px}
+.shoplist .slrow img{width:110px;border-radius:8px;flex:none}
+.shoplist .slrow.done{opacity:.45}
+.fullscreen.shoplist{display:block;justify-content:flex-start}
