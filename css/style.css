@@ -371,3 +371,5 @@ button.mapall.inapp{width:100%;border:0;font-size:15px;cursor:pointer;background
 .leaflet-div-icon.pin,.pin{background:none;border:0}
 .pin span{display:inline-block;transform:translate(-50%,-100%);white-space:nowrap;max-width:120px;overflow:hidden;text-overflow:ellipsis;background:#fff;border:2px solid #2f7d4f;border-radius:14px;padding:2px 6px;font-size:11px;font-weight:600;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .pin.anchor span{background:#ffd54a;border-color:#b8860b}
+
+.what .info{white-space:pre-line}
