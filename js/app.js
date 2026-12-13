@@ -97,7 +97,7 @@
         const timed = /^\d{1,2}:\d{2}$/.test(it.time || "");
         return `<li class="${i === nextIdx ? "next" : ""}">
           <div class="t ${timed ? "" : "soft"}">${esc(it.time || "·")}</div>
-          <div class="what">${esc(it.text)}${recHtml(it)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}${it.info ? `<div class="info">${esc(it.info)}</div>` : ""}${it.alt ? `<div class="alt">후보: ${esc(it.alt)}</div>` : ""}${it.shop ? `<button type="button" class="btn small shopbtn" data-shoplist="${esc(it.shop.join(","))}">🛍 살 것 보기 (${it.shop.length})</button>` : ""}
+          <div class="what">${esc(it.text)}${recHtml(it)}${i === nextIdx ? ' <span class="badge sun">다음</span>' : ""}${it.info ? `<div class="info">${esc(it.info)}</div>` : ""}${it.alt ? `<div class="alt">후보: ${esc(it.alt)}</div>` : ""}${it.shop ? `<button type="button" class="btn small shopbtn" data-shoplist="${esc(JSON.stringify(it.shop))}">🛍 살 것 보기 (${it.shop.reduce((n, x) => n + (x.ids ? x.ids.length : 1), 0)})</button>` : ""}
             ${it.q ? `<div class="links">${mapLink(it.q)}</div>` : ""}
           </div>
         </li>`;
@@ -1078,19 +1078,18 @@
     const sl = e.target.closest("[data-shoplist]");
     if (sl) {
       e.preventDefault();
-      const ids = sl.dataset.shoplist.split(",");
+      let secs = JSON.parse(sl.dataset.shoplist);
+      if (typeof secs[0] === "string") secs = [{ t: "", ids: secs }];
       const byId = {};
-      TRIP.shopping.groups.forEach((g) => (g.items || []).forEach((it) => (byId[it.id] = { it, g })));
-      const rows = {};
-      ids.forEach((id) => { const r = byId[id]; if (!r) return; (rows[r.g.name] = rows[r.g.name] || []).push(Object.assign({ key: r.g.id + "-" + r.it.id }, r.it)); });
+      TRIP.shopping.groups.forEach((g) => (g.items || []).forEach((it) => (byId[it.id] = Object.assign({ key: g.id + "-" + it.id, gname: g.name }, it))));
       const el = document.createElement("div");
       el.className = "fullscreen shoplist";
       el.innerHTML = `<button class="btn close" aria-label="닫기">닫기 ✕</button><h2 style="margin:44px 0 8px">살 것</h2>` +
-        Object.keys(rows).map((gname) => `<h3 class="tiny muted" style="margin:14px 0 6px">${esc(gname)}</h3>` +
-          rows[gname].map((it) => {
+        secs.map((sec) => `<h3 class="slsec">${esc(sec.t)}</h3>` +
+          sec.ids.map((id) => byId[id]).filter(Boolean).map((it) => {
             const src = S.get("shop/img/" + it.key) || it.photo;
             const done = S.get("shop/done/" + it.key);
-            return `<div class="slrow ${done ? "done" : ""}">${src ? `<img src="${esc(src)}" alt="">` : ""}<span>${done ? "✓ " : ""}${esc(it.text)}</span></div>`;
+            return `<div class="slrow ${done ? "done" : ""}">${src ? `<img src="${esc(src)}" alt="">` : '<span class="noimg"></span>'}<span>${done ? "✓ " : ""}${esc(it.text)}<br><small class="muted">${esc(it.gname)}</small></span></div>`;
           }).join("")).join("");
       el.addEventListener("click", (ev) => { if (ev.target.closest(".close") || ev.target === el) el.remove(); });
       document.body.appendChild(el);

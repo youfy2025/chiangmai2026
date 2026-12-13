@@ -526,26 +526,41 @@
               "text": "🛒 센트럴 페스티벌 쇼핑",
               "info": "Tops: 회사 간식·부모님 · 왓슨스/부츠: 바디로션·방향제·솔탄 · 지인 선물",
               "shop": [
-                "c1",
-                "c4",
-                "c2",
-                "c6",
-                "c8",
-                "c9",
-                "c10",
-                "c11",
-                "c12",
-                "c13",
-                "c14",
-                "c15",
-                "p9",
-                "u16",
-                "u14",
-                "u15",
-                "u13",
-                "f7",
-                "f8",
-                "f9"
+                {
+                  "t": "4층 부츠",
+                  "ids": [
+                    "u15",
+                    "u13",
+                    "f7",
+                    "f8"
+                  ]
+                },
+                {
+                  "t": "왓슨스 · 이브앤보이 (안내도에서 층 확인)",
+                  "ids": [
+                    "f9",
+                    "u14"
+                  ]
+                },
+                {
+                  "t": "지하 Tops (마지막)",
+                  "ids": [
+                    "c1",
+                    "c4",
+                    "c2",
+                    "c6",
+                    "c8",
+                    "c9",
+                    "c10",
+                    "c11",
+                    "c12",
+                    "c13",
+                    "c14",
+                    "c15",
+                    "p9",
+                    "u16"
+                  ]
+                }
               ]
             },
             {
@@ -3195,19 +3210,22 @@
             "id": "c8",
             "text": "포키 크러시드 프루츠 (패션프루트 요거트+망고)",
             "ic": "🍫",
-            "img": "Pocky Crushed Fruits passion fruit yoghurt mango Thailand"
+            "img": "Pocky Crushed Fruits passion fruit yoghurt mango Thailand",
+            "photo": "img/shop/c8.jpg"
           },
           {
             "id": "c9",
             "text": "레이즈 칠리&솔트 (버터베어 한정판)",
             "ic": "🥔",
-            "img": "Lay's chili salt Butterbear limited edition Thailand"
+            "img": "Lay's chili salt Butterbear limited edition Thailand",
+            "photo": "img/shop/c9.jpg"
           },
           {
             "id": "c10",
             "text": "브이푸드 코코넛 크림 비스킷",
             "ic": "🍪",
-            "img": "VFOODS coconut cream biscuit"
+            "img": "VFOODS coconut cream biscuit",
+            "photo": "img/shop/c10.jpg"
           },
           {
             "id": "c11",
@@ -3277,13 +3295,15 @@
             "id": "f8",
             "text": "타이거플라스트 마이멜로디·쿠로미 방수 밴드",
             "ic": "🩹",
-            "img": "Tigerplast My Melody Kuromi waterproof film plaster"
+            "img": "Tigerplast My Melody Kuromi waterproof film plaster",
+            "photo": "img/shop/f8.jpg"
           },
           {
             "id": "f9",
             "text": "캐시돌 립밤 (세븐일레븐·이브앤보이, 199바트)",
             "ic": "💋",
-            "img": "Cathy Doll lip balm grape tea frappe"
+            "img": "Cathy Doll lip balm grape tea frappe",
+            "photo": "img/shop/f9.jpg"
           }
         ],
         "note": "2~3개씩 묶어서 선물"
@@ -3359,7 +3379,8 @@
             "id": "u13",
             "text": "부츠 솔탄 선스틱 SPF30 (부츠 매장)",
             "ic": "☀️",
-            "img": "Boots Soltan Protect Moisturise suncare stick SPF30"
+            "img": "Boots Soltan Protect Moisturise suncare stick SPF30",
+            "photo": "img/shop/u13.jpg"
           },
           {
             "id": "u14",

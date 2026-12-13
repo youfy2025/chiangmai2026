@@ -380,3 +380,5 @@ button.mapall.inapp{width:100%;border:0;font-size:15px;cursor:pointer;background
 .shoplist .slrow img{width:110px;border-radius:8px;flex:none}
 .shoplist .slrow.done{opacity:.45}
 .fullscreen.shoplist{display:block;justify-content:flex-start}
+.shoplist .slsec{font-size:15px;margin:18px 0 4px;padding:6px 10px;background:#eef6e8;border-radius:8px}
+.shoplist .noimg{width:110px;flex:none}
