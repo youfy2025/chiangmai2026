@@ -530,6 +530,10 @@
                   "t": "4층 부츠",
                   "ids": [
                     "u15",
+                    "u20",
+                    "u18",
+                    "u19",
+                    "u17",
                     "u13",
                     "f7",
                     "f8"
@@ -3389,12 +3393,33 @@
           },
           {
             "id": "u15",
-            "text": "바디로션 (Tops·부츠·왓슨스)"
+            "text": "바디로션: 솝앤글로리 Light & Airy 버터 로션 (가볍고 향 좋음) 또는 Righteous Butter (보습)",
+            "photo": "img/shop/u15.jpg"
           },
           {
             "id": "u16",
             "text": "달리 올 샤이니 화이트 스타샤인 '별치약' (보라색, 오스만투스)",
             "photo": "img/shop/u16.jpg"
+          },
+          {
+            "id": "u17",
+            "text": "핀나라 코코넛오일 세럼 (노란 상자, 3+1 행사)",
+            "photo": "img/shop/u17.jpg"
+          },
+          {
+            "id": "u18",
+            "text": "부츠 엑스트라 브라이트 스팟리스 부스터 세럼 (미백·나이아신아마이드)",
+            "photo": "img/shop/u18.jpg"
+          },
+          {
+            "id": "u19",
+            "text": "부츠 오이 라인: 2in1 클렌저&토너, 3분 마스크, 핸드크림 (세일 109바트)",
+            "photo": "img/shop/u19.jpg"
+          },
+          {
+            "id": "u20",
+            "text": "솝앤글로리 Call of Fruity 바디 스크럽",
+            "photo": "img/shop/u20.jpg"
           }
         ],
         "note": ""
