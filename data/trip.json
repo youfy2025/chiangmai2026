@@ -503,7 +503,7 @@
     {
       "date": "2026-12-13",
       "label": "12/13(일)",
-      "title": "쇼핑 데이: 징자이 + 센트럴 페스티벌",
+      "title": "쇼핑 데이: 카페 + 센트럴 페스티벌",
       "stay": "tantara",
       "notes": [],
       "plans": [
@@ -517,33 +517,25 @@
             },
             {
               "time": "12:00",
-              "text": "🚕 그랩 → 징자이 마켓 (30~40분)",
-              "q": "Jing Jai Market Chiang Mai",
-              "info": "주말 마켓 ~15시 · 굿굿즈 동전지갑, 코끼리 반바지"
+              "text": "🚕 그랩 → A-mai Homemade Bakery & Cafe (센트럴 페스티벌 뒤 골목)",
+              "q": "A-mai Homemade Bakery and Cafe Chiang Mai",
+              "info": "구글 4.9 · 코코넛 케이크, 치즈케이크, 오렌지 케이크, 커피"
             },
             {
-              "time": "12:45",
-              "text": "☕ 징자이 안 카페: The Baristro / Roastniyom",
-              "q": "The Baristro Jing Jai Market",
-              "info": "커피 60~120바트, 디저트 90~150바트 · Roastniyom 매일 ~19시",
-              "alt": "Bar Cha (말차·베이커리)"
-            },
-            {
-              "time": "13:30",
-              "text": "🍯 디저트: Bee Trolley 꿀 아이스크림 + 시장 태국 디저트",
-              "q": "Jing Jai Market Chiang Mai",
-              "info": "징자이 주말 수레 · 푸드코트 디저트 노점",
-              "alt": "Bar Cha (말차·베이커리)"
-            },
-            {
-              "time": "14:00",
-              "text": "🚕 센트럴 페스티벌 (20분)",
+              "time": "13:15",
+              "text": "🚶 센트럴 페스티벌",
               "q": "Central Festival Chiang Mai",
               "info": "몰 10~22시"
             },
             {
-              "time": "14:20",
+              "time": "13:20",
               "text": "🛒 Tops: 회사 간식 · 부츠/왓슨스: 바디로션, 하이진 방향제"
+            },
+            {
+              "time": "14:40",
+              "text": "🥭 After You (G층): 망고 스티키라이스 빙수",
+              "q": "After You Dessert Cafe Central Festival Chiang Mai",
+              "info": "방콕 유명 디저트 카페 · 시부야 허니 토스트도 인기"
             },
             {
               "time": "15:30",
@@ -579,13 +571,11 @@
           ],
           "route": [
             {
-              "text": "징자이 마켓 (카페·디저트·굿굿즈)",
-              "places": [
-                "jingjai"
-              ]
+              "text": "A-mai 카페 (코코넛 케이크)",
+              "q": "A-mai Homemade Bakery and Cafe Chiang Mai"
             },
             {
-              "text": "센트럴 페스티벌 Tops·부츠 (회사 간식, 바디로션, 방향제)",
+              "text": "센트럴 페스티벌 Tops·부츠·왓슨스 → After You",
               "places": [
                 "centralfestival"
               ]
@@ -1325,10 +1315,8 @@
       ],
       "desc": "토·일 오전 마켓, 수공예품·옷·커피",
       "hours": "토·일 06:30~15:00쯤",
-      "dayText": "일 12:45 카페·디저트·쇼핑",
-      "days": [
-        "2026-12-13"
-      ],
+      "dayText": "선택 (안 감)",
+      "days": [],
       "q": "Jing Jai Market Chiang Mai"
     },
     {
@@ -3328,12 +3316,6 @@
             "text": "캐시돌 립밤 (세븐일레븐·이브앤보이, 199바트)",
             "ic": "💋",
             "img": "Cathy Doll lip balm grape tea frappe"
-          },
-          {
-            "id": "f10",
-            "text": "굿굿즈 동전지갑·안경집 (징자이 마켓)",
-            "ic": "👛",
-            "img": "Good Goods Jing Jai coin purse"
           }
         ],
         "note": "2~3개씩 묶어서 선물"
