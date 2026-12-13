@@ -815,9 +815,8 @@
       ],
       "desc": "라떼 아트 챔피언 운영, 시그니처 '사탄 라떼'",
       "hours": "",
-      "dayText": "목 또는 월",
+      "dayText": "월",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "Roast8ry Lab Chiang Mai",
@@ -834,10 +833,8 @@
       ],
       "desc": "아기자기한 포토존",
       "hours": "08:30~20:00",
-      "dayText": "목 브런치",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Clay Cafe Nimman Chiang Mai",
       "menu": "",
       "tip": "음식·음료 평이 좋음"
@@ -853,9 +850,8 @@
       ],
       "desc": "실험적인 시그니처 커피, 인더스트리얼 감성",
       "hours": "",
-      "dayText": "목 또는 월",
+      "dayText": "월",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "Graph Cafe Chiang Mai",
@@ -872,7 +868,7 @@
       ],
       "desc": "아카족 마을 원두, 사원 옆",
       "hours": "",
-      "dayText": "목 (사원 산책 때)",
+      "dayText": "목 커피 (방문)",
       "days": [
         "2026-12-10"
       ],
@@ -890,10 +886,8 @@
       ],
       "desc": "",
       "hours": "",
-      "dayText": "금",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Slow3 Coffee Chiang Mai"
     },
     {
@@ -906,10 +900,8 @@
       ],
       "desc": "딥디바인더 소품샵 바로 앞",
       "hours": "",
-      "dayText": "금",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Bart Coffee Chiang Mai"
     },
     {
@@ -967,10 +959,8 @@
       ],
       "desc": "노스게이트 재즈 코업 색소포니스트의 새 프로젝트, 쇼추 하이볼·아포가토",
       "hours": "09:00~18:00",
-      "dayText": "목",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "North Gate Spirit Chiang Mai",
       "menu": "쇼추 하이볼 (150바트~), 쇼추 아포가토",
       "tip": ""
@@ -1001,9 +991,8 @@
       ],
       "desc": "도넛 맛집",
       "hours": "",
-      "dayText": "목 또는 월",
+      "dayText": "월",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "MOOH Cafe Nimman Chiang Mai",
@@ -1037,9 +1026,8 @@
       ],
       "desc": "에어컨 실내석",
       "hours": "",
-      "dayText": "목 또는 월 점심",
+      "dayText": "월 점심",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "Khao Soi Nimman Chiang Mai",
@@ -1073,9 +1061,8 @@
       ],
       "desc": "북부 태국 음식, 야외",
       "hours": "",
-      "dayText": "목 또는 월 저녁",
+      "dayText": "월 저녁",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "Tong Tem Toh Chiang Mai",
@@ -1092,10 +1079,8 @@
       ],
       "desc": "소고기 국수 80~100바트, 오전 10~11시 추천",
       "hours": "09:00~18:00",
-      "dayText": "금 점심",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Blue Noodle Chiang Mai",
       "menu": "8번 소고기 국수 (M 80바트, L 100바트)",
       "tip": "얇은 면(센렉) 추천, 오전 10~11시 방문"
@@ -1110,10 +1095,8 @@
       ],
       "desc": "숯불 통닭",
       "hours": "10:00~17:00",
-      "dayText": "목 B안",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "SP Chicken Chiang Mai",
       "menu": "마늘 로스트 치킨 (반 마리·한 마리), 쏨땀, 찹쌀밥, 돼지 립, 공심채",
       "tip": "재료 소진 시 마감, 체크 주문지"
@@ -1145,9 +1128,7 @@
       "desc": "북부 태국 음식, 저녁은 분위기 있는 실내",
       "hours": "",
       "dayText": "대안",
-      "days": [
-        "2026-12-10"
-      ],
+      "days": [],
       "q": "Huen Phen Chiang Mai",
       "menu": "갱항레 (북부식 돼지고기 카레), 남프릭 딥 플레이트",
       "tip": "⚠️ 영수증에 메뉴가 두 번 찍혔다는 리뷰 있음. 가면 계산 전 영수증 확인"
@@ -1162,10 +1143,8 @@
       ],
       "desc": "강변 태국 음식",
       "hours": "",
-      "dayText": "금 저녁",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "The Riverside Bar & Restaurant Chiang Mai",
       "menu": "",
       "tip": ""
@@ -1180,10 +1159,8 @@
       ],
       "desc": "강변 레스토랑 겸 바",
       "hours": "",
-      "dayText": "금 저녁 대안",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Good View Bar Restaurant Chiang Mai"
     },
     {
@@ -1248,10 +1225,8 @@
       "closed": [
         5
       ],
-      "dayText": "목 오전",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Khun Kae's Juice Bar Chiang Mai",
       "menu": "스무디볼 95바트 (망고, 믹스베리, 그린: 아보카도·시금치), 콜드프레스 주스 50바트~",
       "tip": "설탕·시럽 없음, 오픈 직후가 한산, 금요일 휴무"
@@ -1298,10 +1273,8 @@
       ],
       "desc": "2008년부터 운영, 사람이 많아 서서 보는 경우 많음",
       "hours": "매일 밤 21:00~24:00 라이브",
-      "dayText": "목 밤",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "North Gate Jazz Co-Op Chiang Mai"
     },
     {
@@ -1328,10 +1301,8 @@
       ],
       "desc": "문구 소품샵: 수제 노트, 식물 일러스트 카드, 엽서, 스티커, 액세서리",
       "hours": "매일 10:00~18:00",
-      "dayText": "금",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "DIBDEE BINDER Chiang Mai"
     },
     {
@@ -1344,10 +1315,8 @@
       ],
       "desc": "오래된 골목의 로컬 가게·카페, 디자인 위크(12/5~13) 행사장 일대",
       "hours": "",
-      "dayText": "금",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Chang Moi Chiang Mai"
     },
     {
@@ -1360,9 +1329,8 @@
       ],
       "desc": "치앙마이 가장 오래된 시장, 기념품",
       "hours": "",
-      "dayText": "토 (코끼리 바지 구매)",
+      "dayText": "토 (코끼리 바지 구매, 방문)",
       "days": [
-        "2026-12-11",
         "2026-12-12"
       ],
       "q": "Warorot Market Chiang Mai"
@@ -1377,9 +1345,8 @@
       ],
       "desc": "치앙마이 로컬 디자인 브랜드. 치앙마이 기념 티셔츠, 엽서, 에코백. 카드 가능",
       "hours": "매일 09:00~22:00",
-      "dayText": "목 또는 월",
+      "dayText": "월",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "Playworks Chiang Mai"
@@ -1422,9 +1389,8 @@
       ],
       "desc": "쇼핑몰",
       "hours": "",
-      "dayText": "목, 월",
+      "dayText": "월",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "maps": [
@@ -1492,7 +1458,7 @@
       ],
       "desc": "2021년 문을 연 공예·문화 복합 공간. 란나 목조 가옥을 현대식으로 살려 안뜰로 이어 붙임. 카페, 도서관, 갤러리, 식당, 라이프스타일 숍, 박물관. 입장 무료, 주말 오후 옥상 무료 요가",
       "hours": "수 휴무",
-      "dayText": "목 (사원 산책 때)",
+      "dayText": "목 (방문)",
       "days": [
         "2026-12-10"
       ],
@@ -1552,9 +1518,8 @@
       ],
       "desc": "로컬 의류 편집숍",
       "hours": "09:00~21:00",
-      "dayText": "목 또는 월",
+      "dayText": "월",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "September Sunshine Nimman Chiang Mai"
@@ -1695,7 +1660,6 @@
       "hours": "10~24시",
       "dayText": "토 타이마사지 (방문)",
       "days": [
-        "2026-12-10",
         "2026-12-12"
       ],
       "q": "Makkha Health & Spa Rachadamnoen Chiang Mai",
@@ -1714,10 +1678,8 @@
       ],
       "desc": "2026년 4월 오픈. 열대 정원, 모던 란나 인테리어, 트리트먼트룸 6개, 커플 VVIP룸. 에어비앤비와 가까움",
       "hours": "매일 10:00~22:00",
-      "dayText": "목 대안",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Charis Spa Sridonchai Chiang Mai",
       "menu": "허브·밀크·핑크솔트 배스, 스크럽, 요통 케어 프로그램. 가격은 예약 때 확인",
       "tip": "88/4 Sridonchai Rd"
@@ -1814,7 +1776,7 @@
       ],
       "desc": "새로 생긴 정원형 마사지숍. 대나무 벽 아래에서 발 씻고 시작, 창밖 초록 뷰, 차·간식 제공. 대표 메뉴는 허브 스팀(땀 빼기)",
       "hours": "13:00~22:00",
-      "dayText": "12/10 17:00 예약 완료",
+      "dayText": "목 마사지 (방문)",
       "days": [
         "2026-12-10"
       ],
@@ -1937,10 +1899,8 @@
       ],
       "desc": "밤에 여는 와로롯 시장(깟루앙) 근처 노점, 오픈 전부터 번호표 줄",
       "hours": "",
-      "dayText": "금 밤",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Pa Lot mango sticky rice Chiang Mai",
       "tip": "",
       "menu": "망고 스티키 라이스 50바트~"
@@ -1955,10 +1915,8 @@
       ],
       "desc": "수십 년 된 가족 운영 디저트집",
       "hours": "",
-      "dayText": "목 밤 (재즈바 전후)",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Bua Loy Chang Phuak Chiang Mai",
       "tip": "",
       "menu": "부아로이 (코코넛 밀크 찹쌀 경단), 루엄밋 (코코넛 빙수)"
@@ -1973,10 +1931,8 @@
       ],
       "desc": "전통 태국 디저트, 저녁 영업",
       "hours": "",
-      "dayText": "금",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Kanomwan Chang Moi",
       "tip": "",
       "menu": "전통 태국 디저트"
@@ -1991,9 +1947,8 @@
       ],
       "desc": "예쁜 그릇에 담아주는 디저트 카페, 영어 메뉴",
       "hours": "",
-      "dayText": "목 또는 월",
+      "dayText": "월",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "Wan Dee Dessert Cafe Chiang Mai",
@@ -2058,10 +2013,8 @@
       ],
       "desc": "시장 안 아이스크림",
       "hours": "10:00~16:00",
-      "dayText": "금",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Sunday Ice Cream Ton Lam Yai Chiang Mai",
       "tip": "",
       "menu": "두리안 스티키 라이스, 망고 스티키 라이스"
@@ -2076,10 +2029,8 @@
       ],
       "desc": "야시장, 왓 체디 루앙 경내",
       "hours": "",
-      "dayText": "목",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Wat Chedi Luang Chiang Mai",
       "tip": "",
       "menu": "코코넛 아이스크림"
@@ -2128,10 +2079,8 @@
       ],
       "desc": "치앙마이 대표 해산물집. '럿로스(생선구이)'와 다른 곳",
       "hours": "12:00~14:00, 17:00~21:00",
-      "dayText": "금 저녁 후보",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Lerd Rote Tai Rom Mafeung Chiang Mai",
       "tip": "",
       "menu": "블랙페퍼 크랩, 게살 오믈렛 500바트, 게살볶음밥"
@@ -2181,9 +2130,9 @@
       ],
       "desc": "해산물 식당 모음, 탄타라에서 가까움",
       "hours": "",
-      "dayText": "금 저녁 후보",
+      "dayText": "목 저녁 (방문)",
       "days": [
-        "2026-12-11"
+        "2026-12-10"
       ],
       "q": "Anusarn Market Chiang Mai",
       "tip": "",
@@ -2202,10 +2151,8 @@
       ],
       "desc": "치앙마이 첫 미쉐린 1스타 (2027). 유럽 컨템퍼러리 코스, 기념일 디너용 (예약 필수, 고가)",
       "hours": "17:30~23:00, 수 휴무",
-      "dayText": "목 저녁 (특별 디너, 미예약)",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Belen by Paulo Airaudo Chiang Mai",
       "tip": "",
       "menu": "유럽 컨템퍼러리 테이스팅 코스",
@@ -2222,10 +2169,8 @@
       ],
       "desc": "태국 컨템퍼러리, 에어비앤비와 가까움. 예약 필수(회차당 14~16석)",
       "hours": "17:00~22:00, 화 휴무",
-      "dayText": "목 저녁",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Rasik Local Kitchen Chiang Mai",
       "tip": "",
       "michelin": "빕구르망",
@@ -2243,10 +2188,8 @@
       ],
       "desc": "북부 태국 음식",
       "hours": "매일 11:00~21:00",
-      "dayText": "목 점심",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Euang Kam Sai Chiang Mai",
       "tip": "",
       "michelin": "빕구르망",
@@ -2262,10 +2205,8 @@
       ],
       "desc": "국수(꾸이짭), 와로롯 시장 근처",
       "hours": "매일 10:00~15:00",
-      "dayText": "금 점심",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Guay Jub Chang Moi Tat Mai",
       "tip": "",
       "menu": "꾸이짭 (돌돌 말린 쌀국수 + 돼지고기)",
@@ -2281,10 +2222,8 @@
       ],
       "desc": "길거리 음식, 오전·점심만",
       "hours": "월~토 06:00~14:30",
-      "dayText": "금 점심 대안",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Lung Khajohn Wat Ket Chiang Mai",
       "tip": "",
       "michelin": "빕구르망",
@@ -2300,10 +2239,8 @@
       ],
       "desc": "길거리 음식",
       "hours": "월~토 09:00~16:00",
-      "dayText": "금 점심 대안",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Tue Ka Ko Na Prince Chiang Mai",
       "tip": "",
       "michelin": "빕구르망",
@@ -2319,10 +2256,8 @@
       ],
       "desc": "태국 음식 저녁",
       "hours": "월~토 17:00~22:00",
-      "dayText": "금 저녁 대안",
-      "days": [
-        "2026-12-11"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Magnolia Cafe Chiang Mai",
       "tip": "",
       "michelin": "빕구르망",
@@ -2338,11 +2273,8 @@
       ],
       "desc": "밤에 여는 로띠 노점, 디저트로",
       "hours": "매일 18:30~24:00",
-      "dayText": "목·금 밤",
-      "days": [
-        "2026-12-10",
-        "2026-12-11"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Roti Pa Day Tha Phae Road",
       "tip": "",
       "menu": "로띠",
@@ -2519,10 +2451,8 @@
       ],
       "desc": "North Gate 건물 4층, 성벽 뷰. 앉아서 조용히 재즈·블루스·어쿠스틱",
       "hours": "18:00~01:00, 공연 19:30·24:00",
-      "dayText": "목 밤 (아래층 붐비면)",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "North Gate Arkive Chiang Mai",
       "tip": ""
     },
@@ -2536,10 +2466,8 @@
       ],
       "desc": "작고 우아한 정통 재즈 클럽, 음악 집중형. 에어비앤비와 가까움",
       "hours": "화~일 18:00~24:00, 월 휴무",
-      "dayText": "목 밤",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Moments Notice Jazz Club Chiang Mai",
       "tip": ""
     },
@@ -2568,10 +2496,8 @@
       ],
       "desc": "창고 + 거실 느낌, 매일 라이브 (재즈·어쿠스틱 등)",
       "hours": "18:00~01:00, 수 휴무",
-      "dayText": "목 밤",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Thapae East Chiang Mai",
       "tip": ""
     },
@@ -2585,10 +2511,8 @@
       ],
       "desc": "1960년대 스피크이지, 매일 라이브 재즈",
       "hours": "19:00~01:00",
-      "dayText": "목 밤",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Noir CMI Chiang Mai",
       "tip": ""
     },
@@ -2602,10 +2526,8 @@
       ],
       "desc": "치앙마이에서 가장 높은 루프탑, 도이수텝 노을. 누구나 입장",
       "hours": "18:00~24:00",
-      "dayText": "목 노을",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "MAI The Sky Bar Melia Chiang Mai",
       "tip": ""
     },
@@ -2670,10 +2592,8 @@
       ],
       "desc": "일본풍 미니멀, 조용하고 아늑",
       "hours": "18:00~24:00",
-      "dayText": "목 저녁",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "North Country bar Chiang Mai",
       "tip": ""
     },
@@ -2687,9 +2607,8 @@
       ],
       "desc": "'2025 태국 베스트 바 20' 10위, 치앙마이 1위",
       "hours": "18:00~",
-      "dayText": "목 밤 또는 월 저녁",
+      "dayText": "월 저녁",
       "days": [
-        "2026-12-10",
         "2026-12-14"
       ],
       "q": "Bar San Chiang Mai",
@@ -2705,10 +2624,8 @@
       ],
       "desc": "이상한 나라의 앨리스 콘셉트 숨은 바",
       "hours": "18:00~24:00",
-      "dayText": "목 밤",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "The White Rabbit Chiang Mai",
       "tip": ""
     },
@@ -2723,7 +2640,7 @@
       ],
       "desc": "나이트바자 근처 마트, 자정까지. 물·간식·회사 선물 사기 좋음. 에어비앤비와 가까움",
       "hours": "매일 ~24:00",
-      "dayText": "목 (필수: 물)",
+      "dayText": "목 장보기 (방문)",
       "days": [
         "2026-12-10"
       ],
@@ -2742,10 +2659,8 @@
       ],
       "desc": "치앙마이 대표 고급 슈퍼. 수입품·과일·선물용 과자",
       "hours": "",
-      "dayText": "목 (빅C 대신 가능)",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Rimping Supermarket Nawarat Chiang Mai"
     },
     {
@@ -2773,9 +2688,10 @@
       ],
       "desc": "매일 저녁 열리는 야시장 거리 (구경 위주). 아누산 시장과 붙어 있음. 에어비앤비에서 걸어서",
       "hours": "매일 17:00~23:00",
-      "dayText": "목 저녁 (구경)",
+      "dayText": "목·금 밤 (방문)",
       "days": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "q": "Chiang Mai Night Bazaar",
       "lat": 18.786084,
@@ -2791,7 +2707,7 @@
       ],
       "desc": "과일 듬뿍 팬케이크, 친절한 서비스",
       "hours": "매일 07:00~20:00",
-      "dayText": "목 브런치 후보",
+      "dayText": "목 브런치 (방문)",
       "days": [
         "2026-12-10"
       ],
@@ -2808,10 +2724,8 @@
       ],
       "desc": "아침 전문 식당, 현지인·여행자 모두 많이 감. 구글 4.4 (261)",
       "hours": "",
-      "dayText": "목 브런치 후보",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "대안",
+      "days": [],
       "q": "Chiang Mai Breakfast Restaurant SANEHA",
       "menu": null
     },
@@ -2825,10 +2739,8 @@
       ],
       "desc": "호텔 정원·수영장 뷰 유리벽 레스토랑. 아침 시간(07:00~11:15)은 투숙객 조식 위주라 외부 손님은 11:30 이후 추천. 트립어드바이저 5.0, 가격대 $$~$$$",
       "hours": "07:00~11:15 (조식), 11:30~22:00",
-      "dayText": "목 브런치 (걸어서)",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Rosemary Brasserie Chiang Mai Chang Khlan",
       "menu": "아침 세트, 유럽식 브런치",
       "tip": "150/1 Changklan Rd. 10시에 가려면 외부 손님도 조식 되는지 먼저 확인"
@@ -2843,10 +2755,8 @@
       ],
       "desc": "미국식 카페, 트립어드바이저 4.6",
       "hours": "",
-      "dayText": "목 브런치 (걸어서)",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Bella Goose Cafe Chiang Mai"
     },
     {
@@ -2859,10 +2769,8 @@
       ],
       "desc": "숙소에서 가장 가까운 카페 중 하나",
       "hours": "",
-      "dayText": "목 아침 (걸어서)",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Little Brown Cafe Chang Khlan Chiang Mai"
     },
     {
@@ -2875,10 +2783,8 @@
       ],
       "desc": "타임아웃 치앙마이 브런치 1위. 정원에서 셰프 티우의 계절 세트 브런치 (태국·퓨전·서양), 라이브 음악, 스파이스 티 무한리필. 아시안 메뉴 추천",
       "hours": "",
-      "dayText": "목 브런치",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Spice Garden Chiang Mai Mun Mueang",
       "menu": "계절 세트 브런치, 아시안 메뉴"
     },
@@ -2892,10 +2798,8 @@
       ],
       "desc": "숲속 같은 정원 카페, 오래된 브런치 명소",
       "hours": "매일 08:30~18:30",
-      "dayText": "목 브런치",
-      "days": [
-        "2026-12-10"
-      ],
+      "dayText": "선택",
+      "days": [],
       "q": "Fern Forest Cafe Chiang Mai",
       "menu": "치즈 오믈렛 브렉퍼스트, 시그니처 코코넛 케이크"
     },
@@ -2915,7 +2819,11 @@
       "menu": "항레(북부 커리), 산초 소고기 볶음, 팍깟쩌무(돼지갈비 수프), 카오마오 디저트",
       "walk": "맥도날드에서 도보 약 10분",
       "lat": 18.787968,
-      "lng": 99.000467
+      "lng": 99.000467,
+      "days": [
+        "2026-12-11"
+      ],
+      "dayText": "금 저녁 (방문)"
     },
     {
       "id": "gardenlemongrass",
@@ -2996,7 +2904,11 @@
       "q": "SELF Charoen Prathet Rd Chiang Mai",
       "tip": "",
       "menu": null,
-      "walk": "맥도날드에서 도보 약 10분"
+      "walk": "맥도날드에서 도보 약 10분",
+      "days": [
+        "2026-12-11"
+      ],
+      "dayText": "금 카페 (방문)"
     },
     {
       "id": "makkha-nb",
@@ -3368,8 +3280,12 @@
             "text": "치앙마이 기념 티셔츠·에코백 (플레이웍스)"
           },
           {
-            "id": "w3",
-            "text": "코끼리 바지: 긴바지 7 구매 완료 · 반바지 4 남음"
+            "id": "w3a",
+            "text": "코끼리 긴바지 7개 (와로롯, 구매 완료)"
+          },
+          {
+            "id": "w3b",
+            "text": "코끼리 반바지 4개"
           }
         ],
         "note": "우리, 지인 선물"
@@ -3396,12 +3312,6 @@
             "text": "태국 알루미늄 무늬 컵 (와로롯 근처 그릇 가게)",
             "ic": "🥤",
             "img": "Thai embossed aluminium cup with handle"
-          },
-          {
-            "id": "u10",
-            "text": "코끼리 바지: 긴바지 7 구매 완료 · 반바지 4 남음",
-            "ic": "🐘",
-            "img": "Thai elephant pants"
           },
           {
             "id": "u11",
