@@ -593,22 +593,21 @@
             },
             {
               "time": "오후",
-              "text": "헤드스파 ② Klom Sleep Salon",
-              "rec": true,
-              "price": "419~1,099바트",
-              "info": "베트남식 헤드스파: 누워서 머리 감기 + 두피·어깨 마사지"
-            },
-            {
-              "time": "오후",
               "text": "이비스 체크인, 쉬기"
             },
             {
-              "time": "저녁",
+              "time": "17:30",
               "text": "🔥 저녁 무카타 (님만)",
               "alt": "똥뗌또 · Hotel Yayee 주변"
             },
             {
               "time": "19:00",
+              "text": "💆 헤드 스파: Baan Klang Suan Spa 디톡스 헤어 케어 60분",
+              "q": "Baan Klang Suan Spa Chiang Mai",
+              "info": "2인 890바트 · 20시 마감 · 두피 스크럽 포함"
+            },
+            {
+              "time": "20:15",
               "text": "씻고 짐 정리"
             },
             {
@@ -646,10 +645,8 @@
               ]
             },
             {
-              "text": "헤드스파 Klom Sleep Salon",
-              "places": [
-                "klom"
-              ],
+              "text": "헤드 스파 Baan Klang Suan (19:00)",
+              "places": [],
               "rec": true,
               "price": "419~1,099바트"
             },
