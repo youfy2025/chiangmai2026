@@ -584,13 +584,19 @@
               "text": "🛍 원님만: 솝포소울 · 플레이웍스 ✓"
             },
             {
-              "time": "16:00",
-              "text": "🍽 마야몰 점저 → 부츠(바디워시) → 림핑",
-              "q": "MAYA Lifestyle Shopping Center Chiang Mai",
-              "alt": "얌뿌마쩻엿 (태국식 해산물 얌·쏨땀, 10~23시)"
+              "time": "16:10",
+              "text": "🛍 마야몰: 부츠(바디워시) → 림핑",
+              "q": "MAYA Lifestyle Shopping Center Chiang Mai"
             },
             {
-              "time": "17:10",
+              "time": "17:00",
+              "text": "🍽 마지막 저녁: 흐언무안짜이 (그랩 7분)",
+              "q": "Huen Muan Jai Chiang Mai",
+              "info": "미쉐린 빕구르망 · 월 17~21시 · 이름 적고 대기 · 사이우아, 깽항레, 란나 전채 모둠",
+              "alt": "Baan Mae Café (마야몰 500m)"
+            },
+            {
+              "time": "18:15",
               "text": "이비스에 짐 두기"
             },
             {
@@ -598,13 +604,6 @@
               "text": "💆 헤드 스파: Baan Klang Suan Spa 디톡스 헤어 케어 60분",
               "q": "Baan Klang Suan Spa Chiang Mai",
               "info": "2인 890바트 · 20시 마감 · 두피 스크럽 포함"
-            },
-            {
-              "time": "(선택)",
-              "text": "🍽 스파 후 야식: 똥뗌또 (님만 Soi 13)",
-              "q": "Tong Tem Toh Chiang Mai",
-              "info": "북부 로컬 · 예약 불가 · 18시 전 도착 · 사이우아, 목살구이, 깽항레",
-              "alt": "흐언무안짜이 (미쉐린 빕 · 그랩 10분 · 월 17~21시)"
             },
             {
               "time": "20:15",
@@ -617,22 +616,17 @@
           ],
           "route": [
             {
-              "text": "원님만 (플레이웍스·솝포소울)",
+              "text": "원님만 → 마야몰 (부츠·림핑)",
               "places": [
                 "playworks",
                 "soapforsoul"
               ],
-              "q": "One Nimman Chiang Mai"
-            },
-            {
-              "text": "마야몰 (부츠·림핑) → 이비스",
-              "places": [],
               "q": "MAYA Lifestyle Shopping Center Chiang Mai"
             },
             {
-              "text": "저녁 똥뗌또 → 헤드스파",
+              "text": "저녁 흐언무안짜이 → 이비스 → 헤드스파",
               "places": [],
-              "q": "Tong Tem Toh Chiang Mai"
+              "q": "Huen Muan Jai Chiang Mai"
             }
           ]
         }
