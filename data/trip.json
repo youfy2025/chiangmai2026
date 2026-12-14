@@ -577,23 +577,19 @@
               "text": "탄타라 체크아웃 → 그랩으로 이비스 님만"
             },
             {
-              "text": "13:00 이비스 얼리 체크인 완료 ✓"
-            },
-            {
               "time": "14:00",
               "text": "🛍 원님만: 솝포소울 · 플레이웍스 ✓"
             },
             {
-              "time": "16:10",
-              "text": "🛍 마야몰: 부츠(바디워시) → 림핑",
-              "q": "MAYA Lifestyle Shopping Center Chiang Mai"
+              "time": "16:25",
+              "text": "🍲 마지막 저녁: 수키티노이 (마야 6층)",
+              "q": "Suki Teenoi MAYA Chiang Mai",
+              "info": "219B 무한리필 · 2시간 · 음료·아이스크림·VAT 별도"
             },
             {
-              "time": "17:00",
-              "text": "🍽 마지막 저녁: 흐언무안짜이 (그랩 7분)",
-              "q": "Huen Muan Jai Chiang Mai",
-              "info": "미쉐린 빕구르망 · 월 17~21시 · 이름 적고 대기 · 사이우아, 깽항레, 란나 전채 모둠",
-              "alt": "Baan Mae Café (마야몰 500m)"
+              "time": "17:45",
+              "text": "🛍 마야몰: 부츠(바디워시) → 림핑",
+              "q": "MAYA Lifestyle Shopping Center Chiang Mai"
             },
             {
               "time": "18:15",
@@ -612,11 +608,14 @@
             {
               "time": "22:00",
               "text": "체크아웃 → 🚕 공항"
+            },
+            {
+              "text": "13:00 이비스 얼리 체크인 완료 ✓"
             }
           ],
           "route": [
             {
-              "text": "원님만 → 마야몰 (부츠·림핑)",
+              "text": "원님만 → 마야몰 (수키·부츠·림핑)",
               "places": [
                 "playworks",
                 "soapforsoul"
@@ -624,9 +623,9 @@
               "q": "MAYA Lifestyle Shopping Center Chiang Mai"
             },
             {
-              "text": "저녁 흐언무안짜이 → 이비스 → 헤드스파",
+              "text": "이비스 → 헤드스파",
               "places": [],
-              "q": "Huen Muan Jai Chiang Mai"
+              "q": ""
             }
           ]
         }
