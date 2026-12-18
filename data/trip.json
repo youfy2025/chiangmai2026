@@ -586,28 +586,27 @@
             },
             {
               "time": "16:25",
-              "text": "🍲 마지막 저녁: 수키티노이 (마야 6층)",
-              "q": "Suki Teenoi MAYA Chiang Mai",
-              "info": "219B 무한리필 · 2시간 · 음료·아이스크림·VAT 별도"
-            },
-            {
-              "time": "17:45",
-              "text": "🛍 마야몰: 부츠(바디워시) → 림핑",
-              "q": "MAYA Lifestyle Shopping Center Chiang Mai"
+              "text": "🍲 저녁: 수키티노이 (마야 6층) ✓",
+              "q": "Suki Teenoi MAYA Chiang Mai"
             },
             {
               "time": "18:15",
-              "text": "이비스에 짐 두기"
+              "text": "이비스에 짐 두기 ✓"
             },
             {
               "time": "19:00",
-              "text": "💆 헤드 스파: Baan Klang Suan Spa 디톡스 헤어 케어 60분",
-              "q": "Baan Klang Suan Spa Chiang Mai",
-              "info": "2인 890바트 · 20시 마감 · 두피 스크럽 포함"
+              "text": "💆 헤드 스파: Baan Klang Suan Spa 60분 ✓",
+              "q": "Baan Klang Suan Spa Chiang Mai"
             },
             {
-              "time": "20:15",
-              "text": "씻고 짐 정리"
+              "time": "20:10",
+              "text": "🛍 마야몰 지하 쇼핑 (림핑) ✓",
+              "q": "MAYA Lifestyle Shopping Center Chiang Mai"
+            },
+            {
+              "time": "21:00",
+              "text": "💆 SPORT MASSAGE CHIANGMAI: 스포츠 마사지 · 발 마사지 ✓",
+              "q": "SPORT MASSAGE CHIANGMAI"
             },
             {
               "time": "22:00",
@@ -616,17 +615,26 @@
           ],
           "route": [
             {
-              "text": "원님만 → 마야몰 (수키·부츠·림핑)",
+              "text": "원님만 (솝포소울·플레이웍스)",
               "places": [
                 "playworks",
                 "soapforsoul"
               ],
+              "q": "One Nimman Chiang Mai"
+            },
+            {
+              "text": "마야몰 수키티노이 → 헤드스파 → 마야몰 지하",
+              "places": [
+                "suki-maya"
+              ],
               "q": "MAYA Lifestyle Shopping Center Chiang Mai"
             },
             {
-              "text": "이비스 → 헤드스파",
-              "places": [],
-              "q": ""
+              "text": "SPORT MASSAGE CHIANGMAI → 공항",
+              "places": [
+                "sportmassage"
+              ],
+              "q": "SPORT MASSAGE CHIANGMAI"
             }
           ]
         }
@@ -1259,7 +1267,7 @@
       ],
       "desc": "치앙마이 로컬 디자인 브랜드. 치앙마이 기념 티셔츠, 엽서, 에코백. 카드 가능",
       "hours": "매일 09:00~22:00",
-      "dayText": "월",
+      "dayText": "월 원님만 (방문)",
       "days": [
         "2026-12-14"
       ],
@@ -3018,7 +3026,7 @@
       "days": [
         "2026-12-14"
       ],
-      "dayText": "월 원님만"
+      "dayText": "월 원님만 (방문)"
     },
     {
       "id": "amai",
@@ -3048,6 +3056,39 @@
       "q": "Khaofang dessert cafe Fa Ham Chiang Mai",
       "days": [],
       "dayText": "임시휴업"
+    },
+    {
+      "id": "suki-maya",
+      "cat": "food",
+      "name": "수키티노이 (Suki Teenoi) 마야점",
+      "area": "마야몰 6층",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "태국식 수키 무한리필, 현지인 인기",
+      "menu": "219바트 2시간 무한리필 (음료·아이스크림·VAT 별도)",
+      "hours": "",
+      "dayText": "월 저녁 (방문)",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "Suki Teenoi MAYA Chiang Mai"
+    },
+    {
+      "id": "sportmassage",
+      "cat": "massage",
+      "name": "SPORT MASSAGE CHIANGMAI",
+      "area": "님만해민",
+      "areas": [
+        "님만해민"
+      ],
+      "desc": "스포츠 마사지 · 발 마사지",
+      "hours": "",
+      "dayText": "월 21시 (방문)",
+      "days": [
+        "2026-12-14"
+      ],
+      "q": "SPORT MASSAGE CHIANGMAI"
     }
   ],
   "shopping": {
